@@ -1,0 +1,11 @@
+{
+  "_id": "u1842",
+  "displayName": "Amina",
+  "email": "amina.s@example.com",
+  "joinedAt": {"$date": "2026-03-09T09:00:00Z"},
+  "subscription": {
+    "plan": "standard",
+    "startsAt": {"$date": "2026-12-10T08:00:00Z"},
+    "endsAt": {"$date": "2027-01-10T08:00:00Z"}
+  }
+}

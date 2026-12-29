@@ -1,0 +1,11 @@
+{
+  "_id": "m731",
+  "name": "The Quiet Steppe",
+  "year": 2025,
+  "durationSec": 6120,
+  "genres": ["Drama", "Adventure"],
+  "ratingStats": {
+    "sum": 4,
+    "count": 1
+  }
+}
