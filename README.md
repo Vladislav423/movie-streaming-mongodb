@@ -6,6 +6,8 @@ The home page shows the five most recent unfinished movies. Starting over create
 
 [Report](docs/midterm/Midterm_Astashov_SE-2537.pdf) · [Slides](docs/midterm/Midterm_Defense.pptx) · [Use cases](docs/midterm/UseCase.png) · [Sequence](docs/midterm/Sequence.png) · [CRD](docs/midterm/CRD.png) · [Run results](docs/midterm/results)
 
+The WebStorm screenshots show a test run on a temporary MongoDB instance at `127.0.0.1:64074/movies`. The commands below use the default local port `27017` and a fresh database.
+
 ## 1. Start with a clean database
 
 The project runs on Windows with PowerShell 7.6.9, MongoDB Community Server 9.0.8, mongosh 2.14.3, MongoDB Database Tools 100.20.1, Node.js 24.21.0, npm 11.19.0 and the MongoDB Node.js driver 6.21.0. Start the local server on port 27017. The local demo uses the default development setup without authentication. Open PowerShell at the repository root.
