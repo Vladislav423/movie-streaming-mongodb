@@ -1,0 +1,6153 @@
+[
+  {
+    "_id": "u1",
+    "displayName": "Ali",
+    "email": "ali1@example.com",
+    "joinedAt": {
+      "$date": "2026-03-04T21:21:25.587Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-08-03T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-30T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u2",
+    "displayName": "Miras",
+    "email": "miras2@example.com",
+    "joinedAt": {
+      "$date": "2026-03-25T07:32:17.773Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-26T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-25T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u3",
+    "displayName": "Timur",
+    "email": "timur3@example.com",
+    "joinedAt": {
+      "$date": "2026-03-08T16:36:39.537Z"
+    }
+  },
+  {
+    "_id": "u4",
+    "displayName": "Olzhas",
+    "email": "olzhas4@example.com",
+    "joinedAt": {
+      "$date": "2026-06-21T16:37:24.702Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-27T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-25T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u5",
+    "displayName": "Yasmin",
+    "email": "yasmin5@example.com",
+    "joinedAt": {
+      "$date": "2026-07-18T10:31:36.632Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-07-18T10:31:36.632Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-01T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u6",
+    "displayName": "Arman",
+    "email": "arman6@example.com",
+    "joinedAt": {
+      "$date": "2026-12-12T08:28:03.287Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-12T08:28:03.287Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-27T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u7",
+    "displayName": "Arman",
+    "email": "arman7@example.com",
+    "joinedAt": {
+      "$date": "2026-05-17T00:35:57.625Z"
+    }
+  },
+  {
+    "_id": "u8",
+    "displayName": "Ilya",
+    "email": "ilya8@example.com",
+    "joinedAt": {
+      "$date": "2026-05-22T09:10:11.251Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-10T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-08T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u9",
+    "displayName": "Kamila",
+    "email": "kamila9@example.com",
+    "joinedAt": {
+      "$date": "2026-11-28T20:16:01.284Z"
+    }
+  },
+  {
+    "_id": "u10",
+    "displayName": "Roman",
+    "email": "roman10@example.com",
+    "joinedAt": {
+      "$date": "2026-06-28T10:33:39.818Z"
+    }
+  },
+  {
+    "_id": "u11",
+    "displayName": "Daniyar",
+    "email": "daniyar11@example.com",
+    "joinedAt": {
+      "$date": "2026-08-20T05:37:40.342Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-13T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-11T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u12",
+    "displayName": "Miras",
+    "email": "miras12@example.com",
+    "joinedAt": {
+      "$date": "2026-05-20T19:21:45.336Z"
+    }
+  },
+  {
+    "_id": "u13",
+    "displayName": "Elena",
+    "email": "elena13@example.com",
+    "joinedAt": {
+      "$date": "2026-08-30T17:55:41.158Z"
+    }
+  },
+  {
+    "_id": "u14",
+    "displayName": "Maksim",
+    "email": "maksim14@example.com",
+    "joinedAt": {
+      "$date": "2026-08-24T06:31:25.065Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-29T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-28T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u15",
+    "displayName": "Malika",
+    "email": "malika15@example.com",
+    "joinedAt": {
+      "$date": "2026-07-20T02:46:44.955Z"
+    }
+  },
+  {
+    "_id": "u16",
+    "displayName": "Dias",
+    "email": "dias16@example.com",
+    "joinedAt": {
+      "$date": "2026-05-11T00:44:49.887Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-14T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-13T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u17",
+    "displayName": "Kamila",
+    "email": "kamila17@example.com",
+    "joinedAt": {
+      "$date": "2026-04-16T16:01:22.239Z"
+    }
+  },
+  {
+    "_id": "u18",
+    "displayName": "Maksim",
+    "email": "maksim18@example.com",
+    "joinedAt": {
+      "$date": "2026-04-13T02:00:53.366Z"
+    }
+  },
+  {
+    "_id": "u19",
+    "displayName": "Madina",
+    "email": "madina19@example.com",
+    "joinedAt": {
+      "$date": "2026-07-27T11:49:47.863Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-07-27T11:49:47.863Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-04T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u20",
+    "displayName": "Daniyar",
+    "email": "daniyar20@example.com",
+    "joinedAt": {
+      "$date": "2026-06-02T13:09:18.599Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-05T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-04T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u21",
+    "displayName": "Ilya",
+    "email": "ilya21@example.com",
+    "joinedAt": {
+      "$date": "2026-06-05T10:34:16.455Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-05T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-04T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u22",
+    "displayName": "Yasmin",
+    "email": "yasmin22@example.com",
+    "joinedAt": {
+      "$date": "2026-10-30T22:30:12.093Z"
+    }
+  },
+  {
+    "_id": "u23",
+    "displayName": "Kamila",
+    "email": "kamila23@example.com",
+    "joinedAt": {
+      "$date": "2026-09-13T05:35:49.188Z"
+    }
+  },
+  {
+    "_id": "u24",
+    "displayName": "Arina",
+    "email": "arina24@example.com",
+    "joinedAt": {
+      "$date": "2026-07-25T15:57:54.675Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-23T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-21T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u25",
+    "displayName": "Alina",
+    "email": "alina25@example.com",
+    "joinedAt": {
+      "$date": "2026-03-18T20:42:36.202Z"
+    }
+  },
+  {
+    "_id": "u26",
+    "displayName": "Aruzhan",
+    "email": "aruzhan26@example.com",
+    "joinedAt": {
+      "$date": "2026-02-14T08:54:33.334Z"
+    }
+  },
+  {
+    "_id": "u27",
+    "displayName": "Ilya",
+    "email": "ilya27@example.com",
+    "joinedAt": {
+      "$date": "2026-05-17T09:52:48.204Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-18T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-16T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u28",
+    "displayName": "Nikita",
+    "email": "nikita28@example.com",
+    "joinedAt": {
+      "$date": "2026-01-22T08:19:50.444Z"
+    }
+  },
+  {
+    "_id": "u29",
+    "displayName": "Roman",
+    "email": "roman29@example.com",
+    "joinedAt": {
+      "$date": "2026-06-19T17:00:01.061Z"
+    }
+  },
+  {
+    "_id": "u30",
+    "displayName": "Roman",
+    "email": "roman30@example.com",
+    "joinedAt": {
+      "$date": "2026-08-15T03:25:43.147Z"
+    }
+  },
+  {
+    "_id": "u31",
+    "displayName": "Malika",
+    "email": "malika31@example.com",
+    "joinedAt": {
+      "$date": "2026-06-08T10:41:06.747Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-30T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-29T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u32",
+    "displayName": "Elena",
+    "email": "elena32@example.com",
+    "joinedAt": {
+      "$date": "2026-05-12T22:04:21.435Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-08-03T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-30T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u33",
+    "displayName": "Malika",
+    "email": "malika33@example.com",
+    "joinedAt": {
+      "$date": "2026-04-21T13:46:02.832Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-25T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-24T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u34",
+    "displayName": "Ali",
+    "email": "ali34@example.com",
+    "joinedAt": {
+      "$date": "2026-09-16T23:23:59.075Z"
+    }
+  },
+  {
+    "_id": "u35",
+    "displayName": "Ali",
+    "email": "ali35@example.com",
+    "joinedAt": {
+      "$date": "2026-02-05T21:48:24.552Z"
+    }
+  },
+  {
+    "_id": "u36",
+    "displayName": "Olzhas",
+    "email": "olzhas36@example.com",
+    "joinedAt": {
+      "$date": "2026-03-24T18:41:25.543Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-10T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-08T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u37",
+    "displayName": "Artem",
+    "email": "artem37@example.com",
+    "joinedAt": {
+      "$date": "2026-06-08T22:54:21.729Z"
+    }
+  },
+  {
+    "_id": "u38",
+    "displayName": "Malika",
+    "email": "malika38@example.com",
+    "joinedAt": {
+      "$date": "2026-09-21T00:37:32.599Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-30T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-29T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u39",
+    "displayName": "Timur",
+    "email": "timur39@example.com",
+    "joinedAt": {
+      "$date": "2026-08-18T00:48:47.936Z"
+    }
+  },
+  {
+    "_id": "u40",
+    "displayName": "Diana",
+    "email": "diana40@example.com",
+    "joinedAt": {
+      "$date": "2026-01-18T16:28:17.161Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-20T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-18T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u41",
+    "displayName": "Artem",
+    "email": "artem41@example.com",
+    "joinedAt": {
+      "$date": "2026-11-17T00:21:54.870Z"
+    }
+  },
+  {
+    "_id": "u42",
+    "displayName": "Timur",
+    "email": "timur42@example.com",
+    "joinedAt": {
+      "$date": "2026-02-20T16:11:17.820Z"
+    }
+  },
+  {
+    "_id": "u43",
+    "displayName": "Elena",
+    "email": "elena43@example.com",
+    "joinedAt": {
+      "$date": "2026-03-17T15:58:36.870Z"
+    }
+  },
+  {
+    "_id": "u44",
+    "displayName": "Amir",
+    "email": "amir44@example.com",
+    "joinedAt": {
+      "$date": "2026-11-14T01:57:38.624Z"
+    }
+  },
+  {
+    "_id": "u45",
+    "displayName": "Yasmin",
+    "email": "yasmin45@example.com",
+    "joinedAt": {
+      "$date": "2026-03-13T21:15:34.246Z"
+    }
+  },
+  {
+    "_id": "u46",
+    "displayName": "Miras",
+    "email": "miras46@example.com",
+    "joinedAt": {
+      "$date": "2026-01-15T08:05:22.841Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-12T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-11T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u47",
+    "displayName": "Anna",
+    "email": "anna47@example.com",
+    "joinedAt": {
+      "$date": "2026-04-09T04:09:41.921Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-25T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-24T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u48",
+    "displayName": "Anna",
+    "email": "anna48@example.com",
+    "joinedAt": {
+      "$date": "2026-07-20T15:34:33.788Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-09T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-08T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u49",
+    "displayName": "Dias",
+    "email": "dias49@example.com",
+    "joinedAt": {
+      "$date": "2026-08-09T12:50:10.587Z"
+    }
+  },
+  {
+    "_id": "u50",
+    "displayName": "Kamila",
+    "email": "kamila50@example.com",
+    "joinedAt": {
+      "$date": "2026-03-08T17:01:52.927Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-10T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-09T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u51",
+    "displayName": "Daniyar",
+    "email": "daniyar51@example.com",
+    "joinedAt": {
+      "$date": "2026-05-03T03:23:03.987Z"
+    }
+  },
+  {
+    "_id": "u52",
+    "displayName": "Miras",
+    "email": "miras52@example.com",
+    "joinedAt": {
+      "$date": "2026-05-04T03:43:05.141Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-02T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-01T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u53",
+    "displayName": "Malika",
+    "email": "malika53@example.com",
+    "joinedAt": {
+      "$date": "2026-11-30T09:16:34.317Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-11-30T09:16:34.317Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-01T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u54",
+    "displayName": "Diana",
+    "email": "diana54@example.com",
+    "joinedAt": {
+      "$date": "2026-06-16T10:44:57.781Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-05T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-03T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u55",
+    "displayName": "Dana",
+    "email": "dana55@example.com",
+    "joinedAt": {
+      "$date": "2026-04-18T11:14:23.515Z"
+    }
+  },
+  {
+    "_id": "u56",
+    "displayName": "Elena",
+    "email": "elena56@example.com",
+    "joinedAt": {
+      "$date": "2026-01-21T21:51:33.316Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-07-20T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-16T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u57",
+    "displayName": "Alina",
+    "email": "alina57@example.com",
+    "joinedAt": {
+      "$date": "2026-04-20T11:54:57.294Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-19T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-17T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u58",
+    "displayName": "Ayan",
+    "email": "ayan58@example.com",
+    "joinedAt": {
+      "$date": "2026-11-01T18:10:06.184Z"
+    }
+  },
+  {
+    "_id": "u59",
+    "displayName": "Yasmin",
+    "email": "yasmin59@example.com",
+    "joinedAt": {
+      "$date": "2026-11-15T02:44:16.018Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-11-15T02:44:16.018Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-08T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u60",
+    "displayName": "Amir",
+    "email": "amir60@example.com",
+    "joinedAt": {
+      "$date": "2026-09-18T15:52:46.961Z"
+    }
+  },
+  {
+    "_id": "u61",
+    "displayName": "Amir",
+    "email": "amir61@example.com",
+    "joinedAt": {
+      "$date": "2026-06-08T10:07:54.962Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-07T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-05T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u62",
+    "displayName": "Artem",
+    "email": "artem62@example.com",
+    "joinedAt": {
+      "$date": "2026-06-02T18:29:04.564Z"
+    }
+  },
+  {
+    "_id": "u63",
+    "displayName": "Aruzhan",
+    "email": "aruzhan63@example.com",
+    "joinedAt": {
+      "$date": "2026-06-28T20:25:33.947Z"
+    }
+  },
+  {
+    "_id": "u64",
+    "displayName": "Malika",
+    "email": "malika64@example.com",
+    "joinedAt": {
+      "$date": "2026-10-24T02:00:51.859Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-24T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-22T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u65",
+    "displayName": "Roman",
+    "email": "roman65@example.com",
+    "joinedAt": {
+      "$date": "2026-10-30T18:17:47.746Z"
+    }
+  },
+  {
+    "_id": "u66",
+    "displayName": "Madina",
+    "email": "madina66@example.com",
+    "joinedAt": {
+      "$date": "2026-09-12T10:32:34.232Z"
+    }
+  },
+  {
+    "_id": "u67",
+    "displayName": "Dias",
+    "email": "dias67@example.com",
+    "joinedAt": {
+      "$date": "2026-04-30T02:15:36.189Z"
+    }
+  },
+  {
+    "_id": "u68",
+    "displayName": "Diana",
+    "email": "diana68@example.com",
+    "joinedAt": {
+      "$date": "2026-07-12T12:00:31.574Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-07-14T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-10T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u69",
+    "displayName": "Elena",
+    "email": "elena69@example.com",
+    "joinedAt": {
+      "$date": "2026-07-23T02:35:02.225Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-15T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-14T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u70",
+    "displayName": "Zarina",
+    "email": "zarina70@example.com",
+    "joinedAt": {
+      "$date": "2026-10-20T04:03:18.762Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-19T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-18T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u71",
+    "displayName": "Olzhas",
+    "email": "olzhas71@example.com",
+    "joinedAt": {
+      "$date": "2026-03-27T23:01:31.740Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-07-19T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-15T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u72",
+    "displayName": "Timur",
+    "email": "timur72@example.com",
+    "joinedAt": {
+      "$date": "2026-10-06T13:54:52.318Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-07T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-05T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u73",
+    "displayName": "Alina",
+    "email": "alina73@example.com",
+    "joinedAt": {
+      "$date": "2026-03-01T04:05:43.958Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-13T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-12T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u74",
+    "displayName": "Nikita",
+    "email": "nikita74@example.com",
+    "joinedAt": {
+      "$date": "2026-10-29T09:12:22.122Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-29T09:12:22.122Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-02T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u75",
+    "displayName": "Roman",
+    "email": "roman75@example.com",
+    "joinedAt": {
+      "$date": "2026-05-09T12:55:10.453Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-16T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-14T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u76",
+    "displayName": "Zarina",
+    "email": "zarina76@example.com",
+    "joinedAt": {
+      "$date": "2026-12-01T09:38:44.288Z"
+    }
+  },
+  {
+    "_id": "u77",
+    "displayName": "Ayan",
+    "email": "ayan77@example.com",
+    "joinedAt": {
+      "$date": "2026-06-21T20:34:57.404Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-17T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-16T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u78",
+    "displayName": "Miras",
+    "email": "miras78@example.com",
+    "joinedAt": {
+      "$date": "2026-11-23T13:53:33.968Z"
+    }
+  },
+  {
+    "_id": "u79",
+    "displayName": "Amina",
+    "email": "amina79@example.com",
+    "joinedAt": {
+      "$date": "2026-10-24T18:41:20.861Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-24T18:41:20.861Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-19T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u80",
+    "displayName": "Adil",
+    "email": "adil80@example.com",
+    "joinedAt": {
+      "$date": "2026-09-23T07:19:23.426Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-19T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-18T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u81",
+    "displayName": "Malika",
+    "email": "malika81@example.com",
+    "joinedAt": {
+      "$date": "2026-01-11T23:27:37.843Z"
+    }
+  },
+  {
+    "_id": "u82",
+    "displayName": "Anna",
+    "email": "anna82@example.com",
+    "joinedAt": {
+      "$date": "2026-01-08T10:00:02.529Z"
+    }
+  },
+  {
+    "_id": "u83",
+    "displayName": "Amir",
+    "email": "amir83@example.com",
+    "joinedAt": {
+      "$date": "2026-06-12T12:21:38.893Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-07-10T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-06T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u84",
+    "displayName": "Daria",
+    "email": "daria84@example.com",
+    "joinedAt": {
+      "$date": "2026-10-09T19:47:43.463Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-22T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-21T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u85",
+    "displayName": "Adil",
+    "email": "adil85@example.com",
+    "joinedAt": {
+      "$date": "2026-03-22T18:32:25.341Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-28T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-26T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u86",
+    "displayName": "Daniyar",
+    "email": "daniyar86@example.com",
+    "joinedAt": {
+      "$date": "2026-07-14T16:21:53.621Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-07-25T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-21T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u87",
+    "displayName": "Arman",
+    "email": "arman87@example.com",
+    "joinedAt": {
+      "$date": "2026-12-09T02:52:51.055Z"
+    }
+  },
+  {
+    "_id": "u88",
+    "displayName": "Miras",
+    "email": "miras88@example.com",
+    "joinedAt": {
+      "$date": "2026-11-29T21:46:35.459Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-11-29T21:46:35.459Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-30T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u89",
+    "displayName": "Kamila",
+    "email": "kamila89@example.com",
+    "joinedAt": {
+      "$date": "2026-02-24T16:42:39.700Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-07-06T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-02T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u90",
+    "displayName": "Ayan",
+    "email": "ayan90@example.com",
+    "joinedAt": {
+      "$date": "2026-01-06T21:29:06.425Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-08-02T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-29T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u91",
+    "displayName": "Ilya",
+    "email": "ilya91@example.com",
+    "joinedAt": {
+      "$date": "2026-09-22T00:44:10.267Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-09-22T00:44:10.267Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-15T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u92",
+    "displayName": "Maksim",
+    "email": "maksim92@example.com",
+    "joinedAt": {
+      "$date": "2026-07-17T08:42:28.135Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-07-17T08:42:28.135Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-05T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u93",
+    "displayName": "Ali",
+    "email": "ali93@example.com",
+    "joinedAt": {
+      "$date": "2026-03-21T07:55:22.938Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-12T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-11T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u94",
+    "displayName": "Aruzhan",
+    "email": "aruzhan94@example.com",
+    "joinedAt": {
+      "$date": "2026-11-02T01:49:11.383Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-08T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-07T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u95",
+    "displayName": "Zarina",
+    "email": "zarina95@example.com",
+    "joinedAt": {
+      "$date": "2026-03-14T23:49:53.050Z"
+    }
+  },
+  {
+    "_id": "u96",
+    "displayName": "Ali",
+    "email": "ali96@example.com",
+    "joinedAt": {
+      "$date": "2026-09-21T08:06:31.264Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-09-21T08:06:31.264Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-09T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u97",
+    "displayName": "Ilya",
+    "email": "ilya97@example.com",
+    "joinedAt": {
+      "$date": "2026-06-14T09:16:47.397Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-10T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-09T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u98",
+    "displayName": "Amir",
+    "email": "amir98@example.com",
+    "joinedAt": {
+      "$date": "2026-08-02T10:31:46.856Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-25T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-23T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u99",
+    "displayName": "Diana",
+    "email": "diana99@example.com",
+    "joinedAt": {
+      "$date": "2026-07-16T21:55:21.391Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-02T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-01T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u100",
+    "displayName": "Anna",
+    "email": "anna100@example.com",
+    "joinedAt": {
+      "$date": "2026-01-14T23:24:17.666Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-07-07T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-03T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u101",
+    "displayName": "Alina",
+    "email": "alina101@example.com",
+    "joinedAt": {
+      "$date": "2026-04-12T22:33:45.663Z"
+    }
+  },
+  {
+    "_id": "u102",
+    "displayName": "Anna",
+    "email": "anna102@example.com",
+    "joinedAt": {
+      "$date": "2026-11-28T11:44:34.869Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-11-28T11:44:34.869Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-05T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u103",
+    "displayName": "Malika",
+    "email": "malika103@example.com",
+    "joinedAt": {
+      "$date": "2026-02-19T01:15:53.881Z"
+    }
+  },
+  {
+    "_id": "u104",
+    "displayName": "Madina",
+    "email": "madina104@example.com",
+    "joinedAt": {
+      "$date": "2026-11-25T14:13:20.795Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-11-25T14:13:20.795Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-28T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u105",
+    "displayName": "Nikita",
+    "email": "nikita105@example.com",
+    "joinedAt": {
+      "$date": "2026-04-29T16:34:25.619Z"
+    }
+  },
+  {
+    "_id": "u106",
+    "displayName": "Maksim",
+    "email": "maksim106@example.com",
+    "joinedAt": {
+      "$date": "2026-03-09T21:27:40.957Z"
+    }
+  },
+  {
+    "_id": "u107",
+    "displayName": "Nikita",
+    "email": "nikita107@example.com",
+    "joinedAt": {
+      "$date": "2026-02-13T09:01:55.855Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-07-14T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-10T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u108",
+    "displayName": "Adil",
+    "email": "adil108@example.com",
+    "joinedAt": {
+      "$date": "2026-07-12T14:56:29.317Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-17T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-15T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u109",
+    "displayName": "Elena",
+    "email": "elena109@example.com",
+    "joinedAt": {
+      "$date": "2026-05-06T22:15:13.540Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-16T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-14T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u110",
+    "displayName": "Ilya",
+    "email": "ilya110@example.com",
+    "joinedAt": {
+      "$date": "2026-02-19T11:23:08.019Z"
+    }
+  },
+  {
+    "_id": "u111",
+    "displayName": "Karim",
+    "email": "karim111@example.com",
+    "joinedAt": {
+      "$date": "2026-09-26T02:10:38.676Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-09-26T02:10:38.676Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-23T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u112",
+    "displayName": "Ayan",
+    "email": "ayan112@example.com",
+    "joinedAt": {
+      "$date": "2026-07-03T10:30:35.028Z"
+    }
+  },
+  {
+    "_id": "u113",
+    "displayName": "Arman",
+    "email": "arman113@example.com",
+    "joinedAt": {
+      "$date": "2026-05-28T19:55:59.123Z"
+    }
+  },
+  {
+    "_id": "u114",
+    "displayName": "Arina",
+    "email": "arina114@example.com",
+    "joinedAt": {
+      "$date": "2026-12-02T19:34:54.918Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-02T19:34:54.918Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-07T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u115",
+    "displayName": "Yasmin",
+    "email": "yasmin115@example.com",
+    "joinedAt": {
+      "$date": "2026-11-07T22:27:46.319Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-11-07T22:27:46.319Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-07T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u116",
+    "displayName": "Roman",
+    "email": "roman116@example.com",
+    "joinedAt": {
+      "$date": "2026-03-21T00:25:42.929Z"
+    }
+  },
+  {
+    "_id": "u117",
+    "displayName": "Madina",
+    "email": "madina117@example.com",
+    "joinedAt": {
+      "$date": "2026-05-18T19:11:30.602Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-04T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-02T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u118",
+    "displayName": "Artem",
+    "email": "artem118@example.com",
+    "joinedAt": {
+      "$date": "2026-12-25T18:12:20.087Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-25T18:12:20.087Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-24T18:12:20.087Z"
+      }
+    }
+  },
+  {
+    "_id": "u119",
+    "displayName": "Artem",
+    "email": "artem119@example.com",
+    "joinedAt": {
+      "$date": "2026-12-04T16:10:24.173Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-16T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-15T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u120",
+    "displayName": "Dias",
+    "email": "dias120@example.com",
+    "joinedAt": {
+      "$date": "2026-01-20T16:20:25.643Z"
+    }
+  },
+  {
+    "_id": "u121",
+    "displayName": "Elena",
+    "email": "elena121@example.com",
+    "joinedAt": {
+      "$date": "2026-10-28T13:00:31.634Z"
+    }
+  },
+  {
+    "_id": "u122",
+    "displayName": "Sofia",
+    "email": "sofia122@example.com",
+    "joinedAt": {
+      "$date": "2026-01-18T11:01:54.845Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-12T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-10T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u123",
+    "displayName": "Adil",
+    "email": "adil123@example.com",
+    "joinedAt": {
+      "$date": "2026-05-15T09:21:03.389Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-28T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-26T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u124",
+    "displayName": "Arina",
+    "email": "arina124@example.com",
+    "joinedAt": {
+      "$date": "2026-09-01T03:22:12.300Z"
+    }
+  },
+  {
+    "_id": "u125",
+    "displayName": "Yasmin",
+    "email": "yasmin125@example.com",
+    "joinedAt": {
+      "$date": "2026-11-04T02:52:36.811Z"
+    }
+  },
+  {
+    "_id": "u126",
+    "displayName": "Elena",
+    "email": "elena126@example.com",
+    "joinedAt": {
+      "$date": "2026-06-23T08:09:30.357Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-16T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-14T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u127",
+    "displayName": "Ali",
+    "email": "ali127@example.com",
+    "joinedAt": {
+      "$date": "2026-12-30T18:48:11.872Z"
+    }
+  },
+  {
+    "_id": "u128",
+    "displayName": "Daria",
+    "email": "daria128@example.com",
+    "joinedAt": {
+      "$date": "2026-04-02T16:00:16.445Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-28T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-26T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u129",
+    "displayName": "Dias",
+    "email": "dias129@example.com",
+    "joinedAt": {
+      "$date": "2026-04-21T04:00:43.370Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-07-09T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-05T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u130",
+    "displayName": "Ayan",
+    "email": "ayan130@example.com",
+    "joinedAt": {
+      "$date": "2026-06-26T00:11:44.954Z"
+    }
+  },
+  {
+    "_id": "u131",
+    "displayName": "Alina",
+    "email": "alina131@example.com",
+    "joinedAt": {
+      "$date": "2026-06-29T02:14:59.118Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-09T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-07T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u132",
+    "displayName": "Maksim",
+    "email": "maksim132@example.com",
+    "joinedAt": {
+      "$date": "2026-02-10T04:21:37.469Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-21T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-20T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u133",
+    "displayName": "Adil",
+    "email": "adil133@example.com",
+    "joinedAt": {
+      "$date": "2026-03-14T08:48:46.547Z"
+    }
+  },
+  {
+    "_id": "u134",
+    "displayName": "Nikita",
+    "email": "nikita134@example.com",
+    "joinedAt": {
+      "$date": "2026-09-27T20:38:51.377Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-14T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-13T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u135",
+    "displayName": "Dias",
+    "email": "dias135@example.com",
+    "joinedAt": {
+      "$date": "2026-05-05T17:25:20.591Z"
+    }
+  },
+  {
+    "_id": "u136",
+    "displayName": "Zarina",
+    "email": "zarina136@example.com",
+    "joinedAt": {
+      "$date": "2026-10-27T07:30:28.137Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-27T07:30:28.137Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-11T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u137",
+    "displayName": "Kamila",
+    "email": "kamila137@example.com",
+    "joinedAt": {
+      "$date": "2026-10-20T17:01:43.429Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-20T17:01:43.429Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-08T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u138",
+    "displayName": "Ayan",
+    "email": "ayan138@example.com",
+    "joinedAt": {
+      "$date": "2026-03-25T20:40:28.898Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-24T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-23T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u139",
+    "displayName": "Roman",
+    "email": "roman139@example.com",
+    "joinedAt": {
+      "$date": "2026-04-19T05:33:28.564Z"
+    }
+  },
+  {
+    "_id": "u140",
+    "displayName": "Alina",
+    "email": "alina140@example.com",
+    "joinedAt": {
+      "$date": "2026-01-01T10:25:17.263Z"
+    }
+  },
+  {
+    "_id": "u141",
+    "displayName": "Yasmin",
+    "email": "yasmin141@example.com",
+    "joinedAt": {
+      "$date": "2026-01-06T05:30:59.169Z"
+    }
+  },
+  {
+    "_id": "u142",
+    "displayName": "Ali",
+    "email": "ali142@example.com",
+    "joinedAt": {
+      "$date": "2026-08-07T17:55:18.285Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-08-07T17:55:18.285Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-27T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u143",
+    "displayName": "Kamila",
+    "email": "kamila143@example.com",
+    "joinedAt": {
+      "$date": "2026-06-01T13:53:18.496Z"
+    }
+  },
+  {
+    "_id": "u144",
+    "displayName": "Aisha",
+    "email": "aisha144@example.com",
+    "joinedAt": {
+      "$date": "2026-10-21T16:49:25.441Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-21T16:49:25.441Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-07T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u145",
+    "displayName": "Timur",
+    "email": "timur145@example.com",
+    "joinedAt": {
+      "$date": "2026-10-15T20:54:07.656Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-23T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-21T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u146",
+    "displayName": "Maksim",
+    "email": "maksim146@example.com",
+    "joinedAt": {
+      "$date": "2026-01-04T15:03:49.466Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-07-26T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-22T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u147",
+    "displayName": "Madina",
+    "email": "madina147@example.com",
+    "joinedAt": {
+      "$date": "2026-02-04T19:51:17.353Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-03T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-01T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u148",
+    "displayName": "Maksim",
+    "email": "maksim148@example.com",
+    "joinedAt": {
+      "$date": "2026-04-29T04:39:25.141Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-17T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-15T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u149",
+    "displayName": "Dana",
+    "email": "dana149@example.com",
+    "joinedAt": {
+      "$date": "2026-01-07T21:21:32.381Z"
+    }
+  },
+  {
+    "_id": "u150",
+    "displayName": "Artem",
+    "email": "artem150@example.com",
+    "joinedAt": {
+      "$date": "2026-03-01T12:10:50.069Z"
+    }
+  },
+  {
+    "_id": "u151",
+    "displayName": "Aisha",
+    "email": "aisha151@example.com",
+    "joinedAt": {
+      "$date": "2026-04-12T13:44:25.262Z"
+    }
+  },
+  {
+    "_id": "u152",
+    "displayName": "Amina",
+    "email": "amina152@example.com",
+    "joinedAt": {
+      "$date": "2026-11-25T14:51:32.767Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-11-25T14:51:32.767Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-24T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u153",
+    "displayName": "Elena",
+    "email": "elena153@example.com",
+    "joinedAt": {
+      "$date": "2026-06-01T12:02:29.783Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-29T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-27T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u154",
+    "displayName": "Malika",
+    "email": "malika154@example.com",
+    "joinedAt": {
+      "$date": "2026-05-22T15:37:46.559Z"
+    }
+  },
+  {
+    "_id": "u155",
+    "displayName": "Aisha",
+    "email": "aisha155@example.com",
+    "joinedAt": {
+      "$date": "2026-03-16T09:36:04.395Z"
+    }
+  },
+  {
+    "_id": "u156",
+    "displayName": "Aisha",
+    "email": "aisha156@example.com",
+    "joinedAt": {
+      "$date": "2026-06-24T23:30:42.797Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-24T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-22T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u157",
+    "displayName": "Timur",
+    "email": "timur157@example.com",
+    "joinedAt": {
+      "$date": "2026-11-22T19:11:03.677Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-11-22T19:11:03.677Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-14T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u158",
+    "displayName": "Ilya",
+    "email": "ilya158@example.com",
+    "joinedAt": {
+      "$date": "2026-11-27T18:36:28.830Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-17T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-16T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u159",
+    "displayName": "Ilya",
+    "email": "ilya159@example.com",
+    "joinedAt": {
+      "$date": "2026-11-17T08:16:23.754Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-29T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-28T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u160",
+    "displayName": "Adil",
+    "email": "adil160@example.com",
+    "joinedAt": {
+      "$date": "2026-06-12T07:37:13.743Z"
+    }
+  },
+  {
+    "_id": "u161",
+    "displayName": "Miras",
+    "email": "miras161@example.com",
+    "joinedAt": {
+      "$date": "2026-05-06T04:26:35.338Z"
+    }
+  },
+  {
+    "_id": "u162",
+    "displayName": "Zarina",
+    "email": "zarina162@example.com",
+    "joinedAt": {
+      "$date": "2026-07-25T12:10:06.496Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-07-25T12:10:06.496Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-07T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u163",
+    "displayName": "Nikita",
+    "email": "nikita163@example.com",
+    "joinedAt": {
+      "$date": "2026-07-18T15:08:12.525Z"
+    }
+  },
+  {
+    "_id": "u164",
+    "displayName": "Madina",
+    "email": "madina164@example.com",
+    "joinedAt": {
+      "$date": "2026-08-11T13:11:18.655Z"
+    }
+  },
+  {
+    "_id": "u165",
+    "displayName": "Dana",
+    "email": "dana165@example.com",
+    "joinedAt": {
+      "$date": "2026-07-05T06:05:58.808Z"
+    }
+  },
+  {
+    "_id": "u166",
+    "displayName": "Sofia",
+    "email": "sofia166@example.com",
+    "joinedAt": {
+      "$date": "2026-06-21T01:11:19.718Z"
+    }
+  },
+  {
+    "_id": "u167",
+    "displayName": "Madina",
+    "email": "madina167@example.com",
+    "joinedAt": {
+      "$date": "2026-05-13T11:07:09.211Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-29T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-28T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u168",
+    "displayName": "Artem",
+    "email": "artem168@example.com",
+    "joinedAt": {
+      "$date": "2026-10-07T09:30:18.272Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-14T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-13T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u169",
+    "displayName": "Sofia",
+    "email": "sofia169@example.com",
+    "joinedAt": {
+      "$date": "2026-11-29T18:05:54.122Z"
+    }
+  },
+  {
+    "_id": "u170",
+    "displayName": "Artem",
+    "email": "artem170@example.com",
+    "joinedAt": {
+      "$date": "2026-12-27T20:08:42.933Z"
+    }
+  },
+  {
+    "_id": "u171",
+    "displayName": "Yasmin",
+    "email": "yasmin171@example.com",
+    "joinedAt": {
+      "$date": "2026-04-08T18:52:45.921Z"
+    }
+  },
+  {
+    "_id": "u172",
+    "displayName": "Madina",
+    "email": "madina172@example.com",
+    "joinedAt": {
+      "$date": "2026-08-02T07:12:36.797Z"
+    }
+  },
+  {
+    "_id": "u173",
+    "displayName": "Karim",
+    "email": "karim173@example.com",
+    "joinedAt": {
+      "$date": "2026-03-11T07:05:12.401Z"
+    }
+  },
+  {
+    "_id": "u174",
+    "displayName": "Alina",
+    "email": "alina174@example.com",
+    "joinedAt": {
+      "$date": "2026-04-17T17:41:38.391Z"
+    }
+  },
+  {
+    "_id": "u175",
+    "displayName": "Malika",
+    "email": "malika175@example.com",
+    "joinedAt": {
+      "$date": "2026-01-16T04:23:31.067Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-07-25T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-21T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u176",
+    "displayName": "Ali",
+    "email": "ali176@example.com",
+    "joinedAt": {
+      "$date": "2026-09-09T03:04:47.451Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-19T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-18T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u177",
+    "displayName": "Diana",
+    "email": "diana177@example.com",
+    "joinedAt": {
+      "$date": "2026-09-27T19:34:34.142Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-23T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-22T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u178",
+    "displayName": "Dias",
+    "email": "dias178@example.com",
+    "joinedAt": {
+      "$date": "2026-01-11T21:12:02.454Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-07-11T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-07T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u179",
+    "displayName": "Amir",
+    "email": "amir179@example.com",
+    "joinedAt": {
+      "$date": "2026-01-27T09:47:53.416Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-21T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-20T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u180",
+    "displayName": "Maksim",
+    "email": "maksim180@example.com",
+    "joinedAt": {
+      "$date": "2026-04-08T05:13:22.365Z"
+    }
+  },
+  {
+    "_id": "u181",
+    "displayName": "Aruzhan",
+    "email": "aruzhan181@example.com",
+    "joinedAt": {
+      "$date": "2026-05-28T06:00:03.245Z"
+    }
+  },
+  {
+    "_id": "u182",
+    "displayName": "Malika",
+    "email": "malika182@example.com",
+    "joinedAt": {
+      "$date": "2026-12-28T12:52:19.210Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-28T12:52:19.210Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-27T12:52:19.210Z"
+      }
+    }
+  },
+  {
+    "_id": "u183",
+    "displayName": "Arman",
+    "email": "arman183@example.com",
+    "joinedAt": {
+      "$date": "2026-02-04T07:59:16.170Z"
+    }
+  },
+  {
+    "_id": "u184",
+    "displayName": "Aruzhan",
+    "email": "aruzhan184@example.com",
+    "joinedAt": {
+      "$date": "2026-09-07T10:51:56.114Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-26T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-25T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u185",
+    "displayName": "Miras",
+    "email": "miras185@example.com",
+    "joinedAt": {
+      "$date": "2026-06-12T11:49:12.543Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-07T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-06T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u186",
+    "displayName": "Karim",
+    "email": "karim186@example.com",
+    "joinedAt": {
+      "$date": "2026-12-10T08:11:30.348Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-10T08:11:30.348Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-15T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u187",
+    "displayName": "Elena",
+    "email": "elena187@example.com",
+    "joinedAt": {
+      "$date": "2026-02-27T00:51:55.868Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-13T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-11T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u188",
+    "displayName": "Karim",
+    "email": "karim188@example.com",
+    "joinedAt": {
+      "$date": "2026-03-05T12:21:48.703Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-07-27T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-23T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u189",
+    "displayName": "Madina",
+    "email": "madina189@example.com",
+    "joinedAt": {
+      "$date": "2026-10-07T02:16:00.792Z"
+    }
+  },
+  {
+    "_id": "u190",
+    "displayName": "Ilya",
+    "email": "ilya190@example.com",
+    "joinedAt": {
+      "$date": "2026-03-16T18:52:10.063Z"
+    }
+  },
+  {
+    "_id": "u191",
+    "displayName": "Arina",
+    "email": "arina191@example.com",
+    "joinedAt": {
+      "$date": "2026-06-26T15:36:41.748Z"
+    }
+  },
+  {
+    "_id": "u192",
+    "displayName": "Ali",
+    "email": "ali192@example.com",
+    "joinedAt": {
+      "$date": "2026-06-03T01:36:56.217Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-20T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-18T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u193",
+    "displayName": "Ilya",
+    "email": "ilya193@example.com",
+    "joinedAt": {
+      "$date": "2026-01-29T22:59:01.412Z"
+    }
+  },
+  {
+    "_id": "u194",
+    "displayName": "Maksim",
+    "email": "maksim194@example.com",
+    "joinedAt": {
+      "$date": "2026-07-10T12:58:40.855Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-04T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-02T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u195",
+    "displayName": "Elena",
+    "email": "elena195@example.com",
+    "joinedAt": {
+      "$date": "2026-10-01T18:10:25.324Z"
+    }
+  },
+  {
+    "_id": "u196",
+    "displayName": "Dias",
+    "email": "dias196@example.com",
+    "joinedAt": {
+      "$date": "2026-11-26T10:37:24.908Z"
+    }
+  },
+  {
+    "_id": "u197",
+    "displayName": "Sofia",
+    "email": "sofia197@example.com",
+    "joinedAt": {
+      "$date": "2026-09-26T08:50:40.027Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-15T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-13T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u198",
+    "displayName": "Diana",
+    "email": "diana198@example.com",
+    "joinedAt": {
+      "$date": "2026-10-20T08:40:08.570Z"
+    }
+  },
+  {
+    "_id": "u199",
+    "displayName": "Zarina",
+    "email": "zarina199@example.com",
+    "joinedAt": {
+      "$date": "2026-08-09T06:14:11.801Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-05T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-04T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u200",
+    "displayName": "Yasmin",
+    "email": "yasmin200@example.com",
+    "joinedAt": {
+      "$date": "2026-11-24T12:13:27.827Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-04T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-03T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u201",
+    "displayName": "Dana",
+    "email": "dana201@example.com",
+    "joinedAt": {
+      "$date": "2026-08-09T08:46:33.582Z"
+    }
+  },
+  {
+    "_id": "u202",
+    "displayName": "Daniyar",
+    "email": "daniyar202@example.com",
+    "joinedAt": {
+      "$date": "2026-11-16T02:11:55.644Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-11-16T02:11:55.644Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-16T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u203",
+    "displayName": "Timur",
+    "email": "timur203@example.com",
+    "joinedAt": {
+      "$date": "2026-02-17T14:54:32.857Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-07-07T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-03T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u204",
+    "displayName": "Roman",
+    "email": "roman204@example.com",
+    "joinedAt": {
+      "$date": "2026-03-11T22:20:17.629Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-04T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-03T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u205",
+    "displayName": "Miras",
+    "email": "miras205@example.com",
+    "joinedAt": {
+      "$date": "2026-02-14T11:05:54.487Z"
+    }
+  },
+  {
+    "_id": "u206",
+    "displayName": "Yasmin",
+    "email": "yasmin206@example.com",
+    "joinedAt": {
+      "$date": "2026-06-09T04:29:41.646Z"
+    }
+  },
+  {
+    "_id": "u207",
+    "displayName": "Ali",
+    "email": "ali207@example.com",
+    "joinedAt": {
+      "$date": "2026-01-27T18:55:38.123Z"
+    }
+  },
+  {
+    "_id": "u208",
+    "displayName": "Diana",
+    "email": "diana208@example.com",
+    "joinedAt": {
+      "$date": "2026-02-01T17:45:00.478Z"
+    }
+  },
+  {
+    "_id": "u209",
+    "displayName": "Daniyar",
+    "email": "daniyar209@example.com",
+    "joinedAt": {
+      "$date": "2026-02-16T16:28:40.043Z"
+    }
+  },
+  {
+    "_id": "u210",
+    "displayName": "Daniyar",
+    "email": "daniyar210@example.com",
+    "joinedAt": {
+      "$date": "2026-04-23T22:28:44.435Z"
+    }
+  },
+  {
+    "_id": "u211",
+    "displayName": "Elena",
+    "email": "elena211@example.com",
+    "joinedAt": {
+      "$date": "2026-09-30T06:59:32.630Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-26T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-25T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u212",
+    "displayName": "Timur",
+    "email": "timur212@example.com",
+    "joinedAt": {
+      "$date": "2026-06-23T01:18:52.130Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-12T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-11T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u213",
+    "displayName": "Yasmin",
+    "email": "yasmin213@example.com",
+    "joinedAt": {
+      "$date": "2026-04-23T20:53:08.784Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-28T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-26T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u214",
+    "displayName": "Nikita",
+    "email": "nikita214@example.com",
+    "joinedAt": {
+      "$date": "2026-02-12T19:04:10.027Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-07-23T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-19T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u215",
+    "displayName": "Dias",
+    "email": "dias215@example.com",
+    "joinedAt": {
+      "$date": "2026-09-18T17:31:57.309Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-09-18T17:31:57.309Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-03T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u216",
+    "displayName": "Malika",
+    "email": "malika216@example.com",
+    "joinedAt": {
+      "$date": "2026-06-16T05:08:57.026Z"
+    }
+  },
+  {
+    "_id": "u217",
+    "displayName": "Alina",
+    "email": "alina217@example.com",
+    "joinedAt": {
+      "$date": "2026-01-31T09:23:27.715Z"
+    }
+  },
+  {
+    "_id": "u218",
+    "displayName": "Daria",
+    "email": "daria218@example.com",
+    "joinedAt": {
+      "$date": "2026-12-22T10:53:22.120Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-22T10:53:22.120Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-21T10:53:22.120Z"
+      }
+    }
+  },
+  {
+    "_id": "u219",
+    "displayName": "Aisha",
+    "email": "aisha219@example.com",
+    "joinedAt": {
+      "$date": "2026-01-14T23:23:38.089Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-26T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-24T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u220",
+    "displayName": "Ayan",
+    "email": "ayan220@example.com",
+    "joinedAt": {
+      "$date": "2026-04-26T16:29:09.411Z"
+    }
+  },
+  {
+    "_id": "u221",
+    "displayName": "Diana",
+    "email": "diana221@example.com",
+    "joinedAt": {
+      "$date": "2026-07-12T15:29:43.591Z"
+    }
+  },
+  {
+    "_id": "u222",
+    "displayName": "Karim",
+    "email": "karim222@example.com",
+    "joinedAt": {
+      "$date": "2026-12-01T20:00:16.850Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-02T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-01T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u223",
+    "displayName": "Elena",
+    "email": "elena223@example.com",
+    "joinedAt": {
+      "$date": "2026-11-25T01:35:53.781Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-16T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-15T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u224",
+    "displayName": "Anna",
+    "email": "anna224@example.com",
+    "joinedAt": {
+      "$date": "2026-06-18T09:47:35.745Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-29T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-28T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u225",
+    "displayName": "Roman",
+    "email": "roman225@example.com",
+    "joinedAt": {
+      "$date": "2026-12-18T18:17:02.560Z"
+    }
+  },
+  {
+    "_id": "u226",
+    "displayName": "Dias",
+    "email": "dias226@example.com",
+    "joinedAt": {
+      "$date": "2026-02-10T23:42:04.815Z"
+    }
+  },
+  {
+    "_id": "u227",
+    "displayName": "Arman",
+    "email": "arman227@example.com",
+    "joinedAt": {
+      "$date": "2026-06-09T20:00:21.672Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-08-01T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-28T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u228",
+    "displayName": "Adil",
+    "email": "adil228@example.com",
+    "joinedAt": {
+      "$date": "2026-01-05T13:14:54.506Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-15T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-13T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u229",
+    "displayName": "Dias",
+    "email": "dias229@example.com",
+    "joinedAt": {
+      "$date": "2026-01-23T10:54:20.161Z"
+    }
+  },
+  {
+    "_id": "u230",
+    "displayName": "Artem",
+    "email": "artem230@example.com",
+    "joinedAt": {
+      "$date": "2026-11-29T22:40:22.830Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-11-29T22:40:22.830Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-17T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u231",
+    "displayName": "Daniyar",
+    "email": "daniyar231@example.com",
+    "joinedAt": {
+      "$date": "2026-05-07T22:10:44.626Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-04T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-03T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u232",
+    "displayName": "Sofia",
+    "email": "sofia232@example.com",
+    "joinedAt": {
+      "$date": "2026-10-16T01:04:16.409Z"
+    }
+  },
+  {
+    "_id": "u233",
+    "displayName": "Ali",
+    "email": "ali233@example.com",
+    "joinedAt": {
+      "$date": "2026-01-20T16:09:07.251Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-07-18T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-14T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u234",
+    "displayName": "Timur",
+    "email": "timur234@example.com",
+    "joinedAt": {
+      "$date": "2026-06-15T12:31:05.934Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-11T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-10T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u235",
+    "displayName": "Madina",
+    "email": "madina235@example.com",
+    "joinedAt": {
+      "$date": "2026-01-05T06:21:34.767Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-19T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-18T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u236",
+    "displayName": "Aisha",
+    "email": "aisha236@example.com",
+    "joinedAt": {
+      "$date": "2026-10-17T19:20:13.657Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-18T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-17T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u237",
+    "displayName": "Arman",
+    "email": "arman237@example.com",
+    "joinedAt": {
+      "$date": "2026-05-03T16:33:08.045Z"
+    }
+  },
+  {
+    "_id": "u238",
+    "displayName": "Kamila",
+    "email": "kamila238@example.com",
+    "joinedAt": {
+      "$date": "2026-07-31T16:34:44.785Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-20T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-18T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u239",
+    "displayName": "Madina",
+    "email": "madina239@example.com",
+    "joinedAt": {
+      "$date": "2026-07-15T15:47:18.527Z"
+    }
+  },
+  {
+    "_id": "u240",
+    "displayName": "Arina",
+    "email": "arina240@example.com",
+    "joinedAt": {
+      "$date": "2026-12-12T17:59:40.791Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-12T17:59:40.791Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-14T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u241",
+    "displayName": "Miras",
+    "email": "miras241@example.com",
+    "joinedAt": {
+      "$date": "2026-05-14T06:57:23.849Z"
+    }
+  },
+  {
+    "_id": "u242",
+    "displayName": "Sofia",
+    "email": "sofia242@example.com",
+    "joinedAt": {
+      "$date": "2026-03-19T07:30:22.942Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-09T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-08T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u243",
+    "displayName": "Ilya",
+    "email": "ilya243@example.com",
+    "joinedAt": {
+      "$date": "2026-02-03T17:21:16.058Z"
+    }
+  },
+  {
+    "_id": "u244",
+    "displayName": "Arman",
+    "email": "arman244@example.com",
+    "joinedAt": {
+      "$date": "2026-05-25T17:30:31.071Z"
+    }
+  },
+  {
+    "_id": "u245",
+    "displayName": "Roman",
+    "email": "roman245@example.com",
+    "joinedAt": {
+      "$date": "2026-03-09T09:54:07.459Z"
+    }
+  },
+  {
+    "_id": "u246",
+    "displayName": "Madina",
+    "email": "madina246@example.com",
+    "joinedAt": {
+      "$date": "2026-02-10T20:37:22.355Z"
+    }
+  },
+  {
+    "_id": "u247",
+    "displayName": "Ayan",
+    "email": "ayan247@example.com",
+    "joinedAt": {
+      "$date": "2026-09-30T19:27:03.287Z"
+    }
+  },
+  {
+    "_id": "u248",
+    "displayName": "Ali",
+    "email": "ali248@example.com",
+    "joinedAt": {
+      "$date": "2026-09-12T17:51:07.616Z"
+    }
+  },
+  {
+    "_id": "u249",
+    "displayName": "Miras",
+    "email": "miras249@example.com",
+    "joinedAt": {
+      "$date": "2026-04-13T23:43:21.369Z"
+    }
+  },
+  {
+    "_id": "u250",
+    "displayName": "Amina",
+    "email": "amina250@example.com",
+    "joinedAt": {
+      "$date": "2026-09-06T11:24:51.260Z"
+    }
+  },
+  {
+    "_id": "u251",
+    "displayName": "Amir",
+    "email": "amir251@example.com",
+    "joinedAt": {
+      "$date": "2026-07-31T21:18:49.600Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-14T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-13T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u252",
+    "displayName": "Aisha",
+    "email": "aisha252@example.com",
+    "joinedAt": {
+      "$date": "2026-05-22T18:52:12.971Z"
+    }
+  },
+  {
+    "_id": "u253",
+    "displayName": "Anna",
+    "email": "anna253@example.com",
+    "joinedAt": {
+      "$date": "2026-04-27T21:52:48.452Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-07-13T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-09T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u254",
+    "displayName": "Roman",
+    "email": "roman254@example.com",
+    "joinedAt": {
+      "$date": "2026-03-12T03:34:54.691Z"
+    }
+  },
+  {
+    "_id": "u255",
+    "displayName": "Arman",
+    "email": "arman255@example.com",
+    "joinedAt": {
+      "$date": "2026-11-22T16:45:03.252Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-22T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-21T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u256",
+    "displayName": "Yasmin",
+    "email": "yasmin256@example.com",
+    "joinedAt": {
+      "$date": "2026-07-17T22:05:55.910Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-25T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-24T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u257",
+    "displayName": "Diana",
+    "email": "diana257@example.com",
+    "joinedAt": {
+      "$date": "2026-02-01T00:19:40.758Z"
+    }
+  },
+  {
+    "_id": "u258",
+    "displayName": "Arina",
+    "email": "arina258@example.com",
+    "joinedAt": {
+      "$date": "2026-04-20T02:59:28.824Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-19T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-18T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u259",
+    "displayName": "Roman",
+    "email": "roman259@example.com",
+    "joinedAt": {
+      "$date": "2026-07-18T00:10:22.134Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-06T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-04T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u260",
+    "displayName": "Sofia",
+    "email": "sofia260@example.com",
+    "joinedAt": {
+      "$date": "2026-07-07T06:23:56.877Z"
+    }
+  },
+  {
+    "_id": "u261",
+    "displayName": "Alina",
+    "email": "alina261@example.com",
+    "joinedAt": {
+      "$date": "2026-05-01T10:24:06.892Z"
+    }
+  },
+  {
+    "_id": "u262",
+    "displayName": "Arina",
+    "email": "arina262@example.com",
+    "joinedAt": {
+      "$date": "2026-12-26T13:56:21.064Z"
+    }
+  },
+  {
+    "_id": "u263",
+    "displayName": "Malika",
+    "email": "malika263@example.com",
+    "joinedAt": {
+      "$date": "2026-10-31T17:42:12.484Z"
+    }
+  },
+  {
+    "_id": "u264",
+    "displayName": "Dias",
+    "email": "dias264@example.com",
+    "joinedAt": {
+      "$date": "2026-11-04T21:31:34.783Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-11-04T21:31:34.783Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-18T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u265",
+    "displayName": "Ilya",
+    "email": "ilya265@example.com",
+    "joinedAt": {
+      "$date": "2026-04-20T19:36:07.791Z"
+    }
+  },
+  {
+    "_id": "u266",
+    "displayName": "Amina",
+    "email": "amina266@example.com",
+    "joinedAt": {
+      "$date": "2026-07-23T05:39:54.112Z"
+    }
+  },
+  {
+    "_id": "u267",
+    "displayName": "Kamila",
+    "email": "kamila267@example.com",
+    "joinedAt": {
+      "$date": "2026-07-30T19:36:54.818Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-27T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-25T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u268",
+    "displayName": "Karim",
+    "email": "karim268@example.com",
+    "joinedAt": {
+      "$date": "2026-12-08T05:15:00.504Z"
+    }
+  },
+  {
+    "_id": "u269",
+    "displayName": "Olzhas",
+    "email": "olzhas269@example.com",
+    "joinedAt": {
+      "$date": "2026-02-18T16:17:51.048Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-30T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-29T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u270",
+    "displayName": "Dias",
+    "email": "dias270@example.com",
+    "joinedAt": {
+      "$date": "2026-06-26T11:15:40.561Z"
+    }
+  },
+  {
+    "_id": "u271",
+    "displayName": "Dias",
+    "email": "dias271@example.com",
+    "joinedAt": {
+      "$date": "2026-06-12T04:12:05.138Z"
+    }
+  },
+  {
+    "_id": "u272",
+    "displayName": "Arina",
+    "email": "arina272@example.com",
+    "joinedAt": {
+      "$date": "2026-12-31T08:28:13.831Z"
+    }
+  },
+  {
+    "_id": "u273",
+    "displayName": "Elena",
+    "email": "elena273@example.com",
+    "joinedAt": {
+      "$date": "2026-10-12T11:58:48.402Z"
+    }
+  },
+  {
+    "_id": "u274",
+    "displayName": "Malika",
+    "email": "malika274@example.com",
+    "joinedAt": {
+      "$date": "2026-01-07T09:59:52.929Z"
+    }
+  },
+  {
+    "_id": "u275",
+    "displayName": "Elena",
+    "email": "elena275@example.com",
+    "joinedAt": {
+      "$date": "2026-12-05T10:07:48.604Z"
+    }
+  },
+  {
+    "_id": "u276",
+    "displayName": "Aruzhan",
+    "email": "aruzhan276@example.com",
+    "joinedAt": {
+      "$date": "2026-06-13T17:29:15.988Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-14T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-13T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u277",
+    "displayName": "Aisha",
+    "email": "aisha277@example.com",
+    "joinedAt": {
+      "$date": "2026-11-14T18:56:45.479Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-11T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-10T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u278",
+    "displayName": "Adil",
+    "email": "adil278@example.com",
+    "joinedAt": {
+      "$date": "2026-04-07T12:17:46.930Z"
+    }
+  },
+  {
+    "_id": "u279",
+    "displayName": "Ilya",
+    "email": "ilya279@example.com",
+    "joinedAt": {
+      "$date": "2026-07-18T09:22:49.406Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-04T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-03T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u280",
+    "displayName": "Miras",
+    "email": "miras280@example.com",
+    "joinedAt": {
+      "$date": "2026-08-21T04:08:10.149Z"
+    }
+  },
+  {
+    "_id": "u281",
+    "displayName": "Malika",
+    "email": "malika281@example.com",
+    "joinedAt": {
+      "$date": "2026-09-12T23:51:32.905Z"
+    }
+  },
+  {
+    "_id": "u282",
+    "displayName": "Ali",
+    "email": "ali282@example.com",
+    "joinedAt": {
+      "$date": "2026-09-11T14:30:08.753Z"
+    }
+  },
+  {
+    "_id": "u283",
+    "displayName": "Arman",
+    "email": "arman283@example.com",
+    "joinedAt": {
+      "$date": "2026-09-11T22:50:58.658Z"
+    }
+  },
+  {
+    "_id": "u284",
+    "displayName": "Diana",
+    "email": "diana284@example.com",
+    "joinedAt": {
+      "$date": "2026-03-01T18:12:42.282Z"
+    }
+  },
+  {
+    "_id": "u285",
+    "displayName": "Dias",
+    "email": "dias285@example.com",
+    "joinedAt": {
+      "$date": "2026-03-23T19:55:38.052Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-15T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-14T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u286",
+    "displayName": "Ali",
+    "email": "ali286@example.com",
+    "joinedAt": {
+      "$date": "2026-09-27T22:02:39.345Z"
+    }
+  },
+  {
+    "_id": "u287",
+    "displayName": "Dias",
+    "email": "dias287@example.com",
+    "joinedAt": {
+      "$date": "2026-08-28T07:43:13.590Z"
+    }
+  },
+  {
+    "_id": "u288",
+    "displayName": "Ilya",
+    "email": "ilya288@example.com",
+    "joinedAt": {
+      "$date": "2026-01-12T23:49:27.867Z"
+    }
+  },
+  {
+    "_id": "u289",
+    "displayName": "Dias",
+    "email": "dias289@example.com",
+    "joinedAt": {
+      "$date": "2026-10-29T23:20:55.449Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-20T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-19T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u290",
+    "displayName": "Ayan",
+    "email": "ayan290@example.com",
+    "joinedAt": {
+      "$date": "2026-07-08T05:43:36.141Z"
+    }
+  },
+  {
+    "_id": "u291",
+    "displayName": "Dias",
+    "email": "dias291@example.com",
+    "joinedAt": {
+      "$date": "2026-02-28T05:23:54.775Z"
+    }
+  },
+  {
+    "_id": "u292",
+    "displayName": "Karim",
+    "email": "karim292@example.com",
+    "joinedAt": {
+      "$date": "2026-04-02T05:41:30.969Z"
+    }
+  },
+  {
+    "_id": "u293",
+    "displayName": "Ilya",
+    "email": "ilya293@example.com",
+    "joinedAt": {
+      "$date": "2026-04-17T01:41:03.251Z"
+    }
+  },
+  {
+    "_id": "u294",
+    "displayName": "Olzhas",
+    "email": "olzhas294@example.com",
+    "joinedAt": {
+      "$date": "2026-01-05T07:48:32.764Z"
+    }
+  },
+  {
+    "_id": "u295",
+    "displayName": "Kamila",
+    "email": "kamila295@example.com",
+    "joinedAt": {
+      "$date": "2026-10-27T13:26:01.313Z"
+    }
+  },
+  {
+    "_id": "u296",
+    "displayName": "Nikita",
+    "email": "nikita296@example.com",
+    "joinedAt": {
+      "$date": "2026-12-16T01:10:38.069Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-16T01:10:38.069Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-15T01:10:38.069Z"
+      }
+    }
+  },
+  {
+    "_id": "u297",
+    "displayName": "Ali",
+    "email": "ali297@example.com",
+    "joinedAt": {
+      "$date": "2026-08-18T04:59:50.324Z"
+    }
+  },
+  {
+    "_id": "u298",
+    "displayName": "Dana",
+    "email": "dana298@example.com",
+    "joinedAt": {
+      "$date": "2026-10-06T13:25:10.112Z"
+    }
+  },
+  {
+    "_id": "u299",
+    "displayName": "Dias",
+    "email": "dias299@example.com",
+    "joinedAt": {
+      "$date": "2026-05-12T08:52:49.982Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-07-14T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-10T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u300",
+    "displayName": "Timur",
+    "email": "timur300@example.com",
+    "joinedAt": {
+      "$date": "2026-11-17T20:01:52.807Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-11-17T20:01:52.807Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-28T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u301",
+    "displayName": "Elena",
+    "email": "elena301@example.com",
+    "joinedAt": {
+      "$date": "2026-03-29T22:32:30.009Z"
+    }
+  },
+  {
+    "_id": "u302",
+    "displayName": "Arina",
+    "email": "arina302@example.com",
+    "joinedAt": {
+      "$date": "2026-02-11T08:58:23.488Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-08-01T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-28T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u303",
+    "displayName": "Dana",
+    "email": "dana303@example.com",
+    "joinedAt": {
+      "$date": "2026-05-19T13:05:27.356Z"
+    }
+  },
+  {
+    "_id": "u304",
+    "displayName": "Karim",
+    "email": "karim304@example.com",
+    "joinedAt": {
+      "$date": "2026-12-11T01:22:56.130Z"
+    }
+  },
+  {
+    "_id": "u305",
+    "displayName": "Daria",
+    "email": "daria305@example.com",
+    "joinedAt": {
+      "$date": "2026-04-08T00:08:43.347Z"
+    }
+  },
+  {
+    "_id": "u306",
+    "displayName": "Amina",
+    "email": "amina306@example.com",
+    "joinedAt": {
+      "$date": "2026-06-08T07:05:12.839Z"
+    }
+  },
+  {
+    "_id": "u307",
+    "displayName": "Amina",
+    "email": "amina307@example.com",
+    "joinedAt": {
+      "$date": "2026-06-16T20:33:36.951Z"
+    }
+  },
+  {
+    "_id": "u308",
+    "displayName": "Roman",
+    "email": "roman308@example.com",
+    "joinedAt": {
+      "$date": "2026-08-14T02:36:49.487Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-16T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-14T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u309",
+    "displayName": "Maksim",
+    "email": "maksim309@example.com",
+    "joinedAt": {
+      "$date": "2026-01-07T05:03:31.535Z"
+    }
+  },
+  {
+    "_id": "u310",
+    "displayName": "Roman",
+    "email": "roman310@example.com",
+    "joinedAt": {
+      "$date": "2026-03-07T13:43:23.436Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-27T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-25T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u311",
+    "displayName": "Timur",
+    "email": "timur311@example.com",
+    "joinedAt": {
+      "$date": "2026-10-11T18:00:07.094Z"
+    }
+  },
+  {
+    "_id": "u312",
+    "displayName": "Adil",
+    "email": "adil312@example.com",
+    "joinedAt": {
+      "$date": "2026-04-09T06:09:07.772Z"
+    }
+  },
+  {
+    "_id": "u313",
+    "displayName": "Amina",
+    "email": "amina313@example.com",
+    "joinedAt": {
+      "$date": "2026-10-12T18:53:55.328Z"
+    }
+  },
+  {
+    "_id": "u314",
+    "displayName": "Amina",
+    "email": "amina314@example.com",
+    "joinedAt": {
+      "$date": "2026-11-30T20:58:40.335Z"
+    }
+  },
+  {
+    "_id": "u315",
+    "displayName": "Miras",
+    "email": "miras315@example.com",
+    "joinedAt": {
+      "$date": "2026-05-31T01:33:23.206Z"
+    }
+  },
+  {
+    "_id": "u316",
+    "displayName": "Ali",
+    "email": "ali316@example.com",
+    "joinedAt": {
+      "$date": "2026-01-20T09:29:30.828Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-20T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-18T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u317",
+    "displayName": "Maksim",
+    "email": "maksim317@example.com",
+    "joinedAt": {
+      "$date": "2026-10-08T17:49:12.159Z"
+    }
+  },
+  {
+    "_id": "u318",
+    "displayName": "Ilya",
+    "email": "ilya318@example.com",
+    "joinedAt": {
+      "$date": "2026-03-28T16:54:30.838Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-07-06T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-02T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u319",
+    "displayName": "Daria",
+    "email": "daria319@example.com",
+    "joinedAt": {
+      "$date": "2026-07-28T04:44:48.149Z"
+    }
+  },
+  {
+    "_id": "u320",
+    "displayName": "Daria",
+    "email": "daria320@example.com",
+    "joinedAt": {
+      "$date": "2026-05-26T18:27:07.631Z"
+    }
+  },
+  {
+    "_id": "u321",
+    "displayName": "Aisha",
+    "email": "aisha321@example.com",
+    "joinedAt": {
+      "$date": "2026-08-03T01:51:09.200Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-27T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-26T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u322",
+    "displayName": "Aisha",
+    "email": "aisha322@example.com",
+    "joinedAt": {
+      "$date": "2026-05-25T16:13:18.820Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-22T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-21T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u323",
+    "displayName": "Anna",
+    "email": "anna323@example.com",
+    "joinedAt": {
+      "$date": "2026-09-09T08:56:00.045Z"
+    }
+  },
+  {
+    "_id": "u324",
+    "displayName": "Sofia",
+    "email": "sofia324@example.com",
+    "joinedAt": {
+      "$date": "2026-04-06T15:59:32.840Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-13T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-12T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u325",
+    "displayName": "Elena",
+    "email": "elena325@example.com",
+    "joinedAt": {
+      "$date": "2026-01-08T02:21:34.641Z"
+    }
+  },
+  {
+    "_id": "u326",
+    "displayName": "Sofia",
+    "email": "sofia326@example.com",
+    "joinedAt": {
+      "$date": "2026-11-12T03:10:45.347Z"
+    }
+  },
+  {
+    "_id": "u327",
+    "displayName": "Dana",
+    "email": "dana327@example.com",
+    "joinedAt": {
+      "$date": "2026-11-27T18:28:31.213Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-11-27T18:28:31.213Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-29T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u328",
+    "displayName": "Arina",
+    "email": "arina328@example.com",
+    "joinedAt": {
+      "$date": "2026-05-19T09:58:16.703Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-09T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-08T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u329",
+    "displayName": "Amir",
+    "email": "amir329@example.com",
+    "joinedAt": {
+      "$date": "2026-11-16T14:16:06.678Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-11-16T14:16:06.678Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-19T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u330",
+    "displayName": "Anna",
+    "email": "anna330@example.com",
+    "joinedAt": {
+      "$date": "2026-03-22T10:45:56.743Z"
+    }
+  },
+  {
+    "_id": "u331",
+    "displayName": "Karim",
+    "email": "karim331@example.com",
+    "joinedAt": {
+      "$date": "2026-11-02T03:07:38.718Z"
+    }
+  },
+  {
+    "_id": "u332",
+    "displayName": "Arina",
+    "email": "arina332@example.com",
+    "joinedAt": {
+      "$date": "2026-04-08T16:55:43.402Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-07-17T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-13T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u333",
+    "displayName": "Arina",
+    "email": "arina333@example.com",
+    "joinedAt": {
+      "$date": "2026-06-08T02:05:12.632Z"
+    }
+  },
+  {
+    "_id": "u334",
+    "displayName": "Madina",
+    "email": "madina334@example.com",
+    "joinedAt": {
+      "$date": "2026-07-15T04:14:12.770Z"
+    }
+  },
+  {
+    "_id": "u335",
+    "displayName": "Ali",
+    "email": "ali335@example.com",
+    "joinedAt": {
+      "$date": "2026-05-15T12:24:26.401Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-09T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-08T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u336",
+    "displayName": "Amina",
+    "email": "amina336@example.com",
+    "joinedAt": {
+      "$date": "2026-02-14T18:19:56.786Z"
+    }
+  },
+  {
+    "_id": "u337",
+    "displayName": "Olzhas",
+    "email": "olzhas337@example.com",
+    "joinedAt": {
+      "$date": "2026-03-28T17:59:00.398Z"
+    }
+  },
+  {
+    "_id": "u338",
+    "displayName": "Miras",
+    "email": "miras338@example.com",
+    "joinedAt": {
+      "$date": "2026-07-23T11:57:35.706Z"
+    }
+  },
+  {
+    "_id": "u339",
+    "displayName": "Miras",
+    "email": "miras339@example.com",
+    "joinedAt": {
+      "$date": "2026-01-15T23:58:00.243Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-30T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-28T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u340",
+    "displayName": "Elena",
+    "email": "elena340@example.com",
+    "joinedAt": {
+      "$date": "2026-05-26T00:59:19.678Z"
+    }
+  },
+  {
+    "_id": "u341",
+    "displayName": "Anna",
+    "email": "anna341@example.com",
+    "joinedAt": {
+      "$date": "2026-09-27T11:41:01.529Z"
+    }
+  },
+  {
+    "_id": "u342",
+    "displayName": "Daniyar",
+    "email": "daniyar342@example.com",
+    "joinedAt": {
+      "$date": "2026-09-21T01:08:09.349Z"
+    }
+  },
+  {
+    "_id": "u343",
+    "displayName": "Ali",
+    "email": "ali343@example.com",
+    "joinedAt": {
+      "$date": "2026-05-01T08:05:27.068Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-05T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-03T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u344",
+    "displayName": "Zarina",
+    "email": "zarina344@example.com",
+    "joinedAt": {
+      "$date": "2026-08-24T13:23:53.425Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-27T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-25T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u345",
+    "displayName": "Aisha",
+    "email": "aisha345@example.com",
+    "joinedAt": {
+      "$date": "2026-11-22T18:45:12.498Z"
+    }
+  },
+  {
+    "_id": "u346",
+    "displayName": "Diana",
+    "email": "diana346@example.com",
+    "joinedAt": {
+      "$date": "2026-01-03T07:45:12.066Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-07-05T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-01T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u347",
+    "displayName": "Diana",
+    "email": "diana347@example.com",
+    "joinedAt": {
+      "$date": "2026-06-29T07:30:23.487Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-09T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-07T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u348",
+    "displayName": "Amir",
+    "email": "amir348@example.com",
+    "joinedAt": {
+      "$date": "2026-04-17T18:27:57.459Z"
+    }
+  },
+  {
+    "_id": "u349",
+    "displayName": "Kamila",
+    "email": "kamila349@example.com",
+    "joinedAt": {
+      "$date": "2026-05-13T14:59:53.570Z"
+    }
+  },
+  {
+    "_id": "u350",
+    "displayName": "Ali",
+    "email": "ali350@example.com",
+    "joinedAt": {
+      "$date": "2026-10-02T00:36:40.568Z"
+    }
+  },
+  {
+    "_id": "u351",
+    "displayName": "Arman",
+    "email": "arman351@example.com",
+    "joinedAt": {
+      "$date": "2026-03-02T06:00:28.469Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-30T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-29T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u352",
+    "displayName": "Elena",
+    "email": "elena352@example.com",
+    "joinedAt": {
+      "$date": "2026-02-17T04:31:53.816Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-19T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-18T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u353",
+    "displayName": "Aruzhan",
+    "email": "aruzhan353@example.com",
+    "joinedAt": {
+      "$date": "2026-02-04T06:31:35.434Z"
+    }
+  },
+  {
+    "_id": "u354",
+    "displayName": "Ayan",
+    "email": "ayan354@example.com",
+    "joinedAt": {
+      "$date": "2026-04-24T20:15:02.997Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-10T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-09T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u355",
+    "displayName": "Daria",
+    "email": "daria355@example.com",
+    "joinedAt": {
+      "$date": "2026-10-08T17:50:11.294Z"
+    }
+  },
+  {
+    "_id": "u356",
+    "displayName": "Kamila",
+    "email": "kamila356@example.com",
+    "joinedAt": {
+      "$date": "2026-12-15T01:59:16.345Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-15T01:59:16.345Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-24T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u357",
+    "displayName": "Arman",
+    "email": "arman357@example.com",
+    "joinedAt": {
+      "$date": "2026-05-17T15:22:55.201Z"
+    }
+  },
+  {
+    "_id": "u358",
+    "displayName": "Madina",
+    "email": "madina358@example.com",
+    "joinedAt": {
+      "$date": "2026-05-03T00:04:22.375Z"
+    }
+  },
+  {
+    "_id": "u359",
+    "displayName": "Daniyar",
+    "email": "daniyar359@example.com",
+    "joinedAt": {
+      "$date": "2026-08-07T06:53:41.982Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-25T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-23T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u360",
+    "displayName": "Timur",
+    "email": "timur360@example.com",
+    "joinedAt": {
+      "$date": "2026-11-07T15:16:40.370Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-23T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-22T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u361",
+    "displayName": "Aruzhan",
+    "email": "aruzhan361@example.com",
+    "joinedAt": {
+      "$date": "2026-04-28T20:42:57.660Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-08-02T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-29T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u362",
+    "displayName": "Miras",
+    "email": "miras362@example.com",
+    "joinedAt": {
+      "$date": "2026-08-18T13:25:41.525Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-12T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-10T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u363",
+    "displayName": "Sofia",
+    "email": "sofia363@example.com",
+    "joinedAt": {
+      "$date": "2026-05-29T21:01:50.872Z"
+    }
+  },
+  {
+    "_id": "u364",
+    "displayName": "Sofia",
+    "email": "sofia364@example.com",
+    "joinedAt": {
+      "$date": "2026-11-09T06:13:09.604Z"
+    }
+  },
+  {
+    "_id": "u365",
+    "displayName": "Adil",
+    "email": "adil365@example.com",
+    "joinedAt": {
+      "$date": "2026-01-17T00:59:43.200Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-07-22T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-18T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u366",
+    "displayName": "Karim",
+    "email": "karim366@example.com",
+    "joinedAt": {
+      "$date": "2026-05-21T04:49:33.216Z"
+    }
+  },
+  {
+    "_id": "u367",
+    "displayName": "Miras",
+    "email": "miras367@example.com",
+    "joinedAt": {
+      "$date": "2026-07-20T05:06:47.324Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-11-01T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-30T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u368",
+    "displayName": "Sofia",
+    "email": "sofia368@example.com",
+    "joinedAt": {
+      "$date": "2026-04-17T18:12:51.856Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-30T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-29T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u369",
+    "displayName": "Arman",
+    "email": "arman369@example.com",
+    "joinedAt": {
+      "$date": "2026-03-29T15:55:59.247Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-31T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-30T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u370",
+    "displayName": "Dias",
+    "email": "dias370@example.com",
+    "joinedAt": {
+      "$date": "2026-11-26T07:35:37.025Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-11-26T07:35:37.025Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-10T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u371",
+    "displayName": "Sofia",
+    "email": "sofia371@example.com",
+    "joinedAt": {
+      "$date": "2026-11-19T03:16:36.196Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-11-19T03:16:36.196Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-23T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u372",
+    "displayName": "Amina",
+    "email": "amina372@example.com",
+    "joinedAt": {
+      "$date": "2026-03-21T05:10:21.312Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-11T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-10T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u373",
+    "displayName": "Artem",
+    "email": "artem373@example.com",
+    "joinedAt": {
+      "$date": "2026-11-27T20:33:37.427Z"
+    }
+  },
+  {
+    "_id": "u374",
+    "displayName": "Artem",
+    "email": "artem374@example.com",
+    "joinedAt": {
+      "$date": "2026-03-28T22:40:31.171Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-07-10T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-06T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u375",
+    "displayName": "Daniyar",
+    "email": "daniyar375@example.com",
+    "joinedAt": {
+      "$date": "2026-06-17T04:28:48.829Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-31T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-30T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u376",
+    "displayName": "Madina",
+    "email": "madina376@example.com",
+    "joinedAt": {
+      "$date": "2026-11-15T01:44:42.305Z"
+    }
+  },
+  {
+    "_id": "u377",
+    "displayName": "Diana",
+    "email": "diana377@example.com",
+    "joinedAt": {
+      "$date": "2026-06-22T20:32:07.712Z"
+    }
+  },
+  {
+    "_id": "u378",
+    "displayName": "Madina",
+    "email": "madina378@example.com",
+    "joinedAt": {
+      "$date": "2026-03-08T05:50:41.062Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-07-27T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-23T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u379",
+    "displayName": "Elena",
+    "email": "elena379@example.com",
+    "joinedAt": {
+      "$date": "2026-07-14T18:08:40.146Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-14T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-12T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u380",
+    "displayName": "Amir",
+    "email": "amir380@example.com",
+    "joinedAt": {
+      "$date": "2026-11-04T15:05:31.851Z"
+    }
+  },
+  {
+    "_id": "u381",
+    "displayName": "Diana",
+    "email": "diana381@example.com",
+    "joinedAt": {
+      "$date": "2026-07-08T17:00:37.774Z"
+    }
+  },
+  {
+    "_id": "u382",
+    "displayName": "Dana",
+    "email": "dana382@example.com",
+    "joinedAt": {
+      "$date": "2026-02-23T07:00:36.497Z"
+    }
+  },
+  {
+    "_id": "u383",
+    "displayName": "Ayan",
+    "email": "ayan383@example.com",
+    "joinedAt": {
+      "$date": "2026-12-26T09:49:59.006Z"
+    }
+  },
+  {
+    "_id": "u384",
+    "displayName": "Ayan",
+    "email": "ayan384@example.com",
+    "joinedAt": {
+      "$date": "2026-04-26T20:50:35.549Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-24T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-23T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u385",
+    "displayName": "Diana",
+    "email": "diana385@example.com",
+    "joinedAt": {
+      "$date": "2026-03-03T03:00:20.426Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-08-01T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-28T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u386",
+    "displayName": "Aisha",
+    "email": "aisha386@example.com",
+    "joinedAt": {
+      "$date": "2026-09-08T02:28:12.328Z"
+    }
+  },
+  {
+    "_id": "u387",
+    "displayName": "Yasmin",
+    "email": "yasmin387@example.com",
+    "joinedAt": {
+      "$date": "2026-03-22T00:12:21.527Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-30T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-29T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u388",
+    "displayName": "Malika",
+    "email": "malika388@example.com",
+    "joinedAt": {
+      "$date": "2026-08-17T12:14:57.001Z"
+    }
+  },
+  {
+    "_id": "u389",
+    "displayName": "Timur",
+    "email": "timur389@example.com",
+    "joinedAt": {
+      "$date": "2026-03-04T14:32:16.247Z"
+    }
+  },
+  {
+    "_id": "u390",
+    "displayName": "Alina",
+    "email": "alina390@example.com",
+    "joinedAt": {
+      "$date": "2026-04-17T04:38:07.667Z"
+    }
+  },
+  {
+    "_id": "u391",
+    "displayName": "Nikita",
+    "email": "nikita391@example.com",
+    "joinedAt": {
+      "$date": "2026-04-29T10:56:06.950Z"
+    }
+  },
+  {
+    "_id": "u392",
+    "displayName": "Karim",
+    "email": "karim392@example.com",
+    "joinedAt": {
+      "$date": "2026-08-26T16:15:53.115Z"
+    }
+  },
+  {
+    "_id": "u393",
+    "displayName": "Adil",
+    "email": "adil393@example.com",
+    "joinedAt": {
+      "$date": "2026-01-12T15:17:16.592Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-03T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-01T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u394",
+    "displayName": "Aisha",
+    "email": "aisha394@example.com",
+    "joinedAt": {
+      "$date": "2026-11-16T20:49:29.982Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-11-16T20:49:29.982Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-25T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u395",
+    "displayName": "Elena",
+    "email": "elena395@example.com",
+    "joinedAt": {
+      "$date": "2026-04-28T20:00:43.091Z"
+    }
+  },
+  {
+    "_id": "u396",
+    "displayName": "Malika",
+    "email": "malika396@example.com",
+    "joinedAt": {
+      "$date": "2026-03-27T04:22:53.497Z"
+    }
+  },
+  {
+    "_id": "u397",
+    "displayName": "Aruzhan",
+    "email": "aruzhan397@example.com",
+    "joinedAt": {
+      "$date": "2026-01-14T20:51:10.039Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-16T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-15T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u398",
+    "displayName": "Diana",
+    "email": "diana398@example.com",
+    "joinedAt": {
+      "$date": "2026-01-25T20:24:36.882Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-05T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-04T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u399",
+    "displayName": "Ali",
+    "email": "ali399@example.com",
+    "joinedAt": {
+      "$date": "2026-01-30T20:02:43.075Z"
+    }
+  },
+  {
+    "_id": "u400",
+    "displayName": "Nikita",
+    "email": "nikita400@example.com",
+    "joinedAt": {
+      "$date": "2026-01-25T07:11:55.666Z"
+    }
+  },
+  {
+    "_id": "u401",
+    "displayName": "Artem",
+    "email": "artem401@example.com",
+    "joinedAt": {
+      "$date": "2026-04-13T01:53:14.925Z"
+    }
+  },
+  {
+    "_id": "u402",
+    "displayName": "Sofia",
+    "email": "sofia402@example.com",
+    "joinedAt": {
+      "$date": "2026-01-01T14:29:08.814Z"
+    }
+  },
+  {
+    "_id": "u403",
+    "displayName": "Karim",
+    "email": "karim403@example.com",
+    "joinedAt": {
+      "$date": "2026-06-10T10:08:11.713Z"
+    }
+  },
+  {
+    "_id": "u404",
+    "displayName": "Amir",
+    "email": "amir404@example.com",
+    "joinedAt": {
+      "$date": "2026-09-20T07:26:53.427Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-22T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-20T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u405",
+    "displayName": "Yasmin",
+    "email": "yasmin405@example.com",
+    "joinedAt": {
+      "$date": "2026-05-21T23:23:20.199Z"
+    }
+  },
+  {
+    "_id": "u406",
+    "displayName": "Ilya",
+    "email": "ilya406@example.com",
+    "joinedAt": {
+      "$date": "2026-05-12T06:34:46.660Z"
+    }
+  },
+  {
+    "_id": "u407",
+    "displayName": "Timur",
+    "email": "timur407@example.com",
+    "joinedAt": {
+      "$date": "2026-09-02T02:17:17.140Z"
+    }
+  },
+  {
+    "_id": "u408",
+    "displayName": "Ayan",
+    "email": "ayan408@example.com",
+    "joinedAt": {
+      "$date": "2026-06-05T09:17:23.342Z"
+    }
+  },
+  {
+    "_id": "u409",
+    "displayName": "Maksim",
+    "email": "maksim409@example.com",
+    "joinedAt": {
+      "$date": "2026-11-26T10:20:25.086Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-11-26T10:20:25.086Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-01T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u410",
+    "displayName": "Aruzhan",
+    "email": "aruzhan410@example.com",
+    "joinedAt": {
+      "$date": "2026-03-08T16:17:29.482Z"
+    }
+  },
+  {
+    "_id": "u411",
+    "displayName": "Madina",
+    "email": "madina411@example.com",
+    "joinedAt": {
+      "$date": "2026-11-22T06:57:59.099Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-11-22T06:57:59.099Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-09T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u412",
+    "displayName": "Miras",
+    "email": "miras412@example.com",
+    "joinedAt": {
+      "$date": "2026-10-08T21:25:36.323Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-08T21:25:36.323Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-26T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u413",
+    "displayName": "Zarina",
+    "email": "zarina413@example.com",
+    "joinedAt": {
+      "$date": "2026-02-25T05:48:50.930Z"
+    }
+  },
+  {
+    "_id": "u414",
+    "displayName": "Nikita",
+    "email": "nikita414@example.com",
+    "joinedAt": {
+      "$date": "2026-05-19T13:00:06.267Z"
+    }
+  },
+  {
+    "_id": "u415",
+    "displayName": "Dana",
+    "email": "dana415@example.com",
+    "joinedAt": {
+      "$date": "2026-03-19T08:36:05.554Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-11T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-09T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u416",
+    "displayName": "Ayan",
+    "email": "ayan416@example.com",
+    "joinedAt": {
+      "$date": "2026-08-09T09:48:30.182Z"
+    }
+  },
+  {
+    "_id": "u417",
+    "displayName": "Adil",
+    "email": "adil417@example.com",
+    "joinedAt": {
+      "$date": "2026-09-17T21:07:48.742Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-09-17T21:07:48.742Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-24T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u418",
+    "displayName": "Kamila",
+    "email": "kamila418@example.com",
+    "joinedAt": {
+      "$date": "2026-05-23T01:12:10.697Z"
+    }
+  },
+  {
+    "_id": "u419",
+    "displayName": "Aruzhan",
+    "email": "aruzhan419@example.com",
+    "joinedAt": {
+      "$date": "2026-12-01T16:37:13.906Z"
+    }
+  },
+  {
+    "_id": "u420",
+    "displayName": "Anna",
+    "email": "anna420@example.com",
+    "joinedAt": {
+      "$date": "2026-08-24T20:27:33.110Z"
+    }
+  },
+  {
+    "_id": "u421",
+    "displayName": "Arina",
+    "email": "arina421@example.com",
+    "joinedAt": {
+      "$date": "2026-07-31T15:32:05.305Z"
+    }
+  },
+  {
+    "_id": "u422",
+    "displayName": "Aisha",
+    "email": "aisha422@example.com",
+    "joinedAt": {
+      "$date": "2026-12-04T15:08:08.879Z"
+    }
+  },
+  {
+    "_id": "u423",
+    "displayName": "Ali",
+    "email": "ali423@example.com",
+    "joinedAt": {
+      "$date": "2026-07-23T05:50:19.728Z"
+    }
+  },
+  {
+    "_id": "u424",
+    "displayName": "Roman",
+    "email": "roman424@example.com",
+    "joinedAt": {
+      "$date": "2026-02-28T18:27:18.407Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-27T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-25T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u425",
+    "displayName": "Timur",
+    "email": "timur425@example.com",
+    "joinedAt": {
+      "$date": "2026-10-14T15:52:53.530Z"
+    }
+  },
+  {
+    "_id": "u426",
+    "displayName": "Karim",
+    "email": "karim426@example.com",
+    "joinedAt": {
+      "$date": "2026-01-21T15:26:00.251Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-07-07T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-03T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u427",
+    "displayName": "Madina",
+    "email": "madina427@example.com",
+    "joinedAt": {
+      "$date": "2026-04-02T22:32:21.010Z"
+    }
+  },
+  {
+    "_id": "u428",
+    "displayName": "Elena",
+    "email": "elena428@example.com",
+    "joinedAt": {
+      "$date": "2026-05-01T16:48:09.686Z"
+    }
+  },
+  {
+    "_id": "u429",
+    "displayName": "Amina",
+    "email": "amina429@example.com",
+    "joinedAt": {
+      "$date": "2026-06-20T07:30:13.993Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-15T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-14T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u430",
+    "displayName": "Amina",
+    "email": "amina430@example.com",
+    "joinedAt": {
+      "$date": "2026-01-11T14:55:42.145Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-21T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-19T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u431",
+    "displayName": "Kamila",
+    "email": "kamila431@example.com",
+    "joinedAt": {
+      "$date": "2026-05-29T23:35:20.201Z"
+    }
+  },
+  {
+    "_id": "u432",
+    "displayName": "Kamila",
+    "email": "kamila432@example.com",
+    "joinedAt": {
+      "$date": "2026-05-12T09:37:13.097Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-09T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-08T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u433",
+    "displayName": "Roman",
+    "email": "roman433@example.com",
+    "joinedAt": {
+      "$date": "2026-08-08T18:30:18.231Z"
+    }
+  },
+  {
+    "_id": "u434",
+    "displayName": "Nikita",
+    "email": "nikita434@example.com",
+    "joinedAt": {
+      "$date": "2026-11-20T15:38:38.884Z"
+    }
+  },
+  {
+    "_id": "u435",
+    "displayName": "Artem",
+    "email": "artem435@example.com",
+    "joinedAt": {
+      "$date": "2026-12-29T06:12:48.399Z"
+    }
+  },
+  {
+    "_id": "u436",
+    "displayName": "Nikita",
+    "email": "nikita436@example.com",
+    "joinedAt": {
+      "$date": "2026-09-30T12:53:47.935Z"
+    }
+  },
+  {
+    "_id": "u437",
+    "displayName": "Olzhas",
+    "email": "olzhas437@example.com",
+    "joinedAt": {
+      "$date": "2026-04-11T05:31:08.854Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-14T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-13T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u438",
+    "displayName": "Ilya",
+    "email": "ilya438@example.com",
+    "joinedAt": {
+      "$date": "2026-07-21T06:10:18.118Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-30T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-29T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u439",
+    "displayName": "Dias",
+    "email": "dias439@example.com",
+    "joinedAt": {
+      "$date": "2026-02-24T20:45:10.202Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-07-09T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-05T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u440",
+    "displayName": "Ayan",
+    "email": "ayan440@example.com",
+    "joinedAt": {
+      "$date": "2026-03-24T02:25:46.671Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-04T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-02T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u441",
+    "displayName": "Olzhas",
+    "email": "olzhas441@example.com",
+    "joinedAt": {
+      "$date": "2026-10-14T20:59:49.327Z"
+    }
+  },
+  {
+    "_id": "u442",
+    "displayName": "Sofia",
+    "email": "sofia442@example.com",
+    "joinedAt": {
+      "$date": "2026-08-17T21:53:49.552Z"
+    }
+  },
+  {
+    "_id": "u443",
+    "displayName": "Roman",
+    "email": "roman443@example.com",
+    "joinedAt": {
+      "$date": "2026-07-12T06:57:12.525Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-11T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-10T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u444",
+    "displayName": "Dana",
+    "email": "dana444@example.com",
+    "joinedAt": {
+      "$date": "2026-07-29T08:37:25.267Z"
+    }
+  },
+  {
+    "_id": "u445",
+    "displayName": "Ayan",
+    "email": "ayan445@example.com",
+    "joinedAt": {
+      "$date": "2026-12-03T05:42:36.586Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-03T05:42:36.586Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-20T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u446",
+    "displayName": "Amir",
+    "email": "amir446@example.com",
+    "joinedAt": {
+      "$date": "2026-05-04T09:28:48.914Z"
+    }
+  },
+  {
+    "_id": "u447",
+    "displayName": "Aruzhan",
+    "email": "aruzhan447@example.com",
+    "joinedAt": {
+      "$date": "2026-06-16T15:31:50.444Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-22T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-21T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u448",
+    "displayName": "Anna",
+    "email": "anna448@example.com",
+    "joinedAt": {
+      "$date": "2026-02-19T19:00:04.422Z"
+    }
+  },
+  {
+    "_id": "u449",
+    "displayName": "Aruzhan",
+    "email": "aruzhan449@example.com",
+    "joinedAt": {
+      "$date": "2026-07-29T22:15:06.553Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-07-29T22:15:06.553Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-16T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u450",
+    "displayName": "Arina",
+    "email": "arina450@example.com",
+    "joinedAt": {
+      "$date": "2026-07-07T11:14:56.983Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-19T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-17T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u451",
+    "displayName": "Kamila",
+    "email": "kamila451@example.com",
+    "joinedAt": {
+      "$date": "2026-02-17T10:21:00.273Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-21T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-20T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u452",
+    "displayName": "Alina",
+    "email": "alina452@example.com",
+    "joinedAt": {
+      "$date": "2026-12-27T09:49:04.797Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-27T09:49:04.797Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-26T09:49:04.797Z"
+      }
+    }
+  },
+  {
+    "_id": "u453",
+    "displayName": "Olzhas",
+    "email": "olzhas453@example.com",
+    "joinedAt": {
+      "$date": "2026-05-03T16:00:31.634Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-07-12T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-08T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u454",
+    "displayName": "Dana",
+    "email": "dana454@example.com",
+    "joinedAt": {
+      "$date": "2026-04-17T09:43:27.440Z"
+    }
+  },
+  {
+    "_id": "u455",
+    "displayName": "Zarina",
+    "email": "zarina455@example.com",
+    "joinedAt": {
+      "$date": "2026-12-19T07:51:22.067Z"
+    }
+  },
+  {
+    "_id": "u456",
+    "displayName": "Madina",
+    "email": "madina456@example.com",
+    "joinedAt": {
+      "$date": "2026-07-12T09:47:04.732Z"
+    }
+  },
+  {
+    "_id": "u457",
+    "displayName": "Ayan",
+    "email": "ayan457@example.com",
+    "joinedAt": {
+      "$date": "2026-01-24T14:38:28.766Z"
+    }
+  },
+  {
+    "_id": "u458",
+    "displayName": "Nikita",
+    "email": "nikita458@example.com",
+    "joinedAt": {
+      "$date": "2026-01-04T02:53:36.452Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-31T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-29T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u459",
+    "displayName": "Artem",
+    "email": "artem459@example.com",
+    "joinedAt": {
+      "$date": "2026-05-22T23:36:35.651Z"
+    }
+  },
+  {
+    "_id": "u460",
+    "displayName": "Arman",
+    "email": "arman460@example.com",
+    "joinedAt": {
+      "$date": "2026-08-27T19:07:52.772Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-08-27T19:07:52.772Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-10T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u461",
+    "displayName": "Madina",
+    "email": "madina461@example.com",
+    "joinedAt": {
+      "$date": "2026-11-16T04:47:28.242Z"
+    }
+  },
+  {
+    "_id": "u462",
+    "displayName": "Maksim",
+    "email": "maksim462@example.com",
+    "joinedAt": {
+      "$date": "2026-06-03T02:10:16.893Z"
+    }
+  },
+  {
+    "_id": "u463",
+    "displayName": "Malika",
+    "email": "malika463@example.com",
+    "joinedAt": {
+      "$date": "2026-04-03T04:50:17.285Z"
+    }
+  },
+  {
+    "_id": "u464",
+    "displayName": "Adil",
+    "email": "adil464@example.com",
+    "joinedAt": {
+      "$date": "2026-04-03T14:26:15.036Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-02T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-01T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u465",
+    "displayName": "Dias",
+    "email": "dias465@example.com",
+    "joinedAt": {
+      "$date": "2026-01-17T16:28:44.512Z"
+    }
+  },
+  {
+    "_id": "u466",
+    "displayName": "Roman",
+    "email": "roman466@example.com",
+    "joinedAt": {
+      "$date": "2026-06-18T04:08:45.695Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-10-12T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-10T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u467",
+    "displayName": "Diana",
+    "email": "diana467@example.com",
+    "joinedAt": {
+      "$date": "2026-10-07T22:37:11.757Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-11T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-10T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u468",
+    "displayName": "Arman",
+    "email": "arman468@example.com",
+    "joinedAt": {
+      "$date": "2026-08-09T11:27:11.708Z"
+    }
+  },
+  {
+    "_id": "u469",
+    "displayName": "Maksim",
+    "email": "maksim469@example.com",
+    "joinedAt": {
+      "$date": "2026-10-03T00:53:10.492Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-24T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-22T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u470",
+    "displayName": "Timur",
+    "email": "timur470@example.com",
+    "joinedAt": {
+      "$date": "2026-03-09T15:22:57.991Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-30T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-28T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u471",
+    "displayName": "Daria",
+    "email": "daria471@example.com",
+    "joinedAt": {
+      "$date": "2026-03-29T08:01:59.967Z"
+    }
+  },
+  {
+    "_id": "u472",
+    "displayName": "Olzhas",
+    "email": "olzhas472@example.com",
+    "joinedAt": {
+      "$date": "2026-03-21T06:13:16.488Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-03T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-01T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u473",
+    "displayName": "Maksim",
+    "email": "maksim473@example.com",
+    "joinedAt": {
+      "$date": "2026-07-13T09:59:49.674Z"
+    }
+  },
+  {
+    "_id": "u474",
+    "displayName": "Amina",
+    "email": "amina474@example.com",
+    "joinedAt": {
+      "$date": "2026-10-16T10:39:42.506Z"
+    }
+  },
+  {
+    "_id": "u475",
+    "displayName": "Aruzhan",
+    "email": "aruzhan475@example.com",
+    "joinedAt": {
+      "$date": "2026-09-03T09:04:15.195Z"
+    }
+  },
+  {
+    "_id": "u476",
+    "displayName": "Madina",
+    "email": "madina476@example.com",
+    "joinedAt": {
+      "$date": "2026-03-26T07:33:52.499Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-12-06T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-05T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u477",
+    "displayName": "Maksim",
+    "email": "maksim477@example.com",
+    "joinedAt": {
+      "$date": "2026-07-25T12:56:28.040Z"
+    }
+  },
+  {
+    "_id": "u478",
+    "displayName": "Malika",
+    "email": "malika478@example.com",
+    "joinedAt": {
+      "$date": "2026-11-10T00:38:38.892Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-11-10T00:38:38.892Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-18T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u479",
+    "displayName": "Timur",
+    "email": "timur479@example.com",
+    "joinedAt": {
+      "$date": "2026-01-02T20:24:06.289Z"
+    }
+  },
+  {
+    "_id": "u480",
+    "displayName": "Timur",
+    "email": "timur480@example.com",
+    "joinedAt": {
+      "$date": "2026-04-09T17:34:41.324Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-11-01T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-30T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u481",
+    "displayName": "Malika",
+    "email": "malika481@example.com",
+    "joinedAt": {
+      "$date": "2026-10-24T00:15:27.567Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-14T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-13T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u482",
+    "displayName": "Ali",
+    "email": "ali482@example.com",
+    "joinedAt": {
+      "$date": "2026-03-22T21:48:13.643Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-08-01T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-28T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u483",
+    "displayName": "Nikita",
+    "email": "nikita483@example.com",
+    "joinedAt": {
+      "$date": "2026-04-01T06:53:08.076Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-07-30T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-26T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u484",
+    "displayName": "Daniyar",
+    "email": "daniyar484@example.com",
+    "joinedAt": {
+      "$date": "2026-08-04T13:13:58.763Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-24T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-22T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u485",
+    "displayName": "Ayan",
+    "email": "ayan485@example.com",
+    "joinedAt": {
+      "$date": "2026-05-10T13:58:28.420Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-12-10T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-09T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u486",
+    "displayName": "Malika",
+    "email": "malika486@example.com",
+    "joinedAt": {
+      "$date": "2026-05-25T16:32:54.430Z"
+    },
+    "subscription": {
+      "plan": "basic",
+      "startsAt": {
+        "$date": "2026-10-07T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-05T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u487",
+    "displayName": "Artem",
+    "email": "artem487@example.com",
+    "joinedAt": {
+      "$date": "2026-05-29T02:16:38.688Z"
+    }
+  },
+  {
+    "_id": "u488",
+    "displayName": "Aruzhan",
+    "email": "aruzhan488@example.com",
+    "joinedAt": {
+      "$date": "2026-01-07T11:00:32.768Z"
+    },
+    "subscription": {
+      "plan": "standard",
+      "startsAt": {
+        "$date": "2026-10-16T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-14T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u489",
+    "displayName": "Amir",
+    "email": "amir489@example.com",
+    "joinedAt": {
+      "$date": "2026-02-04T17:06:15.546Z"
+    },
+    "subscription": {
+      "plan": "premium",
+      "startsAt": {
+        "$date": "2026-12-11T08:36:56.036Z"
+      },
+      "endsAt": {
+        "$date": "2027-01-10T08:36:56.036Z"
+      }
+    }
+  },
+  {
+    "_id": "u490",
+    "displayName": "Aisha",
+    "email": "aisha490@example.com",
+    "joinedAt": {
+      "$date": "2026-07-08T00:48:44.991Z"
+    }
+  },
+  {
+    "_id": "u491",
+    "displayName": "Yasmin",
+    "email": "yasmin491@example.com",
+    "joinedAt": {
+      "$date": "2026-03-01T20:38:33.602Z"
+    }
+  },
+  {
+    "_id": "u492",
+    "displayName": "Elena",
+    "email": "elena492@example.com",
+    "joinedAt": {
+      "$date": "2026-12-17T22:54:06.027Z"
+    }
+  },
+  {
+    "_id": "u493",
+    "displayName": "Ayan",
+    "email": "ayan493@example.com",
+    "joinedAt": {
+      "$date": "2026-03-10T18:53:05.769Z"
+    }
+  },
+  {
+    "_id": "u494",
+    "displayName": "Ali",
+    "email": "ali494@example.com",
+    "joinedAt": {
+      "$date": "2026-06-11T06:28:54.974Z"
+    }
+  },
+  {
+    "_id": "u495",
+    "displayName": "Amir",
+    "email": "amir495@example.com",
+    "joinedAt": {
+      "$date": "2026-07-08T22:59:54.230Z"
+    }
+  },
+  {
+    "_id": "u496",
+    "displayName": "Anna",
+    "email": "anna496@example.com",
+    "joinedAt": {
+      "$date": "2026-01-09T14:31:41.496Z"
+    }
+  },
+  {
+    "_id": "u497",
+    "displayName": "Nikita",
+    "email": "nikita497@example.com",
+    "joinedAt": {
+      "$date": "2026-09-08T09:45:55.517Z"
+    }
+  },
+  {
+    "_id": "u498",
+    "displayName": "Arina",
+    "email": "arina498@example.com",
+    "joinedAt": {
+      "$date": "2026-05-03T01:23:57.348Z"
+    }
+  },
+  {
+    "_id": "u499",
+    "displayName": "Dias",
+    "email": "dias499@example.com",
+    "joinedAt": {
+      "$date": "2026-08-21T03:00:40.707Z"
+    }
+  },
+  {
+    "_id": "u500",
+    "displayName": "Aruzhan",
+    "email": "aruzhan500@example.com",
+    "joinedAt": {
+      "$date": "2026-03-28T23:46:15.469Z"
+    }
+  }
+]

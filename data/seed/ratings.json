@@ -1,0 +1,9002 @@
+[
+  {
+    "_id": "r1",
+    "userId": "u409",
+    "titleId": "m20",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-20T03:06:09.086Z"
+    }
+  },
+  {
+    "_id": "r2",
+    "userId": "u90",
+    "titleId": "m9",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-08-04T01:02:44.036Z"
+    }
+  },
+  {
+    "_id": "r3",
+    "userId": "u11",
+    "titleId": "m94",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-24T14:57:27.036Z"
+    }
+  },
+  {
+    "_id": "r4",
+    "userId": "u128",
+    "titleId": "m83",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-29T00:30:02.036Z"
+    }
+  },
+  {
+    "_id": "r5",
+    "userId": "u157",
+    "titleId": "m121",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-25T08:35:52.677Z"
+    }
+  },
+  {
+    "_id": "r6",
+    "userId": "u188",
+    "titleId": "m104",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-15T18:41:22.036Z"
+    }
+  },
+  {
+    "_id": "r7",
+    "userId": "u162",
+    "titleId": "m13",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-12T18:07:59.496Z"
+    }
+  },
+  {
+    "_id": "r8",
+    "userId": "u332",
+    "titleId": "m155",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-04T16:22:55.036Z"
+    }
+  },
+  {
+    "_id": "r9",
+    "userId": "u75",
+    "titleId": "m10",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-08T21:08:13.036Z"
+    }
+  },
+  {
+    "_id": "r10",
+    "userId": "u129",
+    "titleId": "m52",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-10-10T21:04:59.036Z"
+    }
+  },
+  {
+    "_id": "r11",
+    "userId": "u253",
+    "titleId": "m6",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-29T01:25:30.036Z"
+    }
+  },
+  {
+    "_id": "r12",
+    "userId": "u347",
+    "titleId": "m5",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-25T12:33:20.036Z"
+    }
+  },
+  {
+    "_id": "r13",
+    "userId": "u242",
+    "titleId": "m18",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-17T01:07:45.036Z"
+    }
+  },
+  {
+    "_id": "r14",
+    "userId": "u75",
+    "titleId": "m124",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-05T14:19:30.036Z"
+    }
+  },
+  {
+    "_id": "r15",
+    "userId": "u175",
+    "titleId": "m4",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-16T15:42:24.036Z"
+    }
+  },
+  {
+    "_id": "r16",
+    "userId": "u308",
+    "titleId": "m8",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-26T18:35:49.036Z"
+    }
+  },
+  {
+    "_id": "r17",
+    "userId": "u482",
+    "titleId": "m12",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-27T23:33:47.036Z"
+    }
+  },
+  {
+    "_id": "r18",
+    "userId": "u256",
+    "titleId": "m14",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-27T01:21:27.036Z"
+    }
+  },
+  {
+    "_id": "r19",
+    "userId": "u482",
+    "titleId": "m4",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-25T13:52:08.036Z"
+    }
+  },
+  {
+    "_id": "r20",
+    "userId": "u5",
+    "titleId": "m19",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-08-18T14:38:08.632Z"
+    }
+  },
+  {
+    "_id": "r21",
+    "userId": "u117",
+    "titleId": "m131",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-07T00:37:16.036Z"
+    }
+  },
+  {
+    "_id": "r22",
+    "userId": "u483",
+    "titleId": "m170",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-15T00:35:05.036Z"
+    }
+  },
+  {
+    "_id": "r23",
+    "userId": "u302",
+    "titleId": "m88",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-20T18:56:11.036Z"
+    }
+  },
+  {
+    "_id": "r24",
+    "userId": "u316",
+    "titleId": "m144",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-13T22:59:41.036Z"
+    }
+  },
+  {
+    "_id": "r25",
+    "userId": "u4",
+    "titleId": "m115",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-20T22:04:27.036Z"
+    }
+  },
+  {
+    "_id": "r26",
+    "userId": "u213",
+    "titleId": "m5",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-13T16:28:30.036Z"
+    }
+  },
+  {
+    "_id": "r27",
+    "userId": "u92",
+    "titleId": "m53",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-08-02T18:47:24.135Z"
+    }
+  },
+  {
+    "_id": "r28",
+    "userId": "u197",
+    "titleId": "m18",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-24T17:52:21.036Z"
+    }
+  },
+  {
+    "_id": "r29",
+    "userId": "u188",
+    "titleId": "m13",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-08T02:16:07.036Z"
+    }
+  },
+  {
+    "_id": "r30",
+    "userId": "u253",
+    "titleId": "m114",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-28T18:50:00.036Z"
+    }
+  },
+  {
+    "_id": "r31",
+    "userId": "u89",
+    "titleId": "m30",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-13T14:46:18.036Z"
+    }
+  },
+  {
+    "_id": "r32",
+    "userId": "u203",
+    "titleId": "m98",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-25T00:15:31.036Z"
+    }
+  },
+  {
+    "_id": "r33",
+    "userId": "u233",
+    "titleId": "m18",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-23T18:19:34.036Z"
+    }
+  },
+  {
+    "_id": "r34",
+    "userId": "u412",
+    "titleId": "m200",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-16T08:43:43.323Z"
+    }
+  },
+  {
+    "_id": "r35",
+    "userId": "u235",
+    "titleId": "m10",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-20T03:13:06.036Z"
+    }
+  },
+  {
+    "_id": "r36",
+    "userId": "u302",
+    "titleId": "m117",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-10T20:53:04.036Z"
+    }
+  },
+  {
+    "_id": "r37",
+    "userId": "u64",
+    "titleId": "m143",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-11T00:33:00.036Z"
+    }
+  },
+  {
+    "_id": "r38",
+    "userId": "u79",
+    "titleId": "m60",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-26T14:58:51.861Z"
+    }
+  },
+  {
+    "_id": "r39",
+    "userId": "u393",
+    "titleId": "m130",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-14T11:12:53.036Z"
+    }
+  },
+  {
+    "_id": "r40",
+    "userId": "u21",
+    "titleId": "m14",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-26T04:13:43.036Z"
+    }
+  },
+  {
+    "_id": "r41",
+    "userId": "u409",
+    "titleId": "m14",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-30T15:18:04.086Z"
+    }
+  },
+  {
+    "_id": "r42",
+    "userId": "u328",
+    "titleId": "m188",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-10T00:10:38.036Z"
+    }
+  },
+  {
+    "_id": "r43",
+    "userId": "u426",
+    "titleId": "m7",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-18T19:06:49.036Z"
+    }
+  },
+  {
+    "_id": "r44",
+    "userId": "u89",
+    "titleId": "m158",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-29T12:05:44.036Z"
+    }
+  },
+  {
+    "_id": "r45",
+    "userId": "u371",
+    "titleId": "m8",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-09T05:53:15.196Z"
+    }
+  },
+  {
+    "_id": "r46",
+    "userId": "u57",
+    "titleId": "m52",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-04T06:09:56.036Z"
+    }
+  },
+  {
+    "_id": "r47",
+    "userId": "u322",
+    "titleId": "m15",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-29T17:08:27.036Z"
+    }
+  },
+  {
+    "_id": "r48",
+    "userId": "u107",
+    "titleId": "m15",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-08T17:53:56.036Z"
+    }
+  },
+  {
+    "_id": "r49",
+    "userId": "u299",
+    "titleId": "m80",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-01T04:01:02.036Z"
+    }
+  },
+  {
+    "_id": "r50",
+    "userId": "u5",
+    "titleId": "m122",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-13T07:47:52.632Z"
+    }
+  },
+  {
+    "_id": "r51",
+    "userId": "u5",
+    "titleId": "m99",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-07-29T18:58:56.632Z"
+    }
+  },
+  {
+    "_id": "r52",
+    "userId": "u156",
+    "titleId": "m10",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-27T00:25:18.036Z"
+    }
+  },
+  {
+    "_id": "r53",
+    "userId": "u393",
+    "titleId": "m70",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-20T02:52:46.036Z"
+    }
+  },
+  {
+    "_id": "r54",
+    "userId": "u5",
+    "titleId": "m64",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-08T23:20:55.632Z"
+    }
+  },
+  {
+    "_id": "r55",
+    "userId": "u74",
+    "titleId": "m58",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-23T02:12:30.122Z"
+    }
+  },
+  {
+    "_id": "r56",
+    "userId": "u439",
+    "titleId": "m59",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-07-15T15:12:44.036Z"
+    }
+  },
+  {
+    "_id": "r57",
+    "userId": "u346",
+    "titleId": "m59",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-07-14T05:17:08.036Z"
+    }
+  },
+  {
+    "_id": "r58",
+    "userId": "u203",
+    "titleId": "m6",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-10-26T09:58:45.036Z"
+    }
+  },
+  {
+    "_id": "r59",
+    "userId": "u32",
+    "titleId": "m43",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-08T11:55:12.036Z"
+    }
+  },
+  {
+    "_id": "r60",
+    "userId": "u204",
+    "titleId": "m20",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-15T06:19:48.036Z"
+    }
+  },
+  {
+    "_id": "r61",
+    "userId": "u393",
+    "titleId": "m5",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-10-06T14:14:24.036Z"
+    }
+  },
+  {
+    "_id": "r62",
+    "userId": "u19",
+    "titleId": "m186",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-07-29T06:33:58.863Z"
+    }
+  },
+  {
+    "_id": "r63",
+    "userId": "u371",
+    "titleId": "m115",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-27T12:13:33.196Z"
+    }
+  },
+  {
+    "_id": "r64",
+    "userId": "u253",
+    "titleId": "m100",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-15T00:55:37.036Z"
+    }
+  },
+  {
+    "_id": "r65",
+    "userId": "u482",
+    "titleId": "m5",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-01T02:47:46.036Z"
+    }
+  },
+  {
+    "_id": "r66",
+    "userId": "u176",
+    "titleId": "m4",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-26T15:34:49.036Z"
+    }
+  },
+  {
+    "_id": "r67",
+    "userId": "u178",
+    "titleId": "m89",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-01T04:31:07.036Z"
+    }
+  },
+  {
+    "_id": "r68",
+    "userId": "u75",
+    "titleId": "m182",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-26T22:35:37.036Z"
+    }
+  },
+  {
+    "_id": "r69",
+    "userId": "u367",
+    "titleId": "m88",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-21T03:17:14.036Z"
+    }
+  },
+  {
+    "_id": "r70",
+    "userId": "u426",
+    "titleId": "m52",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-30T03:26:24.036Z"
+    }
+  },
+  {
+    "_id": "r71",
+    "userId": "u379",
+    "titleId": "m33",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-26T21:40:01.036Z"
+    }
+  },
+  {
+    "_id": "r72",
+    "userId": "u152",
+    "titleId": "m143",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-22T05:49:47.767Z"
+    }
+  },
+  {
+    "_id": "r73",
+    "userId": "u299",
+    "titleId": "m21",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-30T14:44:44.036Z"
+    }
+  },
+  {
+    "_id": "r74",
+    "userId": "u1",
+    "titleId": "m5",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-04T22:21:35.036Z"
+    }
+  },
+  {
+    "_id": "r75",
+    "userId": "u361",
+    "titleId": "m180",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-15T22:58:04.036Z"
+    }
+  },
+  {
+    "_id": "r76",
+    "userId": "u27",
+    "titleId": "m15",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-20T17:48:56.036Z"
+    }
+  },
+  {
+    "_id": "r77",
+    "userId": "u255",
+    "titleId": "m139",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-24T04:20:14.036Z"
+    }
+  },
+  {
+    "_id": "r78",
+    "userId": "u346",
+    "titleId": "m1",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-19T12:57:18.036Z"
+    }
+  },
+  {
+    "_id": "r79",
+    "userId": "u129",
+    "titleId": "m7",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-07-13T13:45:55.036Z"
+    }
+  },
+  {
+    "_id": "r80",
+    "userId": "u415",
+    "titleId": "m11",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-25T12:04:41.036Z"
+    }
+  },
+  {
+    "_id": "r81",
+    "userId": "u453",
+    "titleId": "m165",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-08-03T22:08:30.036Z"
+    }
+  },
+  {
+    "_id": "r82",
+    "userId": "u19",
+    "titleId": "m51",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-24T18:11:39.863Z"
+    }
+  },
+  {
+    "_id": "r83",
+    "userId": "u86",
+    "titleId": "m51",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-10T10:51:10.036Z"
+    }
+  },
+  {
+    "_id": "r84",
+    "userId": "u115",
+    "titleId": "m14",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-23T07:10:21.319Z"
+    }
+  },
+  {
+    "_id": "r85",
+    "userId": "u56",
+    "titleId": "m112",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-13T00:53:24.036Z"
+    }
+  },
+  {
+    "_id": "r86",
+    "userId": "u415",
+    "titleId": "m91",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-27T20:55:13.036Z"
+    }
+  },
+  {
+    "_id": "r87",
+    "userId": "u486",
+    "titleId": "m53",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-10-22T00:06:27.036Z"
+    }
+  },
+  {
+    "_id": "r88",
+    "userId": "u85",
+    "titleId": "m16",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-06T02:51:26.036Z"
+    }
+  },
+  {
+    "_id": "r89",
+    "userId": "u385",
+    "titleId": "m9",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-10-19T13:55:43.036Z"
+    }
+  },
+  {
+    "_id": "r90",
+    "userId": "u131",
+    "titleId": "m86",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-02T11:09:47.036Z"
+    }
+  },
+  {
+    "_id": "r91",
+    "userId": "u440",
+    "titleId": "m91",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-19T04:28:30.036Z"
+    }
+  },
+  {
+    "_id": "r92",
+    "userId": "u466",
+    "titleId": "m20",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-14T16:52:18.036Z"
+    }
+  },
+  {
+    "_id": "r93",
+    "userId": "u32",
+    "titleId": "m11",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-14T17:39:27.036Z"
+    }
+  },
+  {
+    "_id": "r94",
+    "userId": "u478",
+    "titleId": "m197",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-10T11:35:25.892Z"
+    }
+  },
+  {
+    "_id": "r95",
+    "userId": "u178",
+    "titleId": "m5",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-07-17T11:59:03.036Z"
+    }
+  },
+  {
+    "_id": "r96",
+    "userId": "u199",
+    "titleId": "m17",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-22T11:58:41.036Z"
+    }
+  },
+  {
+    "_id": "r97",
+    "userId": "u108",
+    "titleId": "m19",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-03T04:51:52.036Z"
+    }
+  },
+  {
+    "_id": "r98",
+    "userId": "u347",
+    "titleId": "m11",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-20T05:40:36.036Z"
+    }
+  },
+  {
+    "_id": "r99",
+    "userId": "u426",
+    "titleId": "m127",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-07-17T06:19:54.036Z"
+    }
+  },
+  {
+    "_id": "r100",
+    "userId": "u472",
+    "titleId": "m151",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-21T21:31:52.036Z"
+    }
+  },
+  {
+    "_id": "r101",
+    "userId": "u324",
+    "titleId": "m9",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-15T03:30:35.036Z"
+    }
+  },
+  {
+    "_id": "r102",
+    "userId": "u379",
+    "titleId": "m117",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-03T21:26:31.036Z"
+    }
+  },
+  {
+    "_id": "r103",
+    "userId": "u107",
+    "titleId": "m187",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-07-16T12:14:15.036Z"
+    }
+  },
+  {
+    "_id": "r104",
+    "userId": "u56",
+    "titleId": "m17",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-31T02:02:45.036Z"
+    }
+  },
+  {
+    "_id": "r105",
+    "userId": "u162",
+    "titleId": "m199",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-08-15T03:01:03.496Z"
+    }
+  },
+  {
+    "_id": "r106",
+    "userId": "u258",
+    "titleId": "m63",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-24T15:17:29.036Z"
+    }
+  },
+  {
+    "_id": "r107",
+    "userId": "u126",
+    "titleId": "m112",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-22T00:28:51.036Z"
+    }
+  },
+  {
+    "_id": "r108",
+    "userId": "u450",
+    "titleId": "m9",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-19T19:36:47.036Z"
+    }
+  },
+  {
+    "_id": "r109",
+    "userId": "u430",
+    "titleId": "m189",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-15T13:41:41.036Z"
+    }
+  },
+  {
+    "_id": "r110",
+    "userId": "u194",
+    "titleId": "m4",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-08T19:10:05.036Z"
+    }
+  },
+  {
+    "_id": "r111",
+    "userId": "u153",
+    "titleId": "m117",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-27T20:51:08.036Z"
+    }
+  },
+  {
+    "_id": "r112",
+    "userId": "u68",
+    "titleId": "m78",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-24T22:10:06.036Z"
+    }
+  },
+  {
+    "_id": "r113",
+    "userId": "u397",
+    "titleId": "m122",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-20T18:40:24.036Z"
+    }
+  },
+  {
+    "_id": "r114",
+    "userId": "u214",
+    "titleId": "m16",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-24T11:21:26.036Z"
+    }
+  },
+  {
+    "_id": "r115",
+    "userId": "u107",
+    "titleId": "m172",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-07-20T02:26:17.036Z"
+    }
+  },
+  {
+    "_id": "r116",
+    "userId": "u453",
+    "titleId": "m8",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-25T04:06:08.036Z"
+    }
+  },
+  {
+    "_id": "r117",
+    "userId": "u242",
+    "titleId": "m136",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-11T13:17:19.036Z"
+    }
+  },
+  {
+    "_id": "r118",
+    "userId": "u40",
+    "titleId": "m129",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-29T18:21:30.036Z"
+    }
+  },
+  {
+    "_id": "r119",
+    "userId": "u142",
+    "titleId": "m110",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-16T13:13:34.285Z"
+    }
+  },
+  {
+    "_id": "r120",
+    "userId": "u458",
+    "titleId": "m98",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-27T17:13:58.036Z"
+    }
+  },
+  {
+    "_id": "r121",
+    "userId": "u131",
+    "titleId": "m9",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-22T16:29:42.036Z"
+    }
+  },
+  {
+    "_id": "r122",
+    "userId": "u157",
+    "titleId": "m27",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-06T20:49:07.677Z"
+    }
+  },
+  {
+    "_id": "r123",
+    "userId": "u359",
+    "titleId": "m18",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-14T23:04:45.036Z"
+    }
+  },
+  {
+    "_id": "r124",
+    "userId": "u122",
+    "titleId": "m140",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-09T01:32:43.036Z"
+    }
+  },
+  {
+    "_id": "r125",
+    "userId": "u426",
+    "titleId": "m8",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-07T04:07:11.036Z"
+    }
+  },
+  {
+    "_id": "r126",
+    "userId": "u409",
+    "titleId": "m62",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-27T22:46:06.086Z"
+    }
+  },
+  {
+    "_id": "r127",
+    "userId": "u92",
+    "titleId": "m26",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-02T03:46:12.135Z"
+    }
+  },
+  {
+    "_id": "r128",
+    "userId": "u483",
+    "titleId": "m41",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-04T18:42:33.036Z"
+    }
+  },
+  {
+    "_id": "r129",
+    "userId": "u404",
+    "titleId": "m57",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-15T13:15:50.036Z"
+    }
+  },
+  {
+    "_id": "r130",
+    "userId": "u100",
+    "titleId": "m166",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-14T01:04:51.036Z"
+    }
+  },
+  {
+    "_id": "r131",
+    "userId": "u365",
+    "titleId": "m112",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-06T11:59:00.036Z"
+    }
+  },
+  {
+    "_id": "r132",
+    "userId": "u90",
+    "titleId": "m6",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-01T04:04:14.036Z"
+    }
+  },
+  {
+    "_id": "r133",
+    "userId": "u374",
+    "titleId": "m190",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-08-29T15:19:30.036Z"
+    }
+  },
+  {
+    "_id": "r134",
+    "userId": "u179",
+    "titleId": "m20",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-28T21:39:25.036Z"
+    }
+  },
+  {
+    "_id": "r135",
+    "userId": "u5",
+    "titleId": "m7",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-11T13:58:53.632Z"
+    }
+  },
+  {
+    "_id": "r136",
+    "userId": "u449",
+    "titleId": "m182",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-22T03:01:51.553Z"
+    }
+  },
+  {
+    "_id": "r137",
+    "userId": "u111",
+    "titleId": "m12",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-22T14:31:37.676Z"
+    }
+  },
+  {
+    "_id": "r138",
+    "userId": "u117",
+    "titleId": "m55",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-28T13:13:59.036Z"
+    }
+  },
+  {
+    "_id": "r139",
+    "userId": "u74",
+    "titleId": "m20",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-28T00:21:40.122Z"
+    }
+  },
+  {
+    "_id": "r140",
+    "userId": "u212",
+    "titleId": "m5",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-26T01:22:42.036Z"
+    }
+  },
+  {
+    "_id": "r141",
+    "userId": "u322",
+    "titleId": "m151",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-29T06:27:29.036Z"
+    }
+  },
+  {
+    "_id": "r142",
+    "userId": "u215",
+    "titleId": "m8",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-27T23:55:37.309Z"
+    }
+  },
+  {
+    "_id": "r143",
+    "userId": "u308",
+    "titleId": "m19",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-11T20:37:59.036Z"
+    }
+  },
+  {
+    "_id": "r144",
+    "userId": "u393",
+    "titleId": "m80",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-12T05:12:11.036Z"
+    }
+  },
+  {
+    "_id": "r145",
+    "userId": "u417",
+    "titleId": "m118",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-12T03:25:59.742Z"
+    }
+  },
+  {
+    "_id": "r146",
+    "userId": "u379",
+    "titleId": "m84",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-27T16:28:38.036Z"
+    }
+  },
+  {
+    "_id": "r147",
+    "userId": "u464",
+    "titleId": "m81",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-25T13:38:28.036Z"
+    }
+  },
+  {
+    "_id": "r148",
+    "userId": "u361",
+    "titleId": "m26",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-02T19:12:01.036Z"
+    }
+  },
+  {
+    "_id": "r149",
+    "userId": "u488",
+    "titleId": "m98",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-24T19:04:19.036Z"
+    }
+  },
+  {
+    "_id": "r150",
+    "userId": "u80",
+    "titleId": "m106",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-30T17:26:17.036Z"
+    }
+  },
+  {
+    "_id": "r151",
+    "userId": "u192",
+    "titleId": "m8",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-18T20:57:30.036Z"
+    }
+  },
+  {
+    "_id": "r152",
+    "userId": "u371",
+    "titleId": "m7",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-26T08:34:28.196Z"
+    }
+  },
+  {
+    "_id": "r153",
+    "userId": "u426",
+    "titleId": "m177",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-07-12T15:55:56.036Z"
+    }
+  },
+  {
+    "_id": "r154",
+    "userId": "u20",
+    "titleId": "m124",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-26T13:02:26.036Z"
+    }
+  },
+  {
+    "_id": "r155",
+    "userId": "u96",
+    "titleId": "m150",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-24T17:13:08.264Z"
+    }
+  },
+  {
+    "_id": "r156",
+    "userId": "u5",
+    "titleId": "m16",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-04T13:17:16.632Z"
+    }
+  },
+  {
+    "_id": "r157",
+    "userId": "u371",
+    "titleId": "m144",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-26T18:26:26.196Z"
+    }
+  },
+  {
+    "_id": "r158",
+    "userId": "u100",
+    "titleId": "m6",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-09-29T17:06:13.036Z"
+    }
+  },
+  {
+    "_id": "r159",
+    "userId": "u142",
+    "titleId": "m14",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-10T05:20:19.285Z"
+    }
+  },
+  {
+    "_id": "r160",
+    "userId": "u136",
+    "titleId": "m163",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-30T22:04:24.137Z"
+    }
+  },
+  {
+    "_id": "r161",
+    "userId": "u126",
+    "titleId": "m9",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-18T21:33:08.036Z"
+    }
+  },
+  {
+    "_id": "r162",
+    "userId": "u79",
+    "titleId": "m7",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-31T15:35:15.861Z"
+    }
+  },
+  {
+    "_id": "r163",
+    "userId": "u308",
+    "titleId": "m46",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-17T16:52:40.036Z"
+    }
+  },
+  {
+    "_id": "r164",
+    "userId": "u86",
+    "titleId": "m22",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-29T15:24:33.036Z"
+    }
+  },
+  {
+    "_id": "r165",
+    "userId": "u147",
+    "titleId": "m16",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-30T00:22:41.036Z"
+    }
+  },
+  {
+    "_id": "r166",
+    "userId": "u484",
+    "titleId": "m15",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-05T18:52:23.036Z"
+    }
+  },
+  {
+    "_id": "r167",
+    "userId": "u56",
+    "titleId": "m105",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-01T23:08:41.036Z"
+    }
+  },
+  {
+    "_id": "r168",
+    "userId": "u415",
+    "titleId": "m9",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-16T02:17:44.036Z"
+    }
+  },
+  {
+    "_id": "r169",
+    "userId": "u147",
+    "titleId": "m70",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-19T02:26:53.036Z"
+    }
+  },
+  {
+    "_id": "r170",
+    "userId": "u92",
+    "titleId": "m12",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-08-20T12:39:44.135Z"
+    }
+  },
+  {
+    "_id": "r171",
+    "userId": "u213",
+    "titleId": "m11",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-29T00:06:35.036Z"
+    }
+  },
+  {
+    "_id": "r172",
+    "userId": "u107",
+    "titleId": "m14",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-20T22:30:42.036Z"
+    }
+  },
+  {
+    "_id": "r173",
+    "userId": "u409",
+    "titleId": "m2",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-02T03:10:12.086Z"
+    }
+  },
+  {
+    "_id": "r174",
+    "userId": "u20",
+    "titleId": "m16",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-26T05:46:07.036Z"
+    }
+  },
+  {
+    "_id": "r175",
+    "userId": "u228",
+    "titleId": "m15",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-02T10:38:26.036Z"
+    }
+  },
+  {
+    "_id": "r176",
+    "userId": "u233",
+    "titleId": "m69",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-07-21T19:44:16.036Z"
+    }
+  },
+  {
+    "_id": "r177",
+    "userId": "u329",
+    "titleId": "m103",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-28T06:20:12.678Z"
+    }
+  },
+  {
+    "_id": "r178",
+    "userId": "u68",
+    "titleId": "m14",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-07T01:04:30.036Z"
+    }
+  },
+  {
+    "_id": "r179",
+    "userId": "u346",
+    "titleId": "m186",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-25T05:39:34.036Z"
+    }
+  },
+  {
+    "_id": "r180",
+    "userId": "u47",
+    "titleId": "m10",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-28T05:22:49.036Z"
+    }
+  },
+  {
+    "_id": "r181",
+    "userId": "u258",
+    "titleId": "m141",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-26T16:10:09.036Z"
+    }
+  },
+  {
+    "_id": "r182",
+    "userId": "u142",
+    "titleId": "m20",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-21T23:41:31.285Z"
+    }
+  },
+  {
+    "_id": "r183",
+    "userId": "u83",
+    "titleId": "m112",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-29T21:12:09.036Z"
+    }
+  },
+  {
+    "_id": "r184",
+    "userId": "u96",
+    "titleId": "m16",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-28T19:51:57.264Z"
+    }
+  },
+  {
+    "_id": "r185",
+    "userId": "u100",
+    "titleId": "m144",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-16T02:56:53.036Z"
+    }
+  },
+  {
+    "_id": "r186",
+    "userId": "u108",
+    "titleId": "m125",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-05T02:57:44.036Z"
+    }
+  },
+  {
+    "_id": "r187",
+    "userId": "u97",
+    "titleId": "m165",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-30T16:41:11.036Z"
+    }
+  },
+  {
+    "_id": "r188",
+    "userId": "u192",
+    "titleId": "m17",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-14T02:26:37.036Z"
+    }
+  },
+  {
+    "_id": "r189",
+    "userId": "u145",
+    "titleId": "m16",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-30T07:06:25.036Z"
+    }
+  },
+  {
+    "_id": "r190",
+    "userId": "u279",
+    "titleId": "m24",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-15T06:05:42.036Z"
+    }
+  },
+  {
+    "_id": "r191",
+    "userId": "u142",
+    "titleId": "m136",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-23T07:50:56.285Z"
+    }
+  },
+  {
+    "_id": "r192",
+    "userId": "u129",
+    "titleId": "m19",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-05T11:18:49.036Z"
+    }
+  },
+  {
+    "_id": "r193",
+    "userId": "u142",
+    "titleId": "m120",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-27T03:04:15.285Z"
+    }
+  },
+  {
+    "_id": "r194",
+    "userId": "u227",
+    "titleId": "m127",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-18T18:05:54.036Z"
+    }
+  },
+  {
+    "_id": "r195",
+    "userId": "u332",
+    "titleId": "m48",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-14T19:19:07.036Z"
+    }
+  },
+  {
+    "_id": "r196",
+    "userId": "u404",
+    "titleId": "m162",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-26T01:00:09.036Z"
+    }
+  },
+  {
+    "_id": "r197",
+    "userId": "u147",
+    "titleId": "m144",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-01T11:49:26.036Z"
+    }
+  },
+  {
+    "_id": "r198",
+    "userId": "u483",
+    "titleId": "m51",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-18T11:14:23.036Z"
+    }
+  },
+  {
+    "_id": "r199",
+    "userId": "u4",
+    "titleId": "m14",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-12T04:57:57.036Z"
+    }
+  },
+  {
+    "_id": "r200",
+    "userId": "u4",
+    "titleId": "m160",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-28T11:41:25.036Z"
+    }
+  },
+  {
+    "_id": "r201",
+    "userId": "u412",
+    "titleId": "m42",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-22T08:52:15.323Z"
+    }
+  },
+  {
+    "_id": "r202",
+    "userId": "u215",
+    "titleId": "m30",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-04T22:09:36.309Z"
+    }
+  },
+  {
+    "_id": "r203",
+    "userId": "u488",
+    "titleId": "m9",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-25T10:31:27.036Z"
+    }
+  },
+  {
+    "_id": "r204",
+    "userId": "u194",
+    "titleId": "m12",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-24T13:02:59.036Z"
+    }
+  },
+  {
+    "_id": "r205",
+    "userId": "u393",
+    "titleId": "m2",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-28T21:10:55.036Z"
+    }
+  },
+  {
+    "_id": "r206",
+    "userId": "u316",
+    "titleId": "m12",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-12T21:41:27.036Z"
+    }
+  },
+  {
+    "_id": "r207",
+    "userId": "u439",
+    "titleId": "m152",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-07-29T03:44:35.036Z"
+    }
+  },
+  {
+    "_id": "r208",
+    "userId": "u482",
+    "titleId": "m8",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-10-20T18:25:59.036Z"
+    }
+  },
+  {
+    "_id": "r209",
+    "userId": "u19",
+    "titleId": "m82",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-15T19:10:51.863Z"
+    }
+  },
+  {
+    "_id": "r210",
+    "userId": "u83",
+    "titleId": "m148",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-27T11:38:31.036Z"
+    }
+  },
+  {
+    "_id": "r211",
+    "userId": "u264",
+    "titleId": "m186",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-05T16:54:01.783Z"
+    }
+  },
+  {
+    "_id": "r212",
+    "userId": "u117",
+    "titleId": "m145",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-11T12:36:52.036Z"
+    }
+  },
+  {
+    "_id": "r213",
+    "userId": "u89",
+    "titleId": "m8",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-11T19:54:44.036Z"
+    }
+  },
+  {
+    "_id": "r214",
+    "userId": "u11",
+    "titleId": "m18",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-10-15T12:07:32.036Z"
+    }
+  },
+  {
+    "_id": "r215",
+    "userId": "u302",
+    "titleId": "m170",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-05T22:29:27.036Z"
+    }
+  },
+  {
+    "_id": "r216",
+    "userId": "u199",
+    "titleId": "m32",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-16T16:06:07.036Z"
+    }
+  },
+  {
+    "_id": "r217",
+    "userId": "u412",
+    "titleId": "m9",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-05T04:11:44.323Z"
+    }
+  },
+  {
+    "_id": "r218",
+    "userId": "u136",
+    "titleId": "m51",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-06T20:50:26.137Z"
+    }
+  },
+  {
+    "_id": "r219",
+    "userId": "u200",
+    "titleId": "m6",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-27T03:28:39.036Z"
+    }
+  },
+  {
+    "_id": "r220",
+    "userId": "u70",
+    "titleId": "m9",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-24T04:04:36.036Z"
+    }
+  },
+  {
+    "_id": "r221",
+    "userId": "u339",
+    "titleId": "m1",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-19T06:09:28.036Z"
+    }
+  },
+  {
+    "_id": "r222",
+    "userId": "u365",
+    "titleId": "m167",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-13T20:00:15.036Z"
+    }
+  },
+  {
+    "_id": "r223",
+    "userId": "u404",
+    "titleId": "m136",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-25T10:16:31.036Z"
+    }
+  },
+  {
+    "_id": "r224",
+    "userId": "u308",
+    "titleId": "m1",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-17T03:48:17.036Z"
+    }
+  },
+  {
+    "_id": "r225",
+    "userId": "u152",
+    "titleId": "m191",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-03T18:24:26.767Z"
+    }
+  },
+  {
+    "_id": "r226",
+    "userId": "u156",
+    "titleId": "m117",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-25T11:21:22.036Z"
+    }
+  },
+  {
+    "_id": "r227",
+    "userId": "u488",
+    "titleId": "m3",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-08T01:51:44.036Z"
+    }
+  },
+  {
+    "_id": "r228",
+    "userId": "u483",
+    "titleId": "m20",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-07T04:25:41.036Z"
+    }
+  },
+  {
+    "_id": "r229",
+    "userId": "u324",
+    "titleId": "m187",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-20T04:45:28.036Z"
+    }
+  },
+  {
+    "_id": "r230",
+    "userId": "u119",
+    "titleId": "m131",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-17T22:46:18.036Z"
+    }
+  },
+  {
+    "_id": "r231",
+    "userId": "u5",
+    "titleId": "m141",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-15T23:03:36.632Z"
+    }
+  },
+  {
+    "_id": "r232",
+    "userId": "u482",
+    "titleId": "m169",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-20T20:03:38.036Z"
+    }
+  },
+  {
+    "_id": "r233",
+    "userId": "u175",
+    "titleId": "m46",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-08-28T01:43:33.036Z"
+    }
+  },
+  {
+    "_id": "r234",
+    "userId": "u432",
+    "titleId": "m10",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-28T03:31:19.036Z"
+    }
+  },
+  {
+    "_id": "r235",
+    "userId": "u482",
+    "titleId": "m37",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-08T23:59:09.036Z"
+    }
+  },
+  {
+    "_id": "r236",
+    "userId": "u426",
+    "titleId": "m107",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-08-28T14:09:01.036Z"
+    }
+  },
+  {
+    "_id": "r237",
+    "userId": "u16",
+    "titleId": "m97",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-27T05:38:21.036Z"
+    }
+  },
+  {
+    "_id": "r238",
+    "userId": "u73",
+    "titleId": "m7",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-27T23:13:11.036Z"
+    }
+  },
+  {
+    "_id": "r239",
+    "userId": "u128",
+    "titleId": "m8",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-31T12:32:24.036Z"
+    }
+  },
+  {
+    "_id": "r240",
+    "userId": "u385",
+    "titleId": "m20",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-23T21:19:17.036Z"
+    }
+  },
+  {
+    "_id": "r241",
+    "userId": "u222",
+    "titleId": "m3",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-07T01:33:50.036Z"
+    }
+  },
+  {
+    "_id": "r242",
+    "userId": "u111",
+    "titleId": "m157",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-01T14:16:40.676Z"
+    }
+  },
+  {
+    "_id": "r243",
+    "userId": "u361",
+    "titleId": "m101",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-07T21:05:42.036Z"
+    }
+  },
+  {
+    "_id": "r244",
+    "userId": "u227",
+    "titleId": "m17",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-30T02:51:39.036Z"
+    }
+  },
+  {
+    "_id": "r245",
+    "userId": "u86",
+    "titleId": "m14",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-02T16:14:57.036Z"
+    }
+  },
+  {
+    "_id": "r246",
+    "userId": "u365",
+    "titleId": "m144",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-17T15:28:10.036Z"
+    }
+  },
+  {
+    "_id": "r247",
+    "userId": "u1",
+    "titleId": "m116",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-09T20:50:48.036Z"
+    }
+  },
+  {
+    "_id": "r248",
+    "userId": "u129",
+    "titleId": "m8",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-09-12T20:17:13.036Z"
+    }
+  },
+  {
+    "_id": "r249",
+    "userId": "u115",
+    "titleId": "m16",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-30T17:29:26.319Z"
+    }
+  },
+  {
+    "_id": "r250",
+    "userId": "u360",
+    "titleId": "m48",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-28T21:23:46.036Z"
+    }
+  },
+  {
+    "_id": "r251",
+    "userId": "u443",
+    "titleId": "m181",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-22T10:45:49.036Z"
+    }
+  },
+  {
+    "_id": "r252",
+    "userId": "u339",
+    "titleId": "m13",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-12T16:31:25.036Z"
+    }
+  },
+  {
+    "_id": "r253",
+    "userId": "u430",
+    "titleId": "m17",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-13T20:59:44.036Z"
+    }
+  },
+  {
+    "_id": "r254",
+    "userId": "u378",
+    "titleId": "m38",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-09-24T17:32:48.036Z"
+    }
+  },
+  {
+    "_id": "r255",
+    "userId": "u484",
+    "titleId": "m12",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-30T01:55:07.036Z"
+    }
+  },
+  {
+    "_id": "r256",
+    "userId": "u126",
+    "titleId": "m8",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-13T19:15:39.036Z"
+    }
+  },
+  {
+    "_id": "r257",
+    "userId": "u53",
+    "titleId": "m12",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-30T21:01:01.317Z"
+    }
+  },
+  {
+    "_id": "r258",
+    "userId": "u117",
+    "titleId": "m5",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-03T12:05:53.036Z"
+    }
+  },
+  {
+    "_id": "r259",
+    "userId": "u56",
+    "titleId": "m111",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-12T02:56:56.036Z"
+    }
+  },
+  {
+    "_id": "r260",
+    "userId": "u277",
+    "titleId": "m2",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-15T15:48:23.036Z"
+    }
+  },
+  {
+    "_id": "r261",
+    "userId": "u238",
+    "titleId": "m98",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-25T05:37:31.036Z"
+    }
+  },
+  {
+    "_id": "r262",
+    "userId": "u70",
+    "titleId": "m19",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-20T11:19:21.036Z"
+    }
+  },
+  {
+    "_id": "r263",
+    "userId": "u439",
+    "titleId": "m110",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-07-30T22:23:07.036Z"
+    }
+  },
+  {
+    "_id": "r264",
+    "userId": "u415",
+    "titleId": "m85",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-18T18:14:09.036Z"
+    }
+  },
+  {
+    "_id": "r265",
+    "userId": "u79",
+    "titleId": "m83",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-14T22:28:42.861Z"
+    }
+  },
+  {
+    "_id": "r266",
+    "userId": "u426",
+    "titleId": "m185",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-08T11:18:30.036Z"
+    }
+  },
+  {
+    "_id": "r267",
+    "userId": "u228",
+    "titleId": "m10",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-17T22:20:07.036Z"
+    }
+  },
+  {
+    "_id": "r268",
+    "userId": "u484",
+    "titleId": "m29",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-26T14:01:42.036Z"
+    }
+  },
+  {
+    "_id": "r269",
+    "userId": "u450",
+    "titleId": "m65",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-01T01:46:48.036Z"
+    }
+  },
+  {
+    "_id": "r270",
+    "userId": "u19",
+    "titleId": "m5",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-29T03:44:25.863Z"
+    }
+  },
+  {
+    "_id": "r271",
+    "userId": "u310",
+    "titleId": "m37",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-27T13:37:25.036Z"
+    }
+  },
+  {
+    "_id": "r272",
+    "userId": "u46",
+    "titleId": "m20",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-12T14:38:33.036Z"
+    }
+  },
+  {
+    "_id": "r273",
+    "userId": "u367",
+    "titleId": "m116",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-16T22:03:48.036Z"
+    }
+  },
+  {
+    "_id": "r274",
+    "userId": "u277",
+    "titleId": "m161",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-18T04:16:27.036Z"
+    }
+  },
+  {
+    "_id": "r275",
+    "userId": "u109",
+    "titleId": "m121",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-10T13:48:40.036Z"
+    }
+  },
+  {
+    "_id": "r276",
+    "userId": "u362",
+    "titleId": "m79",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-16T05:02:31.036Z"
+    }
+  },
+  {
+    "_id": "r277",
+    "userId": "u453",
+    "titleId": "m41",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-18T06:25:21.036Z"
+    }
+  },
+  {
+    "_id": "r278",
+    "userId": "u72",
+    "titleId": "m25",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-25T18:15:44.036Z"
+    }
+  },
+  {
+    "_id": "r279",
+    "userId": "u478",
+    "titleId": "m169",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-09T22:27:26.892Z"
+    }
+  },
+  {
+    "_id": "r280",
+    "userId": "u486",
+    "titleId": "m14",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-16T17:25:40.036Z"
+    }
+  },
+  {
+    "_id": "r281",
+    "userId": "u251",
+    "titleId": "m15",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-28T03:54:38.036Z"
+    }
+  },
+  {
+    "_id": "r282",
+    "userId": "u329",
+    "titleId": "m135",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-17T20:31:15.678Z"
+    }
+  },
+  {
+    "_id": "r283",
+    "userId": "u54",
+    "titleId": "m11",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-30T17:08:21.036Z"
+    }
+  },
+  {
+    "_id": "r284",
+    "userId": "u302",
+    "titleId": "m166",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-10T12:55:19.036Z"
+    }
+  },
+  {
+    "_id": "r285",
+    "userId": "u86",
+    "titleId": "m160",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-31T01:29:59.036Z"
+    }
+  },
+  {
+    "_id": "r286",
+    "userId": "u71",
+    "titleId": "m11",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-01T15:00:48.036Z"
+    }
+  },
+  {
+    "_id": "r287",
+    "userId": "u115",
+    "titleId": "m52",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-10T19:41:00.319Z"
+    }
+  },
+  {
+    "_id": "r288",
+    "userId": "u339",
+    "titleId": "m185",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-27T16:27:30.036Z"
+    }
+  },
+  {
+    "_id": "r289",
+    "userId": "u144",
+    "titleId": "m137",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-23T13:19:24.441Z"
+    }
+  },
+  {
+    "_id": "r290",
+    "userId": "u111",
+    "titleId": "m169",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-20T00:04:47.676Z"
+    }
+  },
+  {
+    "_id": "r291",
+    "userId": "u429",
+    "titleId": "m88",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-30T15:18:59.036Z"
+    }
+  },
+  {
+    "_id": "r292",
+    "userId": "u27",
+    "titleId": "m20",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-23T11:44:49.036Z"
+    }
+  },
+  {
+    "_id": "r293",
+    "userId": "u32",
+    "titleId": "m5",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-16T22:00:54.036Z"
+    }
+  },
+  {
+    "_id": "r294",
+    "userId": "u227",
+    "titleId": "m124",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-23T19:24:58.036Z"
+    }
+  },
+  {
+    "_id": "r295",
+    "userId": "u440",
+    "titleId": "m54",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-23T03:28:58.036Z"
+    }
+  },
+  {
+    "_id": "r296",
+    "userId": "u136",
+    "titleId": "m17",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-11T04:20:29.137Z"
+    }
+  },
+  {
+    "_id": "r297",
+    "userId": "u64",
+    "titleId": "m158",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-18T12:15:19.036Z"
+    }
+  },
+  {
+    "_id": "r298",
+    "userId": "u11",
+    "titleId": "m12",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-20T22:29:45.036Z"
+    }
+  },
+  {
+    "_id": "r299",
+    "userId": "u75",
+    "titleId": "m162",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-19T06:16:36.036Z"
+    }
+  },
+  {
+    "_id": "r300",
+    "userId": "u54",
+    "titleId": "m159",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-30T01:44:53.036Z"
+    }
+  },
+  {
+    "_id": "r301",
+    "userId": "u482",
+    "titleId": "m7",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-06T02:32:41.036Z"
+    }
+  },
+  {
+    "_id": "r302",
+    "userId": "u486",
+    "titleId": "m179",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-10-22T10:05:58.036Z"
+    }
+  },
+  {
+    "_id": "r303",
+    "userId": "u488",
+    "titleId": "m157",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-10-25T11:49:08.036Z"
+    }
+  },
+  {
+    "_id": "r304",
+    "userId": "u203",
+    "titleId": "m12",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-16T17:09:41.036Z"
+    }
+  },
+  {
+    "_id": "r305",
+    "userId": "u153",
+    "titleId": "m51",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-24T16:51:21.036Z"
+    }
+  },
+  {
+    "_id": "r306",
+    "userId": "u86",
+    "titleId": "m6",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-03T10:39:33.036Z"
+    }
+  },
+  {
+    "_id": "r307",
+    "userId": "u394",
+    "titleId": "m15",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-17T04:52:20.982Z"
+    }
+  },
+  {
+    "_id": "r308",
+    "userId": "u470",
+    "titleId": "m118",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-28T15:42:42.036Z"
+    }
+  },
+  {
+    "_id": "r309",
+    "userId": "u482",
+    "titleId": "m32",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-08-16T01:37:08.036Z"
+    }
+  },
+  {
+    "_id": "r310",
+    "userId": "u100",
+    "titleId": "m7",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-05T15:08:53.036Z"
+    }
+  },
+  {
+    "_id": "r311",
+    "userId": "u36",
+    "titleId": "m24",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-30T20:31:34.036Z"
+    }
+  },
+  {
+    "_id": "r312",
+    "userId": "u104",
+    "titleId": "m7",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-28T23:06:16.795Z"
+    }
+  },
+  {
+    "_id": "r313",
+    "userId": "u175",
+    "titleId": "m125",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-12T17:24:56.036Z"
+    }
+  },
+  {
+    "_id": "r314",
+    "userId": "u227",
+    "titleId": "m47",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-07T15:50:55.036Z"
+    }
+  },
+  {
+    "_id": "r315",
+    "userId": "u480",
+    "titleId": "m185",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-06T17:01:45.036Z"
+    }
+  },
+  {
+    "_id": "r316",
+    "userId": "u19",
+    "titleId": "m94",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-13T15:21:40.863Z"
+    }
+  },
+  {
+    "_id": "r317",
+    "userId": "u482",
+    "titleId": "m170",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-13T01:01:45.036Z"
+    }
+  },
+  {
+    "_id": "r318",
+    "userId": "u111",
+    "titleId": "m102",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-04T04:47:06.676Z"
+    }
+  },
+  {
+    "_id": "r319",
+    "userId": "u310",
+    "titleId": "m33",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-25T15:02:12.036Z"
+    }
+  },
+  {
+    "_id": "r320",
+    "userId": "u56",
+    "titleId": "m185",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-16T11:35:26.036Z"
+    }
+  },
+  {
+    "_id": "r321",
+    "userId": "u378",
+    "titleId": "m192",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-27T19:25:39.036Z"
+    }
+  },
+  {
+    "_id": "r322",
+    "userId": "u359",
+    "titleId": "m28",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-06T21:12:42.036Z"
+    }
+  },
+  {
+    "_id": "r323",
+    "userId": "u362",
+    "titleId": "m6",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-04T23:04:52.036Z"
+    }
+  },
+  {
+    "_id": "r324",
+    "userId": "u347",
+    "titleId": "m138",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-13T22:38:08.036Z"
+    }
+  },
+  {
+    "_id": "r325",
+    "userId": "u344",
+    "titleId": "m19",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-17T19:56:39.036Z"
+    }
+  },
+  {
+    "_id": "r326",
+    "userId": "u481",
+    "titleId": "m27",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-19T02:27:36.036Z"
+    }
+  },
+  {
+    "_id": "r327",
+    "userId": "u308",
+    "titleId": "m185",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-27T19:08:37.036Z"
+    }
+  },
+  {
+    "_id": "r328",
+    "userId": "u359",
+    "titleId": "m102",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-15T13:28:11.036Z"
+    }
+  },
+  {
+    "_id": "r329",
+    "userId": "u453",
+    "titleId": "m19",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-08T02:28:17.036Z"
+    }
+  },
+  {
+    "_id": "r330",
+    "userId": "u4",
+    "titleId": "m29",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-30T23:42:06.036Z"
+    }
+  },
+  {
+    "_id": "r331",
+    "userId": "u449",
+    "titleId": "m127",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-24T02:16:46.553Z"
+    }
+  },
+  {
+    "_id": "r332",
+    "userId": "u411",
+    "titleId": "m18",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-23T11:29:48.099Z"
+    }
+  },
+  {
+    "_id": "r333",
+    "userId": "u385",
+    "titleId": "m14",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-09-16T16:46:13.036Z"
+    }
+  },
+  {
+    "_id": "r334",
+    "userId": "u360",
+    "titleId": "m7",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-23T23:27:05.036Z"
+    }
+  },
+  {
+    "_id": "r335",
+    "userId": "u115",
+    "titleId": "m190",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-11T05:21:41.319Z"
+    }
+  },
+  {
+    "_id": "r336",
+    "userId": "u5",
+    "titleId": "m137",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-07-20T19:13:03.632Z"
+    }
+  },
+  {
+    "_id": "r337",
+    "userId": "u104",
+    "titleId": "m67",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-05T21:29:36.795Z"
+    }
+  },
+  {
+    "_id": "r338",
+    "userId": "u365",
+    "titleId": "m195",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-08T13:13:01.036Z"
+    }
+  },
+  {
+    "_id": "r339",
+    "userId": "u107",
+    "titleId": "m130",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-10T01:41:51.036Z"
+    }
+  },
+  {
+    "_id": "r340",
+    "userId": "u83",
+    "titleId": "m111",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-07-12T21:25:00.036Z"
+    }
+  },
+  {
+    "_id": "r341",
+    "userId": "u129",
+    "titleId": "m102",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-17T21:13:17.036Z"
+    }
+  },
+  {
+    "_id": "r342",
+    "userId": "u194",
+    "titleId": "m193",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-18T14:48:42.036Z"
+    }
+  },
+  {
+    "_id": "r343",
+    "userId": "u153",
+    "titleId": "m136",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-10-31T02:15:11.036Z"
+    }
+  },
+  {
+    "_id": "r344",
+    "userId": "u100",
+    "titleId": "m1",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-07-14T23:26:42.036Z"
+    }
+  },
+  {
+    "_id": "r345",
+    "userId": "u56",
+    "titleId": "m44",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-24T11:03:18.036Z"
+    }
+  },
+  {
+    "_id": "r346",
+    "userId": "u19",
+    "titleId": "m114",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-24T00:08:00.863Z"
+    }
+  },
+  {
+    "_id": "r347",
+    "userId": "u371",
+    "titleId": "m168",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-19T20:42:57.196Z"
+    }
+  },
+  {
+    "_id": "r348",
+    "userId": "u486",
+    "titleId": "m129",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-26T11:11:47.036Z"
+    }
+  },
+  {
+    "_id": "r349",
+    "userId": "u285",
+    "titleId": "m8",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-17T12:14:50.036Z"
+    }
+  },
+  {
+    "_id": "r350",
+    "userId": "u374",
+    "titleId": "m97",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-17T15:29:20.036Z"
+    }
+  },
+  {
+    "_id": "r351",
+    "userId": "u59",
+    "titleId": "m17",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-24T10:56:49.018Z"
+    }
+  },
+  {
+    "_id": "r352",
+    "userId": "u98",
+    "titleId": "m19",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-20T10:41:58.036Z"
+    }
+  },
+  {
+    "_id": "r353",
+    "userId": "u92",
+    "titleId": "m3",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-04T23:29:00.135Z"
+    }
+  },
+  {
+    "_id": "r354",
+    "userId": "u476",
+    "titleId": "m28",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-08T04:18:22.036Z"
+    }
+  },
+  {
+    "_id": "r355",
+    "userId": "u175",
+    "titleId": "m105",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-19T16:17:23.036Z"
+    }
+  },
+  {
+    "_id": "r356",
+    "userId": "u439",
+    "titleId": "m95",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-08-09T15:13:25.036Z"
+    }
+  },
+  {
+    "_id": "r357",
+    "userId": "u131",
+    "titleId": "m2",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-10-25T00:16:23.036Z"
+    }
+  },
+  {
+    "_id": "r358",
+    "userId": "u74",
+    "titleId": "m17",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-13T12:09:58.122Z"
+    }
+  },
+  {
+    "_id": "r359",
+    "userId": "u374",
+    "titleId": "m55",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-27T23:06:02.036Z"
+    }
+  },
+  {
+    "_id": "r360",
+    "userId": "u339",
+    "titleId": "m18",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-06T23:07:23.036Z"
+    }
+  },
+  {
+    "_id": "r361",
+    "userId": "u5",
+    "titleId": "m14",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-30T02:33:13.632Z"
+    }
+  },
+  {
+    "_id": "r362",
+    "userId": "u385",
+    "titleId": "m163",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-09-16T00:30:43.036Z"
+    }
+  },
+  {
+    "_id": "r363",
+    "userId": "u346",
+    "titleId": "m187",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-07T17:23:42.036Z"
+    }
+  },
+  {
+    "_id": "r364",
+    "userId": "u361",
+    "titleId": "m27",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-02T12:33:00.036Z"
+    }
+  },
+  {
+    "_id": "r365",
+    "userId": "u122",
+    "titleId": "m101",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-19T00:08:38.036Z"
+    }
+  },
+  {
+    "_id": "r366",
+    "userId": "u21",
+    "titleId": "m150",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-11T04:05:38.036Z"
+    }
+  },
+  {
+    "_id": "r367",
+    "userId": "u142",
+    "titleId": "m12",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-06T14:37:15.285Z"
+    }
+  },
+  {
+    "_id": "r368",
+    "userId": "u445",
+    "titleId": "m196",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-12T19:16:43.586Z"
+    }
+  },
+  {
+    "_id": "r369",
+    "userId": "u89",
+    "titleId": "m4",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-20T12:02:16.036Z"
+    }
+  },
+  {
+    "_id": "r370",
+    "userId": "u484",
+    "titleId": "m63",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-19T16:19:14.036Z"
+    }
+  },
+  {
+    "_id": "r371",
+    "userId": "u404",
+    "titleId": "m8",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-13T05:04:19.036Z"
+    }
+  },
+  {
+    "_id": "r372",
+    "userId": "u175",
+    "titleId": "m9",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-11T22:19:08.036Z"
+    }
+  },
+  {
+    "_id": "r373",
+    "userId": "u440",
+    "titleId": "m4",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-30T22:32:25.036Z"
+    }
+  },
+  {
+    "_id": "r374",
+    "userId": "u194",
+    "titleId": "m125",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-04T00:25:08.036Z"
+    }
+  },
+  {
+    "_id": "r375",
+    "userId": "u215",
+    "titleId": "m19",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-04T23:44:02.309Z"
+    }
+  },
+  {
+    "_id": "r376",
+    "userId": "u362",
+    "titleId": "m186",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-02T16:28:31.036Z"
+    }
+  },
+  {
+    "_id": "r377",
+    "userId": "u486",
+    "titleId": "m77",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-28T05:01:26.036Z"
+    }
+  },
+  {
+    "_id": "r378",
+    "userId": "u302",
+    "titleId": "m74",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-09-12T01:34:23.036Z"
+    }
+  },
+  {
+    "_id": "r379",
+    "userId": "u48",
+    "titleId": "m12",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-28T13:35:21.036Z"
+    }
+  },
+  {
+    "_id": "r380",
+    "userId": "u111",
+    "titleId": "m8",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-09-28T06:25:15.676Z"
+    }
+  },
+  {
+    "_id": "r381",
+    "userId": "u318",
+    "titleId": "m16",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-07-27T14:27:29.036Z"
+    }
+  },
+  {
+    "_id": "r382",
+    "userId": "u362",
+    "titleId": "m20",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-04T21:17:05.036Z"
+    }
+  },
+  {
+    "_id": "r383",
+    "userId": "u86",
+    "titleId": "m107",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-21T04:54:23.036Z"
+    }
+  },
+  {
+    "_id": "r384",
+    "userId": "u361",
+    "titleId": "m80",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-08-05T06:47:05.036Z"
+    }
+  },
+  {
+    "_id": "r385",
+    "userId": "u440",
+    "titleId": "m133",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-24T06:04:53.036Z"
+    }
+  },
+  {
+    "_id": "r386",
+    "userId": "u472",
+    "titleId": "m99",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-12T13:54:48.036Z"
+    }
+  },
+  {
+    "_id": "r387",
+    "userId": "u346",
+    "titleId": "m165",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-11T18:34:36.036Z"
+    }
+  },
+  {
+    "_id": "r388",
+    "userId": "u203",
+    "titleId": "m3",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-19T12:29:27.036Z"
+    }
+  },
+  {
+    "_id": "r389",
+    "userId": "u90",
+    "titleId": "m118",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-23T02:51:20.036Z"
+    }
+  },
+  {
+    "_id": "r390",
+    "userId": "u343",
+    "titleId": "m4",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-13T04:27:03.036Z"
+    }
+  },
+  {
+    "_id": "r391",
+    "userId": "u362",
+    "titleId": "m106",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-21T06:05:31.036Z"
+    }
+  },
+  {
+    "_id": "r392",
+    "userId": "u472",
+    "titleId": "m114",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-20T12:12:09.036Z"
+    }
+  },
+  {
+    "_id": "r393",
+    "userId": "u117",
+    "titleId": "m53",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-14T23:57:18.036Z"
+    }
+  },
+  {
+    "_id": "r394",
+    "userId": "u142",
+    "titleId": "m169",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-08-19T13:34:21.285Z"
+    }
+  },
+  {
+    "_id": "r395",
+    "userId": "u417",
+    "titleId": "m15",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-06T17:40:31.742Z"
+    }
+  },
+  {
+    "_id": "r396",
+    "userId": "u114",
+    "titleId": "m162",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-09T08:12:33.918Z"
+    }
+  },
+  {
+    "_id": "r397",
+    "userId": "u91",
+    "titleId": "m86",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-10-18T07:14:20.267Z"
+    }
+  },
+  {
+    "_id": "r398",
+    "userId": "u361",
+    "titleId": "m17",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-10T17:47:27.036Z"
+    }
+  },
+  {
+    "_id": "r399",
+    "userId": "u176",
+    "titleId": "m53",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-23T20:21:54.036Z"
+    }
+  },
+  {
+    "_id": "r400",
+    "userId": "u203",
+    "titleId": "m1",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-07-28T16:25:38.036Z"
+    }
+  },
+  {
+    "_id": "r401",
+    "userId": "u339",
+    "titleId": "m4",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-25T22:27:55.036Z"
+    }
+  },
+  {
+    "_id": "r402",
+    "userId": "u253",
+    "titleId": "m12",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-14T21:45:02.036Z"
+    }
+  },
+  {
+    "_id": "r403",
+    "userId": "u426",
+    "titleId": "m14",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-13T23:35:33.036Z"
+    }
+  },
+  {
+    "_id": "r404",
+    "userId": "u194",
+    "titleId": "m164",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-10T20:09:23.036Z"
+    }
+  },
+  {
+    "_id": "r405",
+    "userId": "u32",
+    "titleId": "m15",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-16T21:32:23.036Z"
+    }
+  },
+  {
+    "_id": "r406",
+    "userId": "u404",
+    "titleId": "m77",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-10T10:38:34.036Z"
+    }
+  },
+  {
+    "_id": "r407",
+    "userId": "u361",
+    "titleId": "m7",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-02T05:50:33.036Z"
+    }
+  },
+  {
+    "_id": "r408",
+    "userId": "u253",
+    "titleId": "m71",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-05T22:11:33.036Z"
+    }
+  },
+  {
+    "_id": "r409",
+    "userId": "u187",
+    "titleId": "m169",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-16T02:06:29.036Z"
+    }
+  },
+  {
+    "_id": "r410",
+    "userId": "u192",
+    "titleId": "m38",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-10T03:36:24.036Z"
+    }
+  },
+  {
+    "_id": "r411",
+    "userId": "u61",
+    "titleId": "m15",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-19T22:37:18.036Z"
+    }
+  },
+  {
+    "_id": "r412",
+    "userId": "u219",
+    "titleId": "m85",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-15T22:10:03.036Z"
+    }
+  },
+  {
+    "_id": "r413",
+    "userId": "u480",
+    "titleId": "m154",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-20T00:07:32.036Z"
+    }
+  },
+  {
+    "_id": "r414",
+    "userId": "u19",
+    "titleId": "m127",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-27T03:07:57.863Z"
+    }
+  },
+  {
+    "_id": "r415",
+    "userId": "u443",
+    "titleId": "m122",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-28T13:10:18.036Z"
+    }
+  },
+  {
+    "_id": "r416",
+    "userId": "u460",
+    "titleId": "m10",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-02T02:55:50.772Z"
+    }
+  },
+  {
+    "_id": "r417",
+    "userId": "u253",
+    "titleId": "m47",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-23T03:33:50.036Z"
+    }
+  },
+  {
+    "_id": "r418",
+    "userId": "u48",
+    "titleId": "m62",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-30T22:46:34.036Z"
+    }
+  },
+  {
+    "_id": "r419",
+    "userId": "u332",
+    "titleId": "m23",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-03T22:57:14.036Z"
+    }
+  },
+  {
+    "_id": "r420",
+    "userId": "u86",
+    "titleId": "m128",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-04T16:31:31.036Z"
+    }
+  },
+  {
+    "_id": "r421",
+    "userId": "u483",
+    "titleId": "m6",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-18T00:40:13.036Z"
+    }
+  },
+  {
+    "_id": "r422",
+    "userId": "u108",
+    "titleId": "m16",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-20T06:28:58.036Z"
+    }
+  },
+  {
+    "_id": "r423",
+    "userId": "u74",
+    "titleId": "m186",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-06T20:15:07.122Z"
+    }
+  },
+  {
+    "_id": "r424",
+    "userId": "u137",
+    "titleId": "m4",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-27T12:13:59.429Z"
+    }
+  },
+  {
+    "_id": "r425",
+    "userId": "u27",
+    "titleId": "m27",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-22T19:08:28.036Z"
+    }
+  },
+  {
+    "_id": "r426",
+    "userId": "u175",
+    "titleId": "m84",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-28T00:43:52.036Z"
+    }
+  },
+  {
+    "_id": "r427",
+    "userId": "u215",
+    "titleId": "m13",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-10-09T11:13:30.309Z"
+    }
+  },
+  {
+    "_id": "r428",
+    "userId": "u482",
+    "titleId": "m13",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-14T12:29:08.036Z"
+    }
+  },
+  {
+    "_id": "r429",
+    "userId": "u147",
+    "titleId": "m12",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-31T19:34:22.036Z"
+    }
+  },
+  {
+    "_id": "r430",
+    "userId": "u144",
+    "titleId": "m161",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-26T11:45:49.441Z"
+    }
+  },
+  {
+    "_id": "r431",
+    "userId": "u79",
+    "titleId": "m193",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-15T02:58:08.861Z"
+    }
+  },
+  {
+    "_id": "r432",
+    "userId": "u147",
+    "titleId": "m4",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-21T03:10:18.036Z"
+    }
+  },
+  {
+    "_id": "r433",
+    "userId": "u233",
+    "titleId": "m34",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-17T19:23:43.036Z"
+    }
+  },
+  {
+    "_id": "r434",
+    "userId": "u178",
+    "titleId": "m74",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-13T02:07:37.036Z"
+    }
+  },
+  {
+    "_id": "r435",
+    "userId": "u128",
+    "titleId": "m4",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-28T13:15:05.036Z"
+    }
+  },
+  {
+    "_id": "r436",
+    "userId": "u318",
+    "titleId": "m15",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-27T03:35:44.036Z"
+    }
+  },
+  {
+    "_id": "r437",
+    "userId": "u332",
+    "titleId": "m12",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-30T19:00:24.036Z"
+    }
+  },
+  {
+    "_id": "r438",
+    "userId": "u424",
+    "titleId": "m11",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-18T01:35:31.036Z"
+    }
+  },
+  {
+    "_id": "r439",
+    "userId": "u175",
+    "titleId": "m3",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-31T01:10:19.036Z"
+    }
+  },
+  {
+    "_id": "r440",
+    "userId": "u71",
+    "titleId": "m130",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-11T17:58:50.036Z"
+    }
+  },
+  {
+    "_id": "r441",
+    "userId": "u488",
+    "titleId": "m47",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-01T00:28:00.036Z"
+    }
+  },
+  {
+    "_id": "r442",
+    "userId": "u472",
+    "titleId": "m5",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-25T17:31:57.036Z"
+    }
+  },
+  {
+    "_id": "r443",
+    "userId": "u90",
+    "titleId": "m114",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-10-24T19:25:04.036Z"
+    }
+  },
+  {
+    "_id": "r444",
+    "userId": "u27",
+    "titleId": "m49",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-31T17:36:41.036Z"
+    }
+  },
+  {
+    "_id": "r445",
+    "userId": "u253",
+    "titleId": "m140",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-16T01:02:01.036Z"
+    }
+  },
+  {
+    "_id": "r446",
+    "userId": "u71",
+    "titleId": "m175",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-27T01:59:06.036Z"
+    }
+  },
+  {
+    "_id": "r447",
+    "userId": "u228",
+    "titleId": "m42",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-07T14:44:15.036Z"
+    }
+  },
+  {
+    "_id": "r448",
+    "userId": "u162",
+    "titleId": "m102",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-08-26T18:19:02.496Z"
+    }
+  },
+  {
+    "_id": "r449",
+    "userId": "u424",
+    "titleId": "m3",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-10-31T15:05:03.036Z"
+    }
+  },
+  {
+    "_id": "r450",
+    "userId": "u111",
+    "titleId": "m133",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-22T17:52:25.676Z"
+    }
+  },
+  {
+    "_id": "r451",
+    "userId": "u365",
+    "titleId": "m1",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-05T15:45:17.036Z"
+    }
+  },
+  {
+    "_id": "r452",
+    "userId": "u385",
+    "titleId": "m70",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-08-25T05:03:29.036Z"
+    }
+  },
+  {
+    "_id": "r453",
+    "userId": "u458",
+    "titleId": "m17",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-29T17:39:59.036Z"
+    }
+  },
+  {
+    "_id": "r454",
+    "userId": "u439",
+    "titleId": "m164",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-04T16:16:59.036Z"
+    }
+  },
+  {
+    "_id": "r455",
+    "userId": "u310",
+    "titleId": "m186",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-16T00:05:04.036Z"
+    }
+  },
+  {
+    "_id": "r456",
+    "userId": "u56",
+    "titleId": "m135",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-26T14:22:47.036Z"
+    }
+  },
+  {
+    "_id": "r457",
+    "userId": "u347",
+    "titleId": "m152",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-13T04:39:37.036Z"
+    }
+  },
+  {
+    "_id": "r458",
+    "userId": "u359",
+    "titleId": "m9",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-08T13:43:00.036Z"
+    }
+  },
+  {
+    "_id": "r459",
+    "userId": "u318",
+    "titleId": "m9",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-18T05:13:15.036Z"
+    }
+  },
+  {
+    "_id": "r460",
+    "userId": "u437",
+    "titleId": "m101",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-15T04:25:13.036Z"
+    }
+  },
+  {
+    "_id": "r461",
+    "userId": "u359",
+    "titleId": "m183",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-24T03:26:22.036Z"
+    }
+  },
+  {
+    "_id": "r462",
+    "userId": "u194",
+    "titleId": "m101",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-07T16:02:01.036Z"
+    }
+  },
+  {
+    "_id": "r463",
+    "userId": "u90",
+    "titleId": "m4",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-10T20:44:28.036Z"
+    }
+  },
+  {
+    "_id": "r464",
+    "userId": "u187",
+    "titleId": "m9",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-15T14:20:37.036Z"
+    }
+  },
+  {
+    "_id": "r465",
+    "userId": "u203",
+    "titleId": "m193",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-31T04:19:19.036Z"
+    }
+  },
+  {
+    "_id": "r466",
+    "userId": "u90",
+    "titleId": "m170",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-30T11:12:35.036Z"
+    }
+  },
+  {
+    "_id": "r467",
+    "userId": "u466",
+    "titleId": "m101",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-22T10:32:57.036Z"
+    }
+  },
+  {
+    "_id": "r468",
+    "userId": "u137",
+    "titleId": "m174",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-21T06:10:52.429Z"
+    }
+  },
+  {
+    "_id": "r469",
+    "userId": "u192",
+    "titleId": "m3",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-16T05:51:05.036Z"
+    }
+  },
+  {
+    "_id": "r470",
+    "userId": "u394",
+    "titleId": "m14",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-26T11:25:01.982Z"
+    }
+  },
+  {
+    "_id": "r471",
+    "userId": "u393",
+    "titleId": "m12",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-10T03:41:00.036Z"
+    }
+  },
+  {
+    "_id": "r472",
+    "userId": "u119",
+    "titleId": "m4",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-27T14:53:06.036Z"
+    }
+  },
+  {
+    "_id": "r473",
+    "userId": "u194",
+    "titleId": "m138",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-17T18:28:50.036Z"
+    }
+  },
+  {
+    "_id": "r474",
+    "userId": "u156",
+    "titleId": "m16",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-09T14:20:15.036Z"
+    }
+  },
+  {
+    "_id": "r475",
+    "userId": "u394",
+    "titleId": "m19",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-24T16:55:43.982Z"
+    }
+  },
+  {
+    "_id": "r476",
+    "userId": "u157",
+    "titleId": "m118",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-15T12:30:21.677Z"
+    }
+  },
+  {
+    "_id": "r477",
+    "userId": "u24",
+    "titleId": "m124",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-26T19:27:58.036Z"
+    }
+  },
+  {
+    "_id": "r478",
+    "userId": "u411",
+    "titleId": "m103",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-24T17:45:46.099Z"
+    }
+  },
+  {
+    "_id": "r479",
+    "userId": "u178",
+    "titleId": "m143",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-01T13:57:40.036Z"
+    }
+  },
+  {
+    "_id": "r480",
+    "userId": "u153",
+    "titleId": "m14",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-18T14:02:40.036Z"
+    }
+  },
+  {
+    "_id": "r481",
+    "userId": "u40",
+    "titleId": "m18",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-28T21:18:30.036Z"
+    }
+  },
+  {
+    "_id": "r482",
+    "userId": "u253",
+    "titleId": "m66",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-07-23T12:28:33.036Z"
+    }
+  },
+  {
+    "_id": "r483",
+    "userId": "u153",
+    "titleId": "m5",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-04T20:52:32.036Z"
+    }
+  },
+  {
+    "_id": "r484",
+    "userId": "u379",
+    "titleId": "m18",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-17T13:23:50.036Z"
+    }
+  },
+  {
+    "_id": "r485",
+    "userId": "u426",
+    "titleId": "m64",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-14T19:51:34.036Z"
+    }
+  },
+  {
+    "_id": "r486",
+    "userId": "u267",
+    "titleId": "m93",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-28T01:17:28.036Z"
+    }
+  },
+  {
+    "_id": "r487",
+    "userId": "u92",
+    "titleId": "m144",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-22T06:49:08.135Z"
+    }
+  },
+  {
+    "_id": "r488",
+    "userId": "u332",
+    "titleId": "m59",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-23T20:59:54.036Z"
+    }
+  },
+  {
+    "_id": "r489",
+    "userId": "u175",
+    "titleId": "m98",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-15T15:08:45.036Z"
+    }
+  },
+  {
+    "_id": "r490",
+    "userId": "u460",
+    "titleId": "m2",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-22T15:30:39.772Z"
+    }
+  },
+  {
+    "_id": "r491",
+    "userId": "u98",
+    "titleId": "m42",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-07T04:19:29.036Z"
+    }
+  },
+  {
+    "_id": "r492",
+    "userId": "u361",
+    "titleId": "m24",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-08-29T22:24:25.036Z"
+    }
+  },
+  {
+    "_id": "r493",
+    "userId": "u146",
+    "titleId": "m118",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-27T15:09:43.036Z"
+    }
+  },
+  {
+    "_id": "r494",
+    "userId": "u86",
+    "titleId": "m13",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-14T23:54:41.036Z"
+    }
+  },
+  {
+    "_id": "r495",
+    "userId": "u302",
+    "titleId": "m6",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-25T19:30:09.036Z"
+    }
+  },
+  {
+    "_id": "r496",
+    "userId": "u264",
+    "titleId": "m54",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-05T10:12:54.783Z"
+    }
+  },
+  {
+    "_id": "r497",
+    "userId": "u308",
+    "titleId": "m109",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-30T19:43:26.036Z"
+    }
+  },
+  {
+    "_id": "r498",
+    "userId": "u83",
+    "titleId": "m13",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-08T22:28:14.036Z"
+    }
+  },
+  {
+    "_id": "r499",
+    "userId": "u86",
+    "titleId": "m21",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-16T14:58:30.036Z"
+    }
+  },
+  {
+    "_id": "r500",
+    "userId": "u332",
+    "titleId": "m16",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-13T11:55:36.036Z"
+    }
+  },
+  {
+    "_id": "r501",
+    "userId": "u344",
+    "titleId": "m1",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-30T06:13:03.036Z"
+    }
+  },
+  {
+    "_id": "r502",
+    "userId": "u86",
+    "titleId": "m104",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-08T05:01:28.036Z"
+    }
+  },
+  {
+    "_id": "r503",
+    "userId": "u453",
+    "titleId": "m20",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-26T18:20:32.036Z"
+    }
+  },
+  {
+    "_id": "r504",
+    "userId": "u128",
+    "titleId": "m31",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-13T18:51:57.036Z"
+    }
+  },
+  {
+    "_id": "r505",
+    "userId": "u469",
+    "titleId": "m7",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-12T13:33:47.036Z"
+    }
+  },
+  {
+    "_id": "r506",
+    "userId": "u449",
+    "titleId": "m9",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-02T02:06:11.553Z"
+    }
+  },
+  {
+    "_id": "r507",
+    "userId": "u484",
+    "titleId": "m7",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-23T15:15:45.036Z"
+    }
+  },
+  {
+    "_id": "r508",
+    "userId": "u296",
+    "titleId": "m10",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-19T21:52:08.069Z"
+    }
+  },
+  {
+    "_id": "r509",
+    "userId": "u439",
+    "titleId": "m93",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-07-22T18:15:19.036Z"
+    }
+  },
+  {
+    "_id": "r510",
+    "userId": "u100",
+    "titleId": "m139",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-20T18:54:51.036Z"
+    }
+  },
+  {
+    "_id": "r511",
+    "userId": "u412",
+    "titleId": "m24",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-10-18T10:30:16.323Z"
+    }
+  },
+  {
+    "_id": "r512",
+    "userId": "u162",
+    "titleId": "m19",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-08-01T21:11:31.496Z"
+    }
+  },
+  {
+    "_id": "r513",
+    "userId": "u72",
+    "titleId": "m68",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-24T13:42:15.036Z"
+    }
+  },
+  {
+    "_id": "r514",
+    "userId": "u466",
+    "titleId": "m19",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-29T05:40:42.036Z"
+    }
+  },
+  {
+    "_id": "r515",
+    "userId": "u197",
+    "titleId": "m165",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-10T17:46:19.036Z"
+    }
+  },
+  {
+    "_id": "r516",
+    "userId": "u469",
+    "titleId": "m75",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-28T06:18:26.036Z"
+    }
+  },
+  {
+    "_id": "r517",
+    "userId": "u450",
+    "titleId": "m5",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-08T05:09:52.036Z"
+    }
+  },
+  {
+    "_id": "r518",
+    "userId": "u40",
+    "titleId": "m1",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-25T22:19:53.036Z"
+    }
+  },
+  {
+    "_id": "r519",
+    "userId": "u56",
+    "titleId": "m91",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-10-27T00:04:04.036Z"
+    }
+  },
+  {
+    "_id": "r520",
+    "userId": "u480",
+    "titleId": "m124",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-17T12:17:45.036Z"
+    }
+  },
+  {
+    "_id": "r521",
+    "userId": "u136",
+    "titleId": "m181",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-06T02:02:59.137Z"
+    }
+  },
+  {
+    "_id": "r522",
+    "userId": "u128",
+    "titleId": "m143",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-06T14:42:44.036Z"
+    }
+  },
+  {
+    "_id": "r523",
+    "userId": "u98",
+    "titleId": "m12",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-14T12:29:25.036Z"
+    }
+  },
+  {
+    "_id": "r524",
+    "userId": "u374",
+    "titleId": "m131",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-12T03:46:46.036Z"
+    }
+  },
+  {
+    "_id": "r525",
+    "userId": "u83",
+    "titleId": "m19",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-03T00:04:34.036Z"
+    }
+  },
+  {
+    "_id": "r526",
+    "userId": "u370",
+    "titleId": "m69",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-27T04:09:06.025Z"
+    }
+  },
+  {
+    "_id": "r527",
+    "userId": "u1",
+    "titleId": "m21",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-27T10:56:18.036Z"
+    }
+  },
+  {
+    "_id": "r528",
+    "userId": "u365",
+    "titleId": "m155",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-08-04T18:49:07.036Z"
+    }
+  },
+  {
+    "_id": "r529",
+    "userId": "u449",
+    "titleId": "m196",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-10T04:26:42.553Z"
+    }
+  },
+  {
+    "_id": "r530",
+    "userId": "u57",
+    "titleId": "m161",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-02T05:21:16.036Z"
+    }
+  },
+  {
+    "_id": "r531",
+    "userId": "u72",
+    "titleId": "m55",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-30T14:19:39.036Z"
+    }
+  },
+  {
+    "_id": "r532",
+    "userId": "u488",
+    "titleId": "m162",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-22T23:53:22.036Z"
+    }
+  },
+  {
+    "_id": "r533",
+    "userId": "u21",
+    "titleId": "m35",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-09T12:23:02.036Z"
+    }
+  },
+  {
+    "_id": "r534",
+    "userId": "u68",
+    "titleId": "m48",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-14T15:30:41.036Z"
+    }
+  },
+  {
+    "_id": "r535",
+    "userId": "u1",
+    "titleId": "m7",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-16T16:55:04.036Z"
+    }
+  },
+  {
+    "_id": "r536",
+    "userId": "u5",
+    "titleId": "m20",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-14T06:07:58.632Z"
+    }
+  },
+  {
+    "_id": "r537",
+    "userId": "u175",
+    "titleId": "m15",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-14T00:17:04.036Z"
+    }
+  },
+  {
+    "_id": "r538",
+    "userId": "u131",
+    "titleId": "m6",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-15T10:35:45.036Z"
+    }
+  },
+  {
+    "_id": "r539",
+    "userId": "u318",
+    "titleId": "m99",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-02T03:02:33.036Z"
+    }
+  },
+  {
+    "_id": "r540",
+    "userId": "u470",
+    "titleId": "m11",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-27T17:53:02.036Z"
+    }
+  },
+  {
+    "_id": "r541",
+    "userId": "u92",
+    "titleId": "m13",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-12T15:46:10.135Z"
+    }
+  },
+  {
+    "_id": "r542",
+    "userId": "u91",
+    "titleId": "m130",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-22T02:09:47.267Z"
+    }
+  },
+  {
+    "_id": "r543",
+    "userId": "u361",
+    "titleId": "m182",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-04T23:27:38.036Z"
+    }
+  },
+  {
+    "_id": "r544",
+    "userId": "u356",
+    "titleId": "m94",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-16T06:06:07.345Z"
+    }
+  },
+  {
+    "_id": "r545",
+    "userId": "u378",
+    "titleId": "m15",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-18T23:38:35.036Z"
+    }
+  },
+  {
+    "_id": "r546",
+    "userId": "u470",
+    "titleId": "m15",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-03T02:30:24.036Z"
+    }
+  },
+  {
+    "_id": "r547",
+    "userId": "u77",
+    "titleId": "m187",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-25T16:50:10.036Z"
+    }
+  },
+  {
+    "_id": "r548",
+    "userId": "u453",
+    "titleId": "m16",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-08T16:09:07.036Z"
+    }
+  },
+  {
+    "_id": "r549",
+    "userId": "u472",
+    "titleId": "m6",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-12T02:49:40.036Z"
+    }
+  },
+  {
+    "_id": "r550",
+    "userId": "u238",
+    "titleId": "m66",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-23T21:41:05.036Z"
+    }
+  },
+  {
+    "_id": "r551",
+    "userId": "u32",
+    "titleId": "m89",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-28T03:49:16.036Z"
+    }
+  },
+  {
+    "_id": "r552",
+    "userId": "u316",
+    "titleId": "m150",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-02T15:21:53.036Z"
+    }
+  },
+  {
+    "_id": "r553",
+    "userId": "u439",
+    "titleId": "m14",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-21T17:11:17.036Z"
+    }
+  },
+  {
+    "_id": "r554",
+    "userId": "u362",
+    "titleId": "m147",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-13T20:28:25.036Z"
+    }
+  },
+  {
+    "_id": "r555",
+    "userId": "u484",
+    "titleId": "m9",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-25T14:00:54.036Z"
+    }
+  },
+  {
+    "_id": "r556",
+    "userId": "u299",
+    "titleId": "m151",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-08-21T05:19:47.036Z"
+    }
+  },
+  {
+    "_id": "r557",
+    "userId": "u175",
+    "titleId": "m16",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-15T19:15:28.036Z"
+    }
+  },
+  {
+    "_id": "r558",
+    "userId": "u346",
+    "titleId": "m15",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-12T03:24:41.036Z"
+    }
+  },
+  {
+    "_id": "r559",
+    "userId": "u445",
+    "titleId": "m13",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-21T02:50:12.586Z"
+    }
+  },
+  {
+    "_id": "r560",
+    "userId": "u5",
+    "titleId": "m92",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-08-13T22:39:33.632Z"
+    }
+  },
+  {
+    "_id": "r561",
+    "userId": "u115",
+    "titleId": "m116",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-06T05:53:49.319Z"
+    }
+  },
+  {
+    "_id": "r562",
+    "userId": "u132",
+    "titleId": "m1",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-28T18:06:47.036Z"
+    }
+  },
+  {
+    "_id": "r563",
+    "userId": "u188",
+    "titleId": "m51",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-12T20:32:06.036Z"
+    }
+  },
+  {
+    "_id": "r564",
+    "userId": "u89",
+    "titleId": "m22",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-26T14:36:07.036Z"
+    }
+  },
+  {
+    "_id": "r565",
+    "userId": "u142",
+    "titleId": "m160",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-03T13:01:35.285Z"
+    }
+  },
+  {
+    "_id": "r566",
+    "userId": "u308",
+    "titleId": "m16",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-13T23:44:17.036Z"
+    }
+  },
+  {
+    "_id": "r567",
+    "userId": "u352",
+    "titleId": "m63",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-24T04:06:47.036Z"
+    }
+  },
+  {
+    "_id": "r568",
+    "userId": "u115",
+    "titleId": "m161",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-15T13:52:58.319Z"
+    }
+  },
+  {
+    "_id": "r569",
+    "userId": "u318",
+    "titleId": "m7",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-07-25T16:43:51.036Z"
+    }
+  },
+  {
+    "_id": "r570",
+    "userId": "u64",
+    "titleId": "m2",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-22T02:58:58.036Z"
+    }
+  },
+  {
+    "_id": "r571",
+    "userId": "u1",
+    "titleId": "m13",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-20T15:32:54.036Z"
+    }
+  },
+  {
+    "_id": "r572",
+    "userId": "u302",
+    "titleId": "m76",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-16T22:55:47.036Z"
+    }
+  },
+  {
+    "_id": "r573",
+    "userId": "u175",
+    "titleId": "m141",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-05T10:55:51.036Z"
+    }
+  },
+  {
+    "_id": "r574",
+    "userId": "u214",
+    "titleId": "m143",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-01T19:26:49.036Z"
+    }
+  },
+  {
+    "_id": "r575",
+    "userId": "u259",
+    "titleId": "m12",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-10-26T03:33:16.036Z"
+    }
+  },
+  {
+    "_id": "r576",
+    "userId": "u259",
+    "titleId": "m162",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-18T02:00:30.036Z"
+    }
+  },
+  {
+    "_id": "r577",
+    "userId": "u19",
+    "titleId": "m179",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-01T06:00:44.863Z"
+    }
+  },
+  {
+    "_id": "r578",
+    "userId": "u367",
+    "titleId": "m167",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-14T02:09:37.036Z"
+    }
+  },
+  {
+    "_id": "r579",
+    "userId": "u365",
+    "titleId": "m184",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-06T23:29:27.036Z"
+    }
+  },
+  {
+    "_id": "r580",
+    "userId": "u115",
+    "titleId": "m19",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-10T19:46:34.319Z"
+    }
+  },
+  {
+    "_id": "r581",
+    "userId": "u347",
+    "titleId": "m10",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-02T13:36:35.036Z"
+    }
+  },
+  {
+    "_id": "r582",
+    "userId": "u378",
+    "titleId": "m12",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-06T12:23:52.036Z"
+    }
+  },
+  {
+    "_id": "r583",
+    "userId": "u409",
+    "titleId": "m13",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-25T21:22:38.086Z"
+    }
+  },
+  {
+    "_id": "r584",
+    "userId": "u296",
+    "titleId": "m2",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-23T18:00:18.069Z"
+    }
+  },
+  {
+    "_id": "r585",
+    "userId": "u453",
+    "titleId": "m12",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-30T20:23:45.036Z"
+    }
+  },
+  {
+    "_id": "r586",
+    "userId": "u417",
+    "titleId": "m115",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-10-11T06:04:48.742Z"
+    }
+  },
+  {
+    "_id": "r587",
+    "userId": "u300",
+    "titleId": "m179",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-22T01:55:35.807Z"
+    }
+  },
+  {
+    "_id": "r588",
+    "userId": "u308",
+    "titleId": "m28",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-20T12:41:33.036Z"
+    }
+  },
+  {
+    "_id": "r589",
+    "userId": "u359",
+    "titleId": "m24",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-22T01:37:10.036Z"
+    }
+  },
+  {
+    "_id": "r590",
+    "userId": "u374",
+    "titleId": "m134",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-07T05:29:51.036Z"
+    }
+  },
+  {
+    "_id": "r591",
+    "userId": "u385",
+    "titleId": "m100",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-26T04:00:44.036Z"
+    }
+  },
+  {
+    "_id": "r592",
+    "userId": "u344",
+    "titleId": "m106",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-06T05:46:36.036Z"
+    }
+  },
+  {
+    "_id": "r593",
+    "userId": "u178",
+    "titleId": "m17",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-08T22:20:07.036Z"
+    }
+  },
+  {
+    "_id": "r594",
+    "userId": "u185",
+    "titleId": "m18",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-12T17:51:54.036Z"
+    }
+  },
+  {
+    "_id": "r595",
+    "userId": "u146",
+    "titleId": "m7",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-29T19:19:50.036Z"
+    }
+  },
+  {
+    "_id": "r596",
+    "userId": "u234",
+    "titleId": "m140",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-28T18:12:17.036Z"
+    }
+  },
+  {
+    "_id": "r597",
+    "userId": "u484",
+    "titleId": "m184",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-29T04:33:08.036Z"
+    }
+  },
+  {
+    "_id": "r598",
+    "userId": "u117",
+    "titleId": "m111",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-26T05:28:38.036Z"
+    }
+  },
+  {
+    "_id": "r599",
+    "userId": "u374",
+    "titleId": "m2",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-24T13:43:45.036Z"
+    }
+  },
+  {
+    "_id": "r600",
+    "userId": "u89",
+    "titleId": "m90",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-07-14T12:09:18.036Z"
+    }
+  },
+  {
+    "_id": "r601",
+    "userId": "u227",
+    "titleId": "m19",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-16T00:56:06.036Z"
+    }
+  },
+  {
+    "_id": "r602",
+    "userId": "u1",
+    "titleId": "m37",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-02T02:54:54.036Z"
+    }
+  },
+  {
+    "_id": "r603",
+    "userId": "u302",
+    "titleId": "m192",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-18T01:57:36.036Z"
+    }
+  },
+  {
+    "_id": "r604",
+    "userId": "u93",
+    "titleId": "m5",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-17T17:02:59.036Z"
+    }
+  },
+  {
+    "_id": "r605",
+    "userId": "u466",
+    "titleId": "m33",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-25T18:34:08.036Z"
+    }
+  },
+  {
+    "_id": "r606",
+    "userId": "u145",
+    "titleId": "m89",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-15T14:47:59.036Z"
+    }
+  },
+  {
+    "_id": "r607",
+    "userId": "u107",
+    "titleId": "m166",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-08-14T16:23:25.036Z"
+    }
+  },
+  {
+    "_id": "r608",
+    "userId": "u411",
+    "titleId": "m3",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-04T13:31:04.099Z"
+    }
+  },
+  {
+    "_id": "r609",
+    "userId": "u36",
+    "titleId": "m14",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-19T16:07:34.036Z"
+    }
+  },
+  {
+    "_id": "r610",
+    "userId": "u1",
+    "titleId": "m63",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-30T03:30:19.036Z"
+    }
+  },
+  {
+    "_id": "r611",
+    "userId": "u162",
+    "titleId": "m32",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-18T23:46:06.496Z"
+    }
+  },
+  {
+    "_id": "r612",
+    "userId": "u223",
+    "titleId": "m15",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-21T16:14:16.036Z"
+    }
+  },
+  {
+    "_id": "r613",
+    "userId": "u27",
+    "titleId": "m172",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-19T13:22:29.036Z"
+    }
+  },
+  {
+    "_id": "r614",
+    "userId": "u129",
+    "titleId": "m193",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-07T01:34:18.036Z"
+    }
+  },
+  {
+    "_id": "r615",
+    "userId": "u394",
+    "titleId": "m194",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-12T06:22:44.982Z"
+    }
+  },
+  {
+    "_id": "r616",
+    "userId": "u347",
+    "titleId": "m26",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-12T13:13:04.036Z"
+    }
+  },
+  {
+    "_id": "r617",
+    "userId": "u299",
+    "titleId": "m39",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-10-18T00:39:20.036Z"
+    }
+  },
+  {
+    "_id": "r618",
+    "userId": "u32",
+    "titleId": "m8",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-10T01:23:40.036Z"
+    }
+  },
+  {
+    "_id": "r619",
+    "userId": "u253",
+    "titleId": "m7",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-21T01:05:18.036Z"
+    }
+  },
+  {
+    "_id": "r620",
+    "userId": "u430",
+    "titleId": "m159",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-30T13:59:02.036Z"
+    }
+  },
+  {
+    "_id": "r621",
+    "userId": "u19",
+    "titleId": "m156",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-08-11T04:32:22.863Z"
+    }
+  },
+  {
+    "_id": "r622",
+    "userId": "u478",
+    "titleId": "m11",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-25T22:26:53.892Z"
+    }
+  },
+  {
+    "_id": "r623",
+    "userId": "u385",
+    "titleId": "m47",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-14T19:39:11.036Z"
+    }
+  },
+  {
+    "_id": "r624",
+    "userId": "u482",
+    "titleId": "m159",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-09T14:57:32.036Z"
+    }
+  },
+  {
+    "_id": "r625",
+    "userId": "u372",
+    "titleId": "m13",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-20T19:32:50.036Z"
+    }
+  },
+  {
+    "_id": "r626",
+    "userId": "u233",
+    "titleId": "m15",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-21T18:55:51.036Z"
+    }
+  },
+  {
+    "_id": "r627",
+    "userId": "u449",
+    "titleId": "m17",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-15T04:30:39.553Z"
+    }
+  },
+  {
+    "_id": "r628",
+    "userId": "u19",
+    "titleId": "m17",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-25T07:48:06.863Z"
+    }
+  },
+  {
+    "_id": "r629",
+    "userId": "u74",
+    "titleId": "m42",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-30T18:43:25.122Z"
+    }
+  },
+  {
+    "_id": "r630",
+    "userId": "u47",
+    "titleId": "m12",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-29T23:37:35.036Z"
+    }
+  },
+  {
+    "_id": "r631",
+    "userId": "u233",
+    "titleId": "m16",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-23T05:43:59.036Z"
+    }
+  },
+  {
+    "_id": "r632",
+    "userId": "u470",
+    "titleId": "m5",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-14T13:27:13.036Z"
+    }
+  },
+  {
+    "_id": "r633",
+    "userId": "u129",
+    "titleId": "m14",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-23T04:37:25.036Z"
+    }
+  },
+  {
+    "_id": "r634",
+    "userId": "u32",
+    "titleId": "m182",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-20T22:07:45.036Z"
+    }
+  },
+  {
+    "_id": "r635",
+    "userId": "u484",
+    "titleId": "m17",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-01T16:13:39.036Z"
+    }
+  },
+  {
+    "_id": "r636",
+    "userId": "u75",
+    "titleId": "m198",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-15T21:51:52.036Z"
+    }
+  },
+  {
+    "_id": "r637",
+    "userId": "u469",
+    "titleId": "m10",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-27T18:56:57.036Z"
+    }
+  },
+  {
+    "_id": "r638",
+    "userId": "u122",
+    "titleId": "m20",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-04T03:11:59.036Z"
+    }
+  },
+  {
+    "_id": "r639",
+    "userId": "u347",
+    "titleId": "m7",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-24T12:52:42.036Z"
+    }
+  },
+  {
+    "_id": "r640",
+    "userId": "u32",
+    "titleId": "m22",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-26T17:56:33.036Z"
+    }
+  },
+  {
+    "_id": "r641",
+    "userId": "u126",
+    "titleId": "m120",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-02T02:24:47.036Z"
+    }
+  },
+  {
+    "_id": "r642",
+    "userId": "u472",
+    "titleId": "m129",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-01T19:52:01.036Z"
+    }
+  },
+  {
+    "_id": "r643",
+    "userId": "u430",
+    "titleId": "m14",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-31T06:19:36.036Z"
+    }
+  },
+  {
+    "_id": "r644",
+    "userId": "u426",
+    "titleId": "m197",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-18T23:23:11.036Z"
+    }
+  },
+  {
+    "_id": "r645",
+    "userId": "u393",
+    "titleId": "m16",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-24T16:09:09.036Z"
+    }
+  },
+  {
+    "_id": "r646",
+    "userId": "u384",
+    "titleId": "m22",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-25T14:21:04.036Z"
+    }
+  },
+  {
+    "_id": "r647",
+    "userId": "u449",
+    "titleId": "m11",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-16T14:37:46.553Z"
+    }
+  },
+  {
+    "_id": "r648",
+    "userId": "u327",
+    "titleId": "m148",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-29T05:24:35.213Z"
+    }
+  },
+  {
+    "_id": "r649",
+    "userId": "u153",
+    "titleId": "m20",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-17T00:14:11.036Z"
+    }
+  },
+  {
+    "_id": "r650",
+    "userId": "u19",
+    "titleId": "m47",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-08-28T01:57:30.863Z"
+    }
+  },
+  {
+    "_id": "r651",
+    "userId": "u185",
+    "titleId": "m8",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-11T17:14:08.036Z"
+    }
+  },
+  {
+    "_id": "r652",
+    "userId": "u111",
+    "titleId": "m19",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-18T17:14:17.676Z"
+    }
+  },
+  {
+    "_id": "r653",
+    "userId": "u264",
+    "titleId": "m10",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-11T02:13:09.783Z"
+    }
+  },
+  {
+    "_id": "r654",
+    "userId": "u32",
+    "titleId": "m20",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-08-22T15:37:46.036Z"
+    }
+  },
+  {
+    "_id": "r655",
+    "userId": "u412",
+    "titleId": "m152",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-29T12:14:04.323Z"
+    }
+  },
+  {
+    "_id": "r656",
+    "userId": "u230",
+    "titleId": "m30",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-28T17:47:59.830Z"
+    }
+  },
+  {
+    "_id": "r657",
+    "userId": "u73",
+    "titleId": "m5",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-29T17:37:08.036Z"
+    }
+  },
+  {
+    "_id": "r658",
+    "userId": "u6",
+    "titleId": "m7",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-15T03:31:58.287Z"
+    }
+  },
+  {
+    "_id": "r659",
+    "userId": "u33",
+    "titleId": "m108",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-29T03:44:05.036Z"
+    }
+  },
+  {
+    "_id": "r660",
+    "userId": "u68",
+    "titleId": "m123",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-07-27T15:11:43.036Z"
+    }
+  },
+  {
+    "_id": "r661",
+    "userId": "u122",
+    "titleId": "m19",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-24T20:26:19.036Z"
+    }
+  },
+  {
+    "_id": "r662",
+    "userId": "u233",
+    "titleId": "m149",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-16T03:45:29.036Z"
+    }
+  },
+  {
+    "_id": "r663",
+    "userId": "u453",
+    "titleId": "m80",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-31T14:35:29.036Z"
+    }
+  },
+  {
+    "_id": "r664",
+    "userId": "u318",
+    "titleId": "m23",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-08-17T03:23:36.036Z"
+    }
+  },
+  {
+    "_id": "r665",
+    "userId": "u131",
+    "titleId": "m31",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-30T02:45:40.036Z"
+    }
+  },
+  {
+    "_id": "r666",
+    "userId": "u365",
+    "titleId": "m150",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-10-25T00:21:19.036Z"
+    }
+  },
+  {
+    "_id": "r667",
+    "userId": "u346",
+    "titleId": "m21",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-20T23:44:10.036Z"
+    }
+  },
+  {
+    "_id": "r668",
+    "userId": "u89",
+    "titleId": "m109",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-04T20:41:28.036Z"
+    }
+  },
+  {
+    "_id": "r669",
+    "userId": "u4",
+    "titleId": "m157",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-24T12:30:06.036Z"
+    }
+  },
+  {
+    "_id": "r670",
+    "userId": "u310",
+    "titleId": "m14",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-29T15:22:12.036Z"
+    }
+  },
+  {
+    "_id": "r671",
+    "userId": "u482",
+    "titleId": "m168",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-03T14:54:55.036Z"
+    }
+  },
+  {
+    "_id": "r672",
+    "userId": "u316",
+    "titleId": "m21",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-19T16:00:59.036Z"
+    }
+  },
+  {
+    "_id": "r673",
+    "userId": "u368",
+    "titleId": "m15",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-30T19:45:42.036Z"
+    }
+  },
+  {
+    "_id": "r674",
+    "userId": "u32",
+    "titleId": "m16",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-28T18:22:04.036Z"
+    }
+  },
+  {
+    "_id": "r675",
+    "userId": "u439",
+    "titleId": "m8",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-23T14:41:23.036Z"
+    }
+  },
+  {
+    "_id": "r676",
+    "userId": "u90",
+    "titleId": "m22",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-02T19:52:49.036Z"
+    }
+  },
+  {
+    "_id": "r677",
+    "userId": "u71",
+    "titleId": "m15",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-08-12T16:39:05.036Z"
+    }
+  },
+  {
+    "_id": "r678",
+    "userId": "u19",
+    "titleId": "m97",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-03T16:44:01.863Z"
+    }
+  },
+  {
+    "_id": "r679",
+    "userId": "u83",
+    "titleId": "m15",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-20T15:13:48.036Z"
+    }
+  },
+  {
+    "_id": "r680",
+    "userId": "u308",
+    "titleId": "m82",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-27T21:50:54.036Z"
+    }
+  },
+  {
+    "_id": "r681",
+    "userId": "u153",
+    "titleId": "m68",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-14T11:38:22.036Z"
+    }
+  },
+  {
+    "_id": "r682",
+    "userId": "u346",
+    "titleId": "m177",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-17T23:15:05.036Z"
+    }
+  },
+  {
+    "_id": "r683",
+    "userId": "u258",
+    "titleId": "m17",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-22T06:08:57.036Z"
+    }
+  },
+  {
+    "_id": "r684",
+    "userId": "u219",
+    "titleId": "m18",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-05T11:41:37.036Z"
+    }
+  },
+  {
+    "_id": "r685",
+    "userId": "u343",
+    "titleId": "m15",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-01T03:50:28.036Z"
+    }
+  },
+  {
+    "_id": "r686",
+    "userId": "u398",
+    "titleId": "m8",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-18T03:09:28.036Z"
+    }
+  },
+  {
+    "_id": "r687",
+    "userId": "u83",
+    "titleId": "m74",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-26T23:28:59.036Z"
+    }
+  },
+  {
+    "_id": "r688",
+    "userId": "u346",
+    "titleId": "m103",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-20T18:01:24.036Z"
+    }
+  },
+  {
+    "_id": "r689",
+    "userId": "u162",
+    "titleId": "m104",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-07-26T15:21:17.496Z"
+    }
+  },
+  {
+    "_id": "r690",
+    "userId": "u259",
+    "titleId": "m74",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-01T15:29:59.036Z"
+    }
+  },
+  {
+    "_id": "r691",
+    "userId": "u234",
+    "titleId": "m11",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-23T21:02:13.036Z"
+    }
+  },
+  {
+    "_id": "r692",
+    "userId": "u371",
+    "titleId": "m1",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-17T22:17:20.196Z"
+    }
+  },
+  {
+    "_id": "r693",
+    "userId": "u96",
+    "titleId": "m151",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-05T05:04:51.264Z"
+    }
+  },
+  {
+    "_id": "r694",
+    "userId": "u107",
+    "titleId": "m18",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-07T11:56:00.036Z"
+    }
+  },
+  {
+    "_id": "r695",
+    "userId": "u385",
+    "titleId": "m10",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-07T13:39:11.036Z"
+    }
+  },
+  {
+    "_id": "r696",
+    "userId": "u227",
+    "titleId": "m50",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-10-26T23:29:03.036Z"
+    }
+  },
+  {
+    "_id": "r697",
+    "userId": "u253",
+    "titleId": "m120",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-12T05:10:59.036Z"
+    }
+  },
+  {
+    "_id": "r698",
+    "userId": "u53",
+    "titleId": "m8",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-23T22:38:59.317Z"
+    }
+  },
+  {
+    "_id": "r699",
+    "userId": "u374",
+    "titleId": "m151",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-27T03:17:17.036Z"
+    }
+  },
+  {
+    "_id": "r700",
+    "userId": "u367",
+    "titleId": "m14",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-28T15:04:07.036Z"
+    }
+  },
+  {
+    "_id": "r701",
+    "userId": "u86",
+    "titleId": "m1",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-07-26T17:45:56.036Z"
+    }
+  },
+  {
+    "_id": "r702",
+    "userId": "u299",
+    "titleId": "m7",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-04T19:07:05.036Z"
+    }
+  },
+  {
+    "_id": "r703",
+    "userId": "u361",
+    "titleId": "m190",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-21T02:07:06.036Z"
+    }
+  },
+  {
+    "_id": "r704",
+    "userId": "u98",
+    "titleId": "m33",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-24T12:00:38.036Z"
+    }
+  },
+  {
+    "_id": "r705",
+    "userId": "u327",
+    "titleId": "m166",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-28T22:03:41.213Z"
+    }
+  },
+  {
+    "_id": "r706",
+    "userId": "u56",
+    "titleId": "m163",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-06T23:01:29.036Z"
+    }
+  },
+  {
+    "_id": "r707",
+    "userId": "u75",
+    "titleId": "m2",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-29T17:22:19.036Z"
+    }
+  },
+  {
+    "_id": "r708",
+    "userId": "u177",
+    "titleId": "m77",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-30T22:12:57.036Z"
+    }
+  },
+  {
+    "_id": "r709",
+    "userId": "u233",
+    "titleId": "m62",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-09-14T06:41:10.036Z"
+    }
+  },
+  {
+    "_id": "r710",
+    "userId": "u430",
+    "titleId": "m18",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-28T11:32:35.036Z"
+    }
+  },
+  {
+    "_id": "r711",
+    "userId": "u489",
+    "titleId": "m68",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-11T20:30:09.036Z"
+    }
+  },
+  {
+    "_id": "r712",
+    "userId": "u142",
+    "titleId": "m157",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-26T10:50:23.285Z"
+    }
+  },
+  {
+    "_id": "r713",
+    "userId": "u192",
+    "titleId": "m20",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-06T15:24:38.036Z"
+    }
+  },
+  {
+    "_id": "r714",
+    "userId": "u146",
+    "titleId": "m47",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-23T15:51:08.036Z"
+    }
+  },
+  {
+    "_id": "r715",
+    "userId": "u152",
+    "titleId": "m3",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-10T17:53:02.767Z"
+    }
+  },
+  {
+    "_id": "r716",
+    "userId": "u227",
+    "titleId": "m60",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-31T21:00:16.036Z"
+    }
+  },
+  {
+    "_id": "r717",
+    "userId": "u227",
+    "titleId": "m15",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-01T04:00:46.036Z"
+    }
+  },
+  {
+    "_id": "r718",
+    "userId": "u253",
+    "titleId": "m8",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-30T14:26:25.036Z"
+    }
+  },
+  {
+    "_id": "r719",
+    "userId": "u299",
+    "titleId": "m9",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-20T15:12:27.036Z"
+    }
+  },
+  {
+    "_id": "r720",
+    "userId": "u300",
+    "titleId": "m5",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-25T23:48:52.807Z"
+    }
+  },
+  {
+    "_id": "r721",
+    "userId": "u90",
+    "titleId": "m169",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-17T04:33:56.036Z"
+    }
+  },
+  {
+    "_id": "r722",
+    "userId": "u379",
+    "titleId": "m177",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-15T21:54:25.036Z"
+    }
+  },
+  {
+    "_id": "r723",
+    "userId": "u215",
+    "titleId": "m15",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-04T02:16:59.309Z"
+    }
+  },
+  {
+    "_id": "r724",
+    "userId": "u56",
+    "titleId": "m104",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-09T00:25:56.036Z"
+    }
+  },
+  {
+    "_id": "r725",
+    "userId": "u89",
+    "titleId": "m66",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-06T14:17:33.036Z"
+    }
+  },
+  {
+    "_id": "r726",
+    "userId": "u203",
+    "titleId": "m20",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-20T11:18:30.036Z"
+    }
+  },
+  {
+    "_id": "r727",
+    "userId": "u299",
+    "titleId": "m163",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-16T14:27:53.036Z"
+    }
+  },
+  {
+    "_id": "r728",
+    "userId": "u460",
+    "titleId": "m172",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-12T06:03:44.772Z"
+    }
+  },
+  {
+    "_id": "r729",
+    "userId": "u485",
+    "titleId": "m186",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-17T19:36:21.036Z"
+    }
+  },
+  {
+    "_id": "r730",
+    "userId": "u90",
+    "titleId": "m142",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-26T13:49:01.036Z"
+    }
+  },
+  {
+    "_id": "r731",
+    "userId": "u142",
+    "titleId": "m122",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-08T23:28:20.285Z"
+    }
+  },
+  {
+    "_id": "r732",
+    "userId": "u426",
+    "titleId": "m157",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-03T04:01:08.036Z"
+    }
+  },
+  {
+    "_id": "r733",
+    "userId": "u440",
+    "titleId": "m9",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-02T16:05:56.036Z"
+    }
+  },
+  {
+    "_id": "r734",
+    "userId": "u234",
+    "titleId": "m4",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-11T21:07:33.036Z"
+    }
+  },
+  {
+    "_id": "r735",
+    "userId": "u175",
+    "titleId": "m2",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-21T22:18:06.036Z"
+    }
+  },
+  {
+    "_id": "r736",
+    "userId": "u318",
+    "titleId": "m148",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-13T21:35:41.036Z"
+    }
+  },
+  {
+    "_id": "r737",
+    "userId": "u361",
+    "titleId": "m33",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-06T13:42:15.036Z"
+    }
+  },
+  {
+    "_id": "r738",
+    "userId": "u264",
+    "titleId": "m142",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-20T23:46:10.783Z"
+    }
+  },
+  {
+    "_id": "r739",
+    "userId": "u458",
+    "titleId": "m105",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-12T13:31:17.036Z"
+    }
+  },
+  {
+    "_id": "r740",
+    "userId": "u439",
+    "titleId": "m72",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-28T18:39:50.036Z"
+    }
+  },
+  {
+    "_id": "r741",
+    "userId": "u175",
+    "titleId": "m6",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-20T00:45:59.036Z"
+    }
+  },
+  {
+    "_id": "r742",
+    "userId": "u404",
+    "titleId": "m144",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-29T14:26:45.036Z"
+    }
+  },
+  {
+    "_id": "r743",
+    "userId": "u412",
+    "titleId": "m149",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-22T00:14:28.323Z"
+    }
+  },
+  {
+    "_id": "r744",
+    "userId": "u344",
+    "titleId": "m143",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-13T17:42:18.036Z"
+    }
+  },
+  {
+    "_id": "r745",
+    "userId": "u142",
+    "titleId": "m2",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-08T03:49:31.285Z"
+    }
+  },
+  {
+    "_id": "r746",
+    "userId": "u153",
+    "titleId": "m3",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-01T02:20:48.036Z"
+    }
+  },
+  {
+    "_id": "r747",
+    "userId": "u86",
+    "titleId": "m81",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-06T03:37:52.036Z"
+    }
+  },
+  {
+    "_id": "r748",
+    "userId": "u71",
+    "titleId": "m17",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-17T22:50:51.036Z"
+    }
+  },
+  {
+    "_id": "r749",
+    "userId": "u299",
+    "titleId": "m30",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-07-14T10:26:35.036Z"
+    }
+  },
+  {
+    "_id": "r750",
+    "userId": "u158",
+    "titleId": "m4",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-25T16:53:44.036Z"
+    }
+  },
+  {
+    "_id": "r751",
+    "userId": "u175",
+    "titleId": "m194",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-26T18:12:15.036Z"
+    }
+  },
+  {
+    "_id": "r752",
+    "userId": "u123",
+    "titleId": "m84",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-06T14:58:14.036Z"
+    }
+  },
+  {
+    "_id": "r753",
+    "userId": "u233",
+    "titleId": "m199",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-09-06T14:21:03.036Z"
+    }
+  },
+  {
+    "_id": "r754",
+    "userId": "u90",
+    "titleId": "m198",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-24T00:25:39.036Z"
+    }
+  },
+  {
+    "_id": "r755",
+    "userId": "u178",
+    "titleId": "m19",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-06T10:29:34.036Z"
+    }
+  },
+  {
+    "_id": "r756",
+    "userId": "u344",
+    "titleId": "m11",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-04T15:03:27.036Z"
+    }
+  },
+  {
+    "_id": "r757",
+    "userId": "u251",
+    "titleId": "m19",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-17T10:43:43.036Z"
+    }
+  },
+  {
+    "_id": "r758",
+    "userId": "u178",
+    "titleId": "m4",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-07-28T22:33:58.036Z"
+    }
+  },
+  {
+    "_id": "r759",
+    "userId": "u460",
+    "titleId": "m16",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-29T13:52:46.772Z"
+    }
+  },
+  {
+    "_id": "r760",
+    "userId": "u460",
+    "titleId": "m37",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-03T00:14:01.772Z"
+    }
+  },
+  {
+    "_id": "r761",
+    "userId": "u137",
+    "titleId": "m49",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-18T08:46:49.429Z"
+    }
+  },
+  {
+    "_id": "r762",
+    "userId": "u24",
+    "titleId": "m17",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-10T02:39:07.036Z"
+    }
+  },
+  {
+    "_id": "r763",
+    "userId": "u449",
+    "titleId": "m101",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-09-15T10:29:00.553Z"
+    }
+  },
+  {
+    "_id": "r764",
+    "userId": "u146",
+    "titleId": "m10",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-10-05T06:35:08.036Z"
+    }
+  },
+  {
+    "_id": "r765",
+    "userId": "u482",
+    "titleId": "m100",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-29T18:59:26.036Z"
+    }
+  },
+  {
+    "_id": "r766",
+    "userId": "u440",
+    "titleId": "m179",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-12T16:55:04.036Z"
+    }
+  },
+  {
+    "_id": "r767",
+    "userId": "u267",
+    "titleId": "m176",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-21T18:21:31.036Z"
+    }
+  },
+  {
+    "_id": "r768",
+    "userId": "u482",
+    "titleId": "m111",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-18T16:13:26.036Z"
+    }
+  },
+  {
+    "_id": "r769",
+    "userId": "u378",
+    "titleId": "m119",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-10-16T19:17:01.036Z"
+    }
+  },
+  {
+    "_id": "r770",
+    "userId": "u379",
+    "titleId": "m102",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-06T12:57:20.036Z"
+    }
+  },
+  {
+    "_id": "r771",
+    "userId": "u378",
+    "titleId": "m92",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-25T14:18:11.036Z"
+    }
+  },
+  {
+    "_id": "r772",
+    "userId": "u393",
+    "titleId": "m17",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-27T05:37:08.036Z"
+    }
+  },
+  {
+    "_id": "r773",
+    "userId": "u449",
+    "titleId": "m157",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-29T09:00:31.553Z"
+    }
+  },
+  {
+    "_id": "r774",
+    "userId": "u8",
+    "titleId": "m138",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-12T10:54:28.036Z"
+    }
+  },
+  {
+    "_id": "r775",
+    "userId": "u68",
+    "titleId": "m187",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-09-24T16:12:53.036Z"
+    }
+  },
+  {
+    "_id": "r776",
+    "userId": "u302",
+    "titleId": "m159",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-03T21:14:10.036Z"
+    }
+  },
+  {
+    "_id": "r777",
+    "userId": "u483",
+    "titleId": "m3",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-17T06:28:40.036Z"
+    }
+  },
+  {
+    "_id": "r778",
+    "userId": "u486",
+    "titleId": "m20",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-21T01:48:26.036Z"
+    }
+  },
+  {
+    "_id": "r779",
+    "userId": "u227",
+    "titleId": "m11",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-29T17:51:48.036Z"
+    }
+  },
+  {
+    "_id": "r780",
+    "userId": "u92",
+    "titleId": "m164",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-08T03:57:10.135Z"
+    }
+  },
+  {
+    "_id": "r781",
+    "userId": "u5",
+    "titleId": "m76",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-17T14:32:10.632Z"
+    }
+  },
+  {
+    "_id": "r782",
+    "userId": "u129",
+    "titleId": "m23",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-18T02:44:02.036Z"
+    }
+  },
+  {
+    "_id": "r783",
+    "userId": "u100",
+    "titleId": "m62",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-13T06:12:38.036Z"
+    }
+  },
+  {
+    "_id": "r784",
+    "userId": "u56",
+    "titleId": "m31",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-08-22T17:56:53.036Z"
+    }
+  },
+  {
+    "_id": "r785",
+    "userId": "u117",
+    "titleId": "m13",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-27T00:43:04.036Z"
+    }
+  },
+  {
+    "_id": "r786",
+    "userId": "u346",
+    "titleId": "m182",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-08-12T14:48:45.036Z"
+    }
+  },
+  {
+    "_id": "r787",
+    "userId": "u102",
+    "titleId": "m13",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-29T19:06:28.869Z"
+    }
+  },
+  {
+    "_id": "r788",
+    "userId": "u318",
+    "titleId": "m21",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-31T03:13:10.036Z"
+    }
+  },
+  {
+    "_id": "r789",
+    "userId": "u108",
+    "titleId": "m55",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-20T12:04:00.036Z"
+    }
+  },
+  {
+    "_id": "r790",
+    "userId": "u157",
+    "titleId": "m54",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-30T12:25:08.677Z"
+    }
+  },
+  {
+    "_id": "r791",
+    "userId": "u123",
+    "titleId": "m16",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-02T02:43:01.036Z"
+    }
+  },
+  {
+    "_id": "r792",
+    "userId": "u197",
+    "titleId": "m197",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-24T12:14:44.036Z"
+    }
+  },
+  {
+    "_id": "r793",
+    "userId": "u240",
+    "titleId": "m5",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-26T14:02:05.791Z"
+    }
+  },
+  {
+    "_id": "r794",
+    "userId": "u346",
+    "titleId": "m9",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-28T03:22:43.036Z"
+    }
+  },
+  {
+    "_id": "r795",
+    "userId": "u240",
+    "titleId": "m24",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-21T08:18:17.791Z"
+    }
+  },
+  {
+    "_id": "r796",
+    "userId": "u394",
+    "titleId": "m114",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-29T02:00:21.982Z"
+    }
+  },
+  {
+    "_id": "r797",
+    "userId": "u128",
+    "titleId": "m158",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-22T13:22:20.036Z"
+    }
+  },
+  {
+    "_id": "r798",
+    "userId": "u71",
+    "titleId": "m6",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-08-25T23:04:05.036Z"
+    }
+  },
+  {
+    "_id": "r799",
+    "userId": "u346",
+    "titleId": "m11",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-07-24T02:32:57.036Z"
+    }
+  },
+  {
+    "_id": "r800",
+    "userId": "u426",
+    "titleId": "m90",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-02T05:36:36.036Z"
+    }
+  },
+  {
+    "_id": "r801",
+    "userId": "u362",
+    "titleId": "m80",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-19T04:17:40.036Z"
+    }
+  },
+  {
+    "_id": "r802",
+    "userId": "u299",
+    "titleId": "m124",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-17T19:17:37.036Z"
+    }
+  },
+  {
+    "_id": "r803",
+    "userId": "u458",
+    "titleId": "m134",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-22T16:07:04.036Z"
+    }
+  },
+  {
+    "_id": "r804",
+    "userId": "u188",
+    "titleId": "m39",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-07-30T13:15:48.036Z"
+    }
+  },
+  {
+    "_id": "r805",
+    "userId": "u214",
+    "titleId": "m1",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-08T16:53:33.036Z"
+    }
+  },
+  {
+    "_id": "r806",
+    "userId": "u56",
+    "titleId": "m172",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-08-29T13:07:45.036Z"
+    }
+  },
+  {
+    "_id": "r807",
+    "userId": "u453",
+    "titleId": "m104",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-05T09:55:40.036Z"
+    }
+  },
+  {
+    "_id": "r808",
+    "userId": "u117",
+    "titleId": "m11",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-29T01:19:23.036Z"
+    }
+  },
+  {
+    "_id": "r809",
+    "userId": "u374",
+    "titleId": "m115",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-27T02:19:20.036Z"
+    }
+  },
+  {
+    "_id": "r810",
+    "userId": "u122",
+    "titleId": "m17",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-13T02:29:07.036Z"
+    }
+  },
+  {
+    "_id": "r811",
+    "userId": "u449",
+    "titleId": "m186",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-08-03T11:41:24.553Z"
+    }
+  },
+  {
+    "_id": "r812",
+    "userId": "u86",
+    "titleId": "m87",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-26T16:24:47.036Z"
+    }
+  },
+  {
+    "_id": "r813",
+    "userId": "u137",
+    "titleId": "m5",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-21T01:42:41.429Z"
+    }
+  },
+  {
+    "_id": "r814",
+    "userId": "u152",
+    "titleId": "m139",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-26T06:29:45.767Z"
+    }
+  },
+  {
+    "_id": "r815",
+    "userId": "u310",
+    "titleId": "m193",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-04T00:35:05.036Z"
+    }
+  },
+  {
+    "_id": "r816",
+    "userId": "u145",
+    "titleId": "m192",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-20T23:34:15.036Z"
+    }
+  },
+  {
+    "_id": "r817",
+    "userId": "u104",
+    "titleId": "m2",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-01T05:02:11.795Z"
+    }
+  },
+  {
+    "_id": "r818",
+    "userId": "u236",
+    "titleId": "m197",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-18T18:22:32.036Z"
+    }
+  },
+  {
+    "_id": "r819",
+    "userId": "u122",
+    "titleId": "m3",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-19T21:58:21.036Z"
+    }
+  },
+  {
+    "_id": "r820",
+    "userId": "u148",
+    "titleId": "m119",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-22T20:37:35.036Z"
+    }
+  },
+  {
+    "_id": "r821",
+    "userId": "u117",
+    "titleId": "m113",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-17T05:46:12.036Z"
+    }
+  },
+  {
+    "_id": "r822",
+    "userId": "u367",
+    "titleId": "m162",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-27T04:23:53.036Z"
+    }
+  },
+  {
+    "_id": "r823",
+    "userId": "u424",
+    "titleId": "m7",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-26T19:35:39.036Z"
+    }
+  },
+  {
+    "_id": "r824",
+    "userId": "u470",
+    "titleId": "m4",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-16T01:15:16.036Z"
+    }
+  },
+  {
+    "_id": "r825",
+    "userId": "u19",
+    "titleId": "m3",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-19T08:25:52.863Z"
+    }
+  },
+  {
+    "_id": "r826",
+    "userId": "u460",
+    "titleId": "m42",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-24T10:51:45.772Z"
+    }
+  },
+  {
+    "_id": "r827",
+    "userId": "u203",
+    "titleId": "m24",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-04T20:05:17.036Z"
+    }
+  },
+  {
+    "_id": "r828",
+    "userId": "u203",
+    "titleId": "m10",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-22T14:02:13.036Z"
+    }
+  },
+  {
+    "_id": "r829",
+    "userId": "u299",
+    "titleId": "m42",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-02T15:14:14.036Z"
+    }
+  },
+  {
+    "_id": "r830",
+    "userId": "u426",
+    "titleId": "m22",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-14T06:59:15.036Z"
+    }
+  },
+  {
+    "_id": "r831",
+    "userId": "u1",
+    "titleId": "m14",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-20T22:04:39.036Z"
+    }
+  },
+  {
+    "_id": "r832",
+    "userId": "u115",
+    "titleId": "m9",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-05T17:18:25.319Z"
+    }
+  },
+  {
+    "_id": "r833",
+    "userId": "u385",
+    "titleId": "m147",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-18T05:10:11.036Z"
+    }
+  },
+  {
+    "_id": "r834",
+    "userId": "u417",
+    "titleId": "m17",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-22T18:12:23.742Z"
+    }
+  },
+  {
+    "_id": "r835",
+    "userId": "u253",
+    "titleId": "m193",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-17T19:42:49.036Z"
+    }
+  },
+  {
+    "_id": "r836",
+    "userId": "u185",
+    "titleId": "m15",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-17T15:23:38.036Z"
+    }
+  },
+  {
+    "_id": "r837",
+    "userId": "u215",
+    "titleId": "m1",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-07T04:05:25.309Z"
+    }
+  },
+  {
+    "_id": "r838",
+    "userId": "u178",
+    "titleId": "m7",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-25T21:25:32.036Z"
+    }
+  },
+  {
+    "_id": "r839",
+    "userId": "u92",
+    "titleId": "m14",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-06T06:11:50.135Z"
+    }
+  },
+  {
+    "_id": "r840",
+    "userId": "u365",
+    "titleId": "m41",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-13T23:42:37.036Z"
+    }
+  },
+  {
+    "_id": "r841",
+    "userId": "u54",
+    "titleId": "m87",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-23T14:42:20.036Z"
+    }
+  },
+  {
+    "_id": "r842",
+    "userId": "u417",
+    "titleId": "m19",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-14T04:50:00.742Z"
+    }
+  },
+  {
+    "_id": "r843",
+    "userId": "u27",
+    "titleId": "m10",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-05T02:32:25.036Z"
+    }
+  },
+  {
+    "_id": "r844",
+    "userId": "u175",
+    "titleId": "m28",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-25T05:13:29.036Z"
+    }
+  },
+  {
+    "_id": "r845",
+    "userId": "u114",
+    "titleId": "m63",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-17T14:39:59.918Z"
+    }
+  },
+  {
+    "_id": "r846",
+    "userId": "u88",
+    "titleId": "m4",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-29T16:43:57.459Z"
+    }
+  },
+  {
+    "_id": "r847",
+    "userId": "u99",
+    "titleId": "m164",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-27T12:15:32.036Z"
+    }
+  },
+  {
+    "_id": "r848",
+    "userId": "u52",
+    "titleId": "m11",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-07T00:15:39.036Z"
+    }
+  },
+  {
+    "_id": "r849",
+    "userId": "u102",
+    "titleId": "m5",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-06T21:00:18.869Z"
+    }
+  },
+  {
+    "_id": "r850",
+    "userId": "u230",
+    "titleId": "m13",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-26T11:40:09.830Z"
+    }
+  },
+  {
+    "_id": "r851",
+    "userId": "u378",
+    "titleId": "m187",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-15T23:37:20.036Z"
+    }
+  },
+  {
+    "_id": "r852",
+    "userId": "u346",
+    "titleId": "m7",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-25T11:47:29.036Z"
+    }
+  },
+  {
+    "_id": "r853",
+    "userId": "u145",
+    "titleId": "m139",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-14T15:19:10.036Z"
+    }
+  },
+  {
+    "_id": "r854",
+    "userId": "u27",
+    "titleId": "m153",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-02T17:26:13.036Z"
+    }
+  },
+  {
+    "_id": "r855",
+    "userId": "u343",
+    "titleId": "m76",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-01T23:56:56.036Z"
+    }
+  },
+  {
+    "_id": "r856",
+    "userId": "u128",
+    "titleId": "m176",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-23T15:04:59.036Z"
+    }
+  },
+  {
+    "_id": "r857",
+    "userId": "u104",
+    "titleId": "m12",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-26T18:52:16.795Z"
+    }
+  },
+  {
+    "_id": "r858",
+    "userId": "u128",
+    "titleId": "m16",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-02T22:10:02.036Z"
+    }
+  },
+  {
+    "_id": "r859",
+    "userId": "u68",
+    "titleId": "m19",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-28T23:11:49.036Z"
+    }
+  },
+  {
+    "_id": "r860",
+    "userId": "u329",
+    "titleId": "m70",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-21T22:34:46.678Z"
+    }
+  },
+  {
+    "_id": "r861",
+    "userId": "u259",
+    "titleId": "m6",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-15T21:04:38.036Z"
+    }
+  },
+  {
+    "_id": "r862",
+    "userId": "u255",
+    "titleId": "m11",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-27T16:05:14.036Z"
+    }
+  },
+  {
+    "_id": "r863",
+    "userId": "u343",
+    "titleId": "m8",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-25T13:49:31.036Z"
+    }
+  },
+  {
+    "_id": "r864",
+    "userId": "u470",
+    "titleId": "m13",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-08T07:00:41.036Z"
+    }
+  },
+  {
+    "_id": "r865",
+    "userId": "u19",
+    "titleId": "m199",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-30T01:41:52.863Z"
+    }
+  },
+  {
+    "_id": "r866",
+    "userId": "u175",
+    "titleId": "m66",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-05T18:21:36.036Z"
+    }
+  },
+  {
+    "_id": "r867",
+    "userId": "u483",
+    "titleId": "m9",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-27T13:08:50.036Z"
+    }
+  },
+  {
+    "_id": "r868",
+    "userId": "u484",
+    "titleId": "m198",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-16T20:02:04.036Z"
+    }
+  },
+  {
+    "_id": "r869",
+    "userId": "u92",
+    "titleId": "m15",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-01T03:25:57.135Z"
+    }
+  },
+  {
+    "_id": "r870",
+    "userId": "u2",
+    "titleId": "m9",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-27T10:24:07.036Z"
+    }
+  },
+  {
+    "_id": "r871",
+    "userId": "u361",
+    "titleId": "m16",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-04T18:13:37.036Z"
+    }
+  },
+  {
+    "_id": "r872",
+    "userId": "u361",
+    "titleId": "m174",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-08T12:56:48.036Z"
+    }
+  },
+  {
+    "_id": "r873",
+    "userId": "u100",
+    "titleId": "m13",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-20T13:57:07.036Z"
+    }
+  },
+  {
+    "_id": "r874",
+    "userId": "u197",
+    "titleId": "m131",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-10-20T14:40:27.036Z"
+    }
+  },
+  {
+    "_id": "r875",
+    "userId": "u68",
+    "titleId": "m16",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-23T02:40:12.036Z"
+    }
+  },
+  {
+    "_id": "r876",
+    "userId": "u215",
+    "titleId": "m180",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-10T04:34:09.309Z"
+    }
+  },
+  {
+    "_id": "r877",
+    "userId": "u100",
+    "titleId": "m4",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-10T23:45:26.036Z"
+    }
+  },
+  {
+    "_id": "r878",
+    "userId": "u346",
+    "titleId": "m14",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-28T03:06:46.036Z"
+    }
+  },
+  {
+    "_id": "r879",
+    "userId": "u68",
+    "titleId": "m69",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-25T02:11:39.036Z"
+    }
+  },
+  {
+    "_id": "r880",
+    "userId": "u478",
+    "titleId": "m3",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-27T15:12:00.892Z"
+    }
+  },
+  {
+    "_id": "r881",
+    "userId": "u449",
+    "titleId": "m8",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-12T07:58:26.553Z"
+    }
+  },
+  {
+    "_id": "r882",
+    "userId": "u347",
+    "titleId": "m139",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-06T16:34:55.036Z"
+    }
+  },
+  {
+    "_id": "r883",
+    "userId": "u466",
+    "titleId": "m158",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-24T02:57:13.036Z"
+    }
+  },
+  {
+    "_id": "r884",
+    "userId": "u379",
+    "titleId": "m148",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-01T15:50:07.036Z"
+    }
+  },
+  {
+    "_id": "r885",
+    "userId": "u162",
+    "titleId": "m73",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-30T04:25:56.496Z"
+    }
+  },
+  {
+    "_id": "r886",
+    "userId": "u233",
+    "titleId": "m96",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-23T15:34:54.036Z"
+    }
+  },
+  {
+    "_id": "r887",
+    "userId": "u378",
+    "titleId": "m16",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-08T11:25:02.036Z"
+    }
+  },
+  {
+    "_id": "r888",
+    "userId": "u32",
+    "titleId": "m28",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-15T18:47:29.036Z"
+    }
+  },
+  {
+    "_id": "r889",
+    "userId": "u59",
+    "titleId": "m13",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-08T11:55:26.018Z"
+    }
+  },
+  {
+    "_id": "r890",
+    "userId": "u142",
+    "titleId": "m158",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-08-30T00:35:30.285Z"
+    }
+  },
+  {
+    "_id": "r891",
+    "userId": "u372",
+    "titleId": "m89",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-12T13:57:00.036Z"
+    }
+  },
+  {
+    "_id": "r892",
+    "userId": "u21",
+    "titleId": "m161",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-30T10:41:41.036Z"
+    }
+  },
+  {
+    "_id": "r893",
+    "userId": "u148",
+    "titleId": "m6",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-22T04:22:42.036Z"
+    }
+  },
+  {
+    "_id": "r894",
+    "userId": "u8",
+    "titleId": "m200",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-06T12:25:54.036Z"
+    }
+  },
+  {
+    "_id": "r895",
+    "userId": "u486",
+    "titleId": "m9",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-23T21:32:21.036Z"
+    }
+  },
+  {
+    "_id": "r896",
+    "userId": "u458",
+    "titleId": "m16",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-16T13:34:44.036Z"
+    }
+  },
+  {
+    "_id": "r897",
+    "userId": "u332",
+    "titleId": "m14",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-19T15:14:47.036Z"
+    }
+  },
+  {
+    "_id": "r898",
+    "userId": "u346",
+    "titleId": "m28",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-22T13:37:33.036Z"
+    }
+  },
+  {
+    "_id": "r899",
+    "userId": "u109",
+    "titleId": "m107",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-26T14:11:40.036Z"
+    }
+  },
+  {
+    "_id": "r900",
+    "userId": "u117",
+    "titleId": "m20",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-17T02:13:23.036Z"
+    }
+  },
+  {
+    "_id": "r901",
+    "userId": "u365",
+    "titleId": "m62",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-20T03:40:27.036Z"
+    }
+  },
+  {
+    "_id": "r902",
+    "userId": "u253",
+    "titleId": "m122",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-22T18:59:14.036Z"
+    }
+  },
+  {
+    "_id": "r903",
+    "userId": "u439",
+    "titleId": "m5",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-07-18T00:05:43.036Z"
+    }
+  },
+  {
+    "_id": "r904",
+    "userId": "u24",
+    "titleId": "m49",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-30T22:04:26.036Z"
+    }
+  },
+  {
+    "_id": "r905",
+    "userId": "u16",
+    "titleId": "m12",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-27T23:03:32.036Z"
+    }
+  },
+  {
+    "_id": "r906",
+    "userId": "u267",
+    "titleId": "m127",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-26T21:38:16.036Z"
+    }
+  },
+  {
+    "_id": "r907",
+    "userId": "u94",
+    "titleId": "m12",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-15T04:11:50.036Z"
+    }
+  },
+  {
+    "_id": "r908",
+    "userId": "u73",
+    "titleId": "m14",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-31T00:21:28.036Z"
+    }
+  },
+  {
+    "_id": "r909",
+    "userId": "u24",
+    "titleId": "m55",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-05T13:51:54.036Z"
+    }
+  },
+  {
+    "_id": "r910",
+    "userId": "u417",
+    "titleId": "m180",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-04T05:30:16.742Z"
+    }
+  },
+  {
+    "_id": "r911",
+    "userId": "u98",
+    "titleId": "m10",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-24T21:59:32.036Z"
+    }
+  },
+  {
+    "_id": "r912",
+    "userId": "u466",
+    "titleId": "m8",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-11T16:43:23.036Z"
+    }
+  },
+  {
+    "_id": "r913",
+    "userId": "u259",
+    "titleId": "m194",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-07T05:06:32.036Z"
+    }
+  },
+  {
+    "_id": "r914",
+    "userId": "u374",
+    "titleId": "m137",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-07-26T23:09:38.036Z"
+    }
+  },
+  {
+    "_id": "r915",
+    "userId": "u46",
+    "titleId": "m5",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-21T04:09:12.036Z"
+    }
+  },
+  {
+    "_id": "r916",
+    "userId": "u483",
+    "titleId": "m196",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-04T02:15:49.036Z"
+    }
+  },
+  {
+    "_id": "r917",
+    "userId": "u296",
+    "titleId": "m16",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-21T12:28:29.069Z"
+    }
+  },
+  {
+    "_id": "r918",
+    "userId": "u415",
+    "titleId": "m2",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-14T15:30:08.036Z"
+    }
+  },
+  {
+    "_id": "r919",
+    "userId": "u347",
+    "titleId": "m15",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-20T00:40:26.036Z"
+    }
+  },
+  {
+    "_id": "r920",
+    "userId": "u197",
+    "titleId": "m71",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-20T01:26:14.036Z"
+    }
+  },
+  {
+    "_id": "r921",
+    "userId": "u111",
+    "titleId": "m6",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-17T06:29:53.676Z"
+    }
+  },
+  {
+    "_id": "r922",
+    "userId": "u188",
+    "titleId": "m33",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-02T18:41:15.036Z"
+    }
+  },
+  {
+    "_id": "r923",
+    "userId": "u84",
+    "titleId": "m166",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-25T13:53:13.036Z"
+    }
+  },
+  {
+    "_id": "r924",
+    "userId": "u259",
+    "titleId": "m9",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-30T05:19:39.036Z"
+    }
+  },
+  {
+    "_id": "r925",
+    "userId": "u68",
+    "titleId": "m150",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-15T14:21:55.036Z"
+    }
+  },
+  {
+    "_id": "r926",
+    "userId": "u482",
+    "titleId": "m197",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-12T19:58:13.036Z"
+    }
+  },
+  {
+    "_id": "r927",
+    "userId": "u71",
+    "titleId": "m5",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-30T18:01:36.036Z"
+    }
+  },
+  {
+    "_id": "r928",
+    "userId": "u417",
+    "titleId": "m11",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-18T19:22:46.742Z"
+    }
+  },
+  {
+    "_id": "r929",
+    "userId": "u483",
+    "titleId": "m57",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-30T01:47:31.036Z"
+    }
+  },
+  {
+    "_id": "r930",
+    "userId": "u374",
+    "titleId": "m60",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-09-03T13:59:58.036Z"
+    }
+  },
+  {
+    "_id": "r931",
+    "userId": "u98",
+    "titleId": "m163",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-09T02:32:17.036Z"
+    }
+  },
+  {
+    "_id": "r932",
+    "userId": "u128",
+    "titleId": "m13",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-11-16T03:00:56.036Z"
+    }
+  },
+  {
+    "_id": "r933",
+    "userId": "u56",
+    "titleId": "m71",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-08-18T01:54:47.036Z"
+    }
+  },
+  {
+    "_id": "r934",
+    "userId": "u356",
+    "titleId": "m117",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-30T05:56:13.345Z"
+    }
+  },
+  {
+    "_id": "r935",
+    "userId": "u227",
+    "titleId": "m7",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-23T22:20:28.036Z"
+    }
+  },
+  {
+    "_id": "r936",
+    "userId": "u453",
+    "titleId": "m15",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-07-16T11:05:28.036Z"
+    }
+  },
+  {
+    "_id": "r937",
+    "userId": "u440",
+    "titleId": "m171",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-28T13:06:13.036Z"
+    }
+  },
+  {
+    "_id": "r938",
+    "userId": "u54",
+    "titleId": "m18",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-07T19:26:01.036Z"
+    }
+  },
+  {
+    "_id": "r939",
+    "userId": "u89",
+    "titleId": "m5",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-15T06:18:24.036Z"
+    }
+  },
+  {
+    "_id": "r940",
+    "userId": "u107",
+    "titleId": "m11",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-17T16:30:07.036Z"
+    }
+  },
+  {
+    "_id": "r941",
+    "userId": "u19",
+    "titleId": "m34",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-23T14:59:25.863Z"
+    }
+  },
+  {
+    "_id": "r942",
+    "userId": "u374",
+    "titleId": "m12",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-14T16:27:45.036Z"
+    }
+  },
+  {
+    "_id": "r943",
+    "userId": "u129",
+    "titleId": "m172",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-08-31T13:37:59.036Z"
+    }
+  },
+  {
+    "_id": "r944",
+    "userId": "u352",
+    "titleId": "m132",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-26T00:49:08.036Z"
+    }
+  },
+  {
+    "_id": "r945",
+    "userId": "u144",
+    "titleId": "m4",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-10T03:35:22.441Z"
+    }
+  },
+  {
+    "_id": "r946",
+    "userId": "u19",
+    "titleId": "m139",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-09-20T03:09:11.863Z"
+    }
+  },
+  {
+    "_id": "r947",
+    "userId": "u439",
+    "titleId": "m6",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-25T20:23:29.036Z"
+    }
+  },
+  {
+    "_id": "r948",
+    "userId": "u412",
+    "titleId": "m5",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-19T03:40:42.323Z"
+    }
+  },
+  {
+    "_id": "r949",
+    "userId": "u100",
+    "titleId": "m3",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-09-18T01:58:18.036Z"
+    }
+  },
+  {
+    "_id": "r950",
+    "userId": "u162",
+    "titleId": "m18",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-29T01:24:02.496Z"
+    }
+  },
+  {
+    "_id": "r951",
+    "userId": "u318",
+    "titleId": "m109",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-04T05:00:46.036Z"
+    }
+  },
+  {
+    "_id": "r952",
+    "userId": "u213",
+    "titleId": "m66",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-27T14:57:16.036Z"
+    }
+  },
+  {
+    "_id": "r953",
+    "userId": "u374",
+    "titleId": "m15",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-31T02:24:56.036Z"
+    }
+  },
+  {
+    "_id": "r954",
+    "userId": "u203",
+    "titleId": "m71",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-23T12:23:52.036Z"
+    }
+  },
+  {
+    "_id": "r955",
+    "userId": "u440",
+    "titleId": "m19",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-27T03:59:40.036Z"
+    }
+  },
+  {
+    "_id": "r956",
+    "userId": "u227",
+    "titleId": "m175",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-10-14T05:53:59.036Z"
+    }
+  },
+  {
+    "_id": "r957",
+    "userId": "u356",
+    "titleId": "m15",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-21T21:39:42.345Z"
+    }
+  },
+  {
+    "_id": "r958",
+    "userId": "u227",
+    "titleId": "m14",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-12-21T05:57:51.036Z"
+    }
+  },
+  {
+    "_id": "r959",
+    "userId": "u300",
+    "titleId": "m14",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-11-27T00:11:46.807Z"
+    }
+  },
+  {
+    "_id": "r960",
+    "userId": "u253",
+    "titleId": "m148",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-29T02:57:35.036Z"
+    }
+  },
+  {
+    "_id": "r961",
+    "userId": "u424",
+    "titleId": "m9",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-19T00:56:38.036Z"
+    }
+  },
+  {
+    "_id": "r962",
+    "userId": "u147",
+    "titleId": "m168",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-28T11:24:36.036Z"
+    }
+  },
+  {
+    "_id": "r963",
+    "userId": "u259",
+    "titleId": "m11",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-10T16:32:04.036Z"
+    }
+  },
+  {
+    "_id": "r964",
+    "userId": "u71",
+    "titleId": "m69",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-29T04:09:58.036Z"
+    }
+  },
+  {
+    "_id": "r965",
+    "userId": "u440",
+    "titleId": "m121",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-16T03:03:04.036Z"
+    }
+  },
+  {
+    "_id": "r966",
+    "userId": "u264",
+    "titleId": "m112",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-03T02:38:34.783Z"
+    }
+  },
+  {
+    "_id": "r967",
+    "userId": "u464",
+    "titleId": "m3",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-20T05:39:56.036Z"
+    }
+  },
+  {
+    "_id": "r968",
+    "userId": "u318",
+    "titleId": "m84",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-10T18:36:44.036Z"
+    }
+  },
+  {
+    "_id": "r969",
+    "userId": "u356",
+    "titleId": "m7",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-17T13:18:16.345Z"
+    }
+  },
+  {
+    "_id": "r970",
+    "userId": "u484",
+    "titleId": "m46",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-29T04:46:40.036Z"
+    }
+  },
+  {
+    "_id": "r971",
+    "userId": "u5",
+    "titleId": "m78",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-12-05T16:01:11.632Z"
+    }
+  },
+  {
+    "_id": "r972",
+    "userId": "u114",
+    "titleId": "m145",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-21T01:34:55.918Z"
+    }
+  },
+  {
+    "_id": "r973",
+    "userId": "u213",
+    "titleId": "m77",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-28T23:01:24.036Z"
+    }
+  },
+  {
+    "_id": "r974",
+    "userId": "u310",
+    "titleId": "m96",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-28T18:33:28.036Z"
+    }
+  },
+  {
+    "_id": "r975",
+    "userId": "u146",
+    "titleId": "m21",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-09-04T02:03:15.036Z"
+    }
+  },
+  {
+    "_id": "r976",
+    "userId": "u472",
+    "titleId": "m90",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-30T01:57:42.036Z"
+    }
+  },
+  {
+    "_id": "r977",
+    "userId": "u453",
+    "titleId": "m13",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-03T12:52:14.036Z"
+    }
+  },
+  {
+    "_id": "r978",
+    "userId": "u194",
+    "titleId": "m18",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-10T03:19:46.036Z"
+    }
+  },
+  {
+    "_id": "r979",
+    "userId": "u480",
+    "titleId": "m10",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-26T14:50:40.036Z"
+    }
+  },
+  {
+    "_id": "r980",
+    "userId": "u267",
+    "titleId": "m12",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-30T19:04:56.036Z"
+    }
+  },
+  {
+    "_id": "r981",
+    "userId": "u393",
+    "titleId": "m3",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-13T11:35:54.036Z"
+    }
+  },
+  {
+    "_id": "r982",
+    "userId": "u77",
+    "titleId": "m64",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-26T18:38:05.036Z"
+    }
+  },
+  {
+    "_id": "r983",
+    "userId": "u85",
+    "titleId": "m57",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-21T13:05:58.036Z"
+    }
+  },
+  {
+    "_id": "r984",
+    "userId": "u80",
+    "titleId": "m36",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-22T11:57:23.036Z"
+    }
+  },
+  {
+    "_id": "r985",
+    "userId": "u96",
+    "titleId": "m152",
+    "score": 1,
+    "updatedAt": {
+      "$date": "2026-10-12T17:59:01.264Z"
+    }
+  },
+  {
+    "_id": "r986",
+    "userId": "u343",
+    "titleId": "m200",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-21T20:51:21.036Z"
+    }
+  },
+  {
+    "_id": "r987",
+    "userId": "u215",
+    "titleId": "m68",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-26T09:27:47.309Z"
+    }
+  },
+  {
+    "_id": "r988",
+    "userId": "u424",
+    "titleId": "m8",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-12-02T21:53:41.036Z"
+    }
+  },
+  {
+    "_id": "r989",
+    "userId": "u365",
+    "titleId": "m16",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-09-26T03:02:42.036Z"
+    }
+  },
+  {
+    "_id": "r990",
+    "userId": "u197",
+    "titleId": "m75",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-06T11:34:08.036Z"
+    }
+  },
+  {
+    "_id": "r991",
+    "userId": "u316",
+    "titleId": "m9",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-28T22:21:17.036Z"
+    }
+  },
+  {
+    "_id": "r992",
+    "userId": "u460",
+    "titleId": "m50",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-11-21T01:09:27.772Z"
+    }
+  },
+  {
+    "_id": "r993",
+    "userId": "u119",
+    "titleId": "m150",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-12-18T14:18:16.036Z"
+    }
+  },
+  {
+    "_id": "r994",
+    "userId": "u346",
+    "titleId": "m195",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-10-17T04:37:46.036Z"
+    }
+  },
+  {
+    "_id": "r995",
+    "userId": "u162",
+    "titleId": "m85",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-18T03:48:33.496Z"
+    }
+  },
+  {
+    "_id": "r996",
+    "userId": "u100",
+    "titleId": "m197",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-10-08T13:39:00.036Z"
+    }
+  },
+  {
+    "_id": "r997",
+    "userId": "u339",
+    "titleId": "m56",
+    "score": 2,
+    "updatedAt": {
+      "$date": "2026-12-04T01:11:37.036Z"
+    }
+  },
+  {
+    "_id": "r998",
+    "userId": "u426",
+    "titleId": "m137",
+    "score": 4,
+    "updatedAt": {
+      "$date": "2026-11-05T13:43:49.036Z"
+    }
+  },
+  {
+    "_id": "r999",
+    "userId": "u228",
+    "titleId": "m11",
+    "score": 3,
+    "updatedAt": {
+      "$date": "2026-11-05T13:19:58.036Z"
+    }
+  },
+  {
+    "_id": "r1000",
+    "userId": "u385",
+    "titleId": "m37",
+    "score": 5,
+    "updatedAt": {
+      "$date": "2026-08-17T18:41:33.036Z"
+    }
+  }
+]
