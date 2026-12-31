@@ -6,7 +6,7 @@ The home page shows the five most recent unfinished movies. Starting over create
 
 [Report](docs/midterm/Midterm_Astashov_SE-2537.pdf) · [Slides](docs/midterm/Midterm_Defense.pptx) · [Use cases](docs/midterm/UseCase.png) · [Sequence](docs/midterm/Sequence.png) · [CRD](docs/midterm/CRD.png) · [Run results](docs/midterm/results)
 
-The WebStorm screenshots show a test run on a temporary MongoDB instance at `127.0.0.1:64074/movies`. The commands below use the default local port `27017` and a fresh database.
+I ran the queries in the WebStorm terminal on `127.0.0.1:27017/movie_midterm_demo`. For another full run, choose a fresh database name because the last queries change the data.
 
 ## 1. Start with a clean database
 
